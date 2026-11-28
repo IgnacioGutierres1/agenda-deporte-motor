@@ -12,24 +12,47 @@ export interface UploadReport {
   failed: Array<{ expected: ExpectedEvent; error: string }>;
 }
 
+/**
+ * Pedidos a Google en simultáneo durante una carga. De a uno, 50 sesiones tardan cerca de un minuto (medido con
+ * una cuenta real: ~0,6 s por pedido), y en el celular la carga se corta si se sale de la app antes de que termine.
+ * De a 3 tarda un tercio y sigue lejos del límite de Google (600 pedidos por minuto por usuario).
+ */
+export const UPLOAD_CONCURRENCY = 3;
+
+/** Corre `task` sobre cada elemento, con hasta `limit` en simultáneo. `task` no debe rechazar. */
+async function inParallel<T>(items: T[], limit: number, task: (item: T, index: number) => Promise<void>): Promise<void> {
+  let next = 0;
+  const worker = async () => {
+    while (next < items.length) {
+      const index = next++;
+      await task(items[index]!, index);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.max(1, Math.min(limit, items.length)) }, worker));
+}
+
 export async function uploadEvents(
   api: CalendarApi,
   calendarId: string,
   expected: ExpectedEvent[],
   onProgress?: Progress,
+  concurrency: number = UPLOAD_CONCURRENCY,
 ): Promise<UploadReport> {
   const report: UploadReport = { inserted: 0, updated: 0, failed: [] };
+  const failed: Array<{ index: number; expected: ExpectedEvent; error: string }> = [];
   let done = 0;
-  for (const exp of expected) {
+  await inParallel(expected, concurrency, async (exp, index) => {
     try {
       const r = await api.upsertEvent(calendarId, exp.body);
       if (r === 'insertado') report.inserted++;
       else report.updated++;
     } catch (e) {
-      report.failed.push({ expected: exp, error: (e as Error).message });
+      failed.push({ index, expected: exp, error: (e as Error).message });
     }
     onProgress?.(++done, expected.length);
-  }
+  });
+  // En el orden de la grilla, no en el que fueron fallando.
+  report.failed = failed.sort((a, b) => a.index - b.index).map(({ expected: exp, error }) => ({ expected: exp, error }));
   return report;
 }
 
@@ -64,20 +87,20 @@ export async function applyFixes(
   onProgress?: Progress,
 ): Promise<{ fixed: number; failed: string[] }> {
   const fixes = planFixes(result);
-  const failed: string[] = [];
+  const failed: Array<{ index: number; line: string }> = [];
   let fixed = 0;
   let done = 0;
-  for (const f of fixes) {
+  await inParallel(fixes, UPLOAD_CONCURRENCY, async (f, index) => {
     try {
       if (f.mode === 'update') await api.updateEvent(calendarId, f.eventId, f.body);
       else await api.upsertEvent(calendarId, f.body);
       fixed++;
     } catch (e) {
-      failed.push(`${f.row.expected.label}: ${(e as Error).message}`);
+      failed.push({ index, line: `${f.row.expected.label}: ${(e as Error).message}` });
     }
     onProgress?.(++done, fixes.length);
-  }
-  return { fixed, failed };
+  });
+  return { fixed, failed: failed.sort((a, b) => a.index - b.index).map((f) => f.line) };
 }
 
 export async function deleteExtras(

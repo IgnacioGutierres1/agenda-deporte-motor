@@ -38,6 +38,24 @@ export interface CalendarChoice {
 
 const WRITE_ROLES = ['owner', 'writer'];
 
+/** Esperas entre reintentos de un pedido que falló por algo pasajero (cada una, más hasta 250 ms al azar). */
+export const RETRY_DELAYS_MS = [1000, 2000, 4000, 8000];
+
+/**
+ * ¿El error es pasajero y conviene reintentar? Límite de ritmo de Google (429, o 403 con ese motivo) o servidor
+ * caído (5xx). Un 403 por falta de permiso NO se reintenta: va a fallar igual.
+ */
+export function isTransient(status: number, reason = ''): boolean {
+  if (status === 429 || (status >= 500 && status <= 504)) return true;
+  return status === 403 && (reason === 'rateLimitExceeded' || reason === 'userRateLimitExceeded');
+}
+
+const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
+
+interface GoogleErrorBody {
+  error?: { message?: string; errors?: Array<{ reason?: string }> };
+}
+
 function toChoice(c: CalendarListEntry): CalendarChoice {
   const name = (c.summaryOverride || c.summary || c.id).trim();
   return { id: c.id, name, primary: c.primary === true, suggested: name === CALENDAR_NAME, ...(c.backgroundColor ? { color: c.backgroundColor } : {}) };
@@ -53,24 +71,43 @@ export class CalendarApi {
   constructor(
     private readonly token: string,
     private readonly fetchFn: typeof fetch = (...args) => fetch(...args),
+    /** Espera entre reintentos (se reemplaza en las pruebas). */
+    private readonly wait: (ms: number) => Promise<void> = sleep,
   ) {}
 
+  /**
+   * Un pedido a la API. Lo que falla por algo pasajero (corte de red, límite de ritmo, 5xx) se reintenta con
+   * esperas crecientes: una carga de muchas sesiones no tiene que quedar a medias por un tropiezo.
+   */
   private async request<T>(method: string, path: string, body?: unknown): Promise<{ status: number; data: T }> {
-    const res = await this.fetchFn(`${API}${path}`, {
-      method,
-      headers: {
-        Authorization: `Bearer ${this.token}`,
-        ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}),
-      },
-      body: body !== undefined ? JSON.stringify(body) : undefined,
-    });
-    if (res.status === 204) return { status: 204, data: undefined as T };
-    const data = (await res.json().catch(() => ({}))) as T & { error?: { message?: string } };
-    if (!res.ok) {
+    for (let attempt = 0; ; attempt++) {
+      const delay = RETRY_DELAYS_MS[attempt];
+      let res: Response;
+      try {
+        res = await this.fetchFn(`${API}${path}`, {
+          method,
+          headers: {
+            Authorization: `Bearer ${this.token}`,
+            ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}),
+          },
+          body: body !== undefined ? JSON.stringify(body) : undefined,
+        });
+      } catch {
+        // fetch rechaza cuando no hay red (o el sistema pausó la app en medio del pedido).
+        if (delay === undefined) throw new GcalError('No se pudo conectar con Google Calendar. Revisá la conexión.');
+        await this.wait(delay + Math.random() * 250);
+        continue;
+      }
+      if (res.status === 204) return { status: 204, data: undefined as T };
+      const data = (await res.json().catch(() => ({}))) as T & GoogleErrorBody;
+      if (res.ok) return { status: res.status, data };
       if (res.status === 401) throw new GcalError('La sesión de Google venció. Volvé a iniciar sesión.', 401);
+      if (delay !== undefined && isTransient(res.status, data.error?.errors?.[0]?.reason)) {
+        await this.wait(delay + Math.random() * 250);
+        continue;
+      }
       throw new GcalError(data.error?.message ?? `Error ${res.status} de Google Calendar`, res.status);
     }
-    return { status: res.status, data };
   }
 
   /** Calendarios de la cuenta en los que se puede escribir (propios o compartidos con permiso de edición). */

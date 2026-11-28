@@ -53,6 +53,13 @@
             </template>
             <span v-else class="dim">La primera vez elegís en cuál de tus calendarios de Google se cargan.</span>
           </p>
+          <!-- Avance, junto al botón que se tocó: la carga tarda y, sin esto, parece que no pasó nada. -->
+          <p v-if="busy" class="notice gcal-progress" role="status" data-test="gcal-progress">
+            <strong>{{ progress || 'Conectando con Google…' }}</strong>
+            <span v-if="writing" class="small gcal-progress-hint">
+              Dejá la app abierta hasta que termine: si la cerrás o cambiás de app, la carga se corta.
+            </span>
+          </p>
         </template>
         <p v-if="icsNote" class="small dim">{{ icsNote }}</p>
         <p class="small dim">
@@ -84,47 +91,11 @@
         </ul>
       </BottomSheet>
 
-      <!-- Sin Client ID de Google la carga directa no funciona: la suscripción hace lo mismo y se actualiza sola. -->
-      <section class="card subscribe-card">
-        <h2 class="subscribe-title">{{ effectiveClientId ? 'O suscribite al calendario' : '¿Usás Google Calendar o el del iPhone?' }}</h2>
-        <p class="small">
-          <template v-if="!effectiveClientId">
-            La carga directa en Google Calendar no está configurada en esta app.
-          </template>
-          Suscribite al calendario de la agenda: se actualiza solo cuando cambian los horarios (próximos 60 días).
-        </p>
-        <a :href="webcal" class="btn btn-primary btn-block">
-          <AppIcon name="calendar" :size="18" /> Suscribirse al calendario
-        </a>
-        <RouterLink to="/ajustes" class="btn btn-block btn-ghost btn-small">Cómo agregarlo en Google Calendar</RouterLink>
-      </section>
-
-      <!-- Un calendario por categoría (data/feeds/{seriesId}.ics): acá, los de las categorías seguidas. -->
-      <section class="card flush series-feeds" data-test="series-feeds">
-        <h2 class="card-title">Calendario por categoría</h2>
-        <p class="card-foot small series-feeds-intro">
-          Si no querés todas las categorías, suscribite solo al calendario de las que te interesan.
-          <template v-if="followedFeeds.length">Estas son las que seguís:</template>
-          <template v-else>Todavía no seguís ninguna: tocá ★ en una categoría y aparece acá.</template>
-        </p>
-        <ul v-if="followedFeeds.length" class="list-card inset">
-          <li v-for="s in followedFeeds" :key="s.id" class="list-row">
-            <span class="chip" :style="{ background: seriesColorOf(s) }" />
-            <span class="grow">{{ s.name }}</span>
-            <CalendarSubscribe :series="s" compact />
-          </li>
-        </ul>
-        <p class="card-foot small dim series-feeds-foot">
-          El calendario de cualquier otra categoría está en su página:
-          <RouterLink to="/categorias">Categorías</RouterLink> → la categoría → «Suscribirme al calendario de esta categoría».
-        </p>
-      </section>
-
+      <!-- Resultado de la carga, enseguida debajo de los botones (antes quedaba al fondo de la página). -->
       <section v-if="gcalLog.length || audit" class="gcal-section">
         <h2 class="section-title">Google Calendar</h2>
-        <div v-if="gcalLog.length" class="notice" :class="gcalError ? 'notice-error' : ''">
+        <div v-if="gcalLog.length" class="notice" :class="gcalError ? 'notice-error' : ''" data-test="gcal-log">
           <div v-for="(line, i) in gcalLog" :key="i">{{ line }}</div>
-          <div v-if="progress" class="small dim">{{ progress }}</div>
         </div>
 
         <template v-if="audit">
@@ -178,6 +149,42 @@
           </div>
         </template>
       </section>
+
+      <!-- Sin Client ID de Google la carga directa no funciona: la suscripción hace lo mismo y se actualiza sola. -->
+      <section class="card subscribe-card">
+        <h2 class="subscribe-title">{{ effectiveClientId ? 'O suscribite al calendario' : '¿Usás Google Calendar o el del iPhone?' }}</h2>
+        <p class="small">
+          <template v-if="!effectiveClientId">
+            La carga directa en Google Calendar no está configurada en esta app.
+          </template>
+          Suscribite al calendario de la agenda: se actualiza solo cuando cambian los horarios (próximos 60 días).
+        </p>
+        <a :href="webcal" class="btn btn-primary btn-block">
+          <AppIcon name="calendar" :size="18" /> Suscribirse al calendario
+        </a>
+        <RouterLink to="/ajustes" class="btn btn-block btn-ghost btn-small">Cómo agregarlo en Google Calendar</RouterLink>
+      </section>
+
+      <!-- Un calendario por categoría (data/feeds/{seriesId}.ics): acá, los de las categorías seguidas. -->
+      <section class="card flush series-feeds" data-test="series-feeds">
+        <h2 class="card-title">Calendario por categoría</h2>
+        <p class="card-foot small series-feeds-intro">
+          Si no querés todas las categorías, suscribite solo al calendario de las que te interesan.
+          <template v-if="followedFeeds.length">Estas son las que seguís:</template>
+          <template v-else>Todavía no seguís ninguna: tocá ★ en una categoría y aparece acá.</template>
+        </p>
+        <ul v-if="followedFeeds.length" class="list-card inset">
+          <li v-for="s in followedFeeds" :key="s.id" class="list-row">
+            <span class="chip" :style="{ background: seriesColorOf(s) }" />
+            <span class="grow">{{ s.name }}</span>
+            <CalendarSubscribe :series="s" compact />
+          </li>
+        </ul>
+        <p class="card-foot small dim series-feeds-foot">
+          El calendario de cualquier otra categoría está en su página:
+          <RouterLink to="/categorias">Categorías</RouterLink> → la categoría → «Suscribirme al calendario de esta categoría».
+        </p>
+      </section>
     </template>
   </div>
 </template>
@@ -214,6 +221,8 @@ export default defineComponent({
       gcalLog: [] as string[],
       gcalError: false,
       progress: '',
+      /** Se están escribiendo eventos en el calendario (para avisar que no se salga de la app). */
+      writing: false,
       audit: null as CalendarAuditResult | null,
       /** Calendario cuya existencia y permiso ya se comprobaron en esta sesión (para no preguntarlo en cada toque). */
       verifiedCalendarId: '',
@@ -344,13 +353,14 @@ export default defineComponent({
     async chooseCalendar(api: CalendarApi): Promise<CalendarChoice | null> {
       this.progress = 'Buscando tus calendarios…';
       const calendars = sortCalendars(await api.listWritableCalendars());
-      this.progress = '';
+      this.progress = 'Elegí el calendario de la lista…';
       if (!calendars.length) throw new GcalError('Tu cuenta de Google no tiene calendarios en los que se pueda escribir.');
       const chosen = await new Promise<CalendarChoice | null>((resolve) => {
         this.pickerCalendars = calendars;
         this.pickerResolve = resolve;
         this.pickerOpen = true;
       });
+      this.progress = '';
       if (chosen) {
         this.setGcalCalendar({ id: chosen.id, name: chosen.name });
         this.verifiedCalendarId = chosen.id;
@@ -382,6 +392,25 @@ export default defineComponent({
         this.progress = '';
       }
     },
+    /**
+     * Escribe en el calendario con la pantalla encendida: en el celular, si la pantalla se apaga o se sale de la
+     * app, el sistema la pausa y la carga queda a medias. Donde el navegador no lo permite, sigue sin eso.
+     */
+    async whileWriting<T>(task: () => Promise<T>): Promise<T> {
+      this.writing = true;
+      let lock: { release(): Promise<void> } | null = null;
+      try {
+        lock = (await navigator.wakeLock?.request('screen')) ?? null;
+      } catch {
+        lock = null;
+      }
+      try {
+        return await task();
+      } finally {
+        this.writing = false;
+        lock?.release().catch(() => undefined);
+      }
+    },
     /** "Cambiar": vuelve a mostrar la lista de calendarios. */
     changeCalendar() {
       return this.run(async () => undefined, true);
@@ -395,11 +424,15 @@ export default defineComponent({
     loadToGoogle() {
       return this.run(async (api) => {
         const expected = this.expected;
-        const report = await uploadEvents(api, this.calendarId, expected, (d, t) => {
-          this.progress = `Cargando ${d} de ${t}…`;
-        });
+        this.progress = `Cargando 0 de ${expected.length}…`;
+        const report = await this.whileWriting(() =>
+          uploadEvents(api, this.calendarId, expected, (d, t) => {
+            this.progress = `Cargando ${d} de ${t}…`;
+          }),
+        );
         this.log(`Cargados: ${report.inserted} nuevos, ${report.updated} actualizados.`);
         for (const f of report.failed) this.log(`No se pudo cargar ${f.expected.label}: ${f.error}`, true);
+        if (report.failed.length) this.log('Volvé a tocar «Cargar en Google Calendar» para reintentar: lo ya cargado no se duplica.', true);
         await this.doAudit(api);
       });
     },
@@ -410,9 +443,11 @@ export default defineComponent({
       const audit = this.audit;
       if (!audit) return;
       return this.run(async (api) => {
-        const r = await applyFixes(api, this.calendarId, audit, (d, t) => {
-          this.progress = `Corrigiendo ${d} de ${t}…`;
-        });
+        const r = await this.whileWriting(() =>
+          applyFixes(api, this.calendarId, audit, (d, t) => {
+            this.progress = `Corrigiendo ${d} de ${t}…`;
+          }),
+        );
         this.log(`Corregidos: ${r.fixed}.`);
         for (const f of r.failed) this.log(f, true);
         await this.doAudit(api);
@@ -462,6 +497,15 @@ export default defineComponent({
   align-items: center;
   gap: 0.5rem;
   margin: 0;
+}
+
+.gcal-progress {
+  margin: 0;
+}
+
+.gcal-progress-hint {
+  display: block;
+  margin-top: 0.2rem;
 }
 
 .picker-intro {
