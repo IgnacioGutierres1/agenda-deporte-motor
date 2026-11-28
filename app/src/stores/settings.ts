@@ -14,6 +14,9 @@ export function parseRepo(value: string | undefined | null): RepoRef | null {
 
 export type ThemeChoice = 'dark' | 'light' | 'system';
 
+/** Cómo se ordena la Agenda: todas las sesiones por hora, o una tarjeta por evento (las seguidas primero). */
+export type AgendaLayout = 'hora' | 'evento';
+
 /** Piloto seguido: se guarda con sus categorías para armar la agenda sin descargar el índice de pilotos. */
 export interface FollowedDriver {
   id: string;
@@ -58,6 +61,8 @@ export const PERSISTED_SETTINGS = [
   'theme',
   'themeChosen',
   'showWeather',
+  'agendaLayout',
+  'agendaOnlyFollowed',
   'googleClientId',
   'gcalCalendar',
   'githubRepo',
@@ -104,6 +109,10 @@ export const useSettingsStore = defineStore('settings', {
      * Apagado, la app no le pide nada a Open-Meteo.
      */
     showWeather: true,
+    /** Orden de la Agenda: por hora (todas las sesiones en orden) o por evento. */
+    agendaLayout: 'hora' as AgendaLayout,
+    /** Agenda y calendario: solo las categorías seguidas (y las de los pilotos y equipos seguidos). */
+    agendaOnlyFollowed: false,
     /** Client ID OAuth de Google; vacío = el de VITE_GOOGLE_CLIENT_ID. */
     googleClientId: '',
     /** Calendario de Google donde se cargan las sesiones; null = todavía no se eligió (se pregunta al cargar). */
@@ -152,6 +161,12 @@ export const useSettingsStore = defineStore('settings', {
     },
     setShowWeather(on: boolean) {
       this.showWeather = on;
+    },
+    setAgendaLayout(layout: AgendaLayout) {
+      this.agendaLayout = layout;
+    },
+    setAgendaOnlyFollowed(on: boolean) {
+      this.agendaOnlyFollowed = on;
     },
     /** Elige (o, con null, olvida) el calendario de Google de destino. */
     setGcalCalendar(calendar: GcalCalendarRef | null) {

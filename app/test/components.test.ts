@@ -35,6 +35,7 @@ describe('AgendaView', () => {
   }
 
   it('muestra el día de hoy agrupado por evento, con la sesión en vivo', async () => {
+    useSettingsStore().$patch({ agendaLayout: 'evento' });
     const wrapper = await mountAgenda();
     expect(wrapper.find('.day-tab.active').text()).toBe('Hoy');
     const cards = wrapper.findAll('.event-card');
@@ -48,7 +49,7 @@ describe('AgendaView', () => {
   });
 
   it('las categorías seguidas van primero y "Ocultar todas" pliega el resto', async () => {
-    useSettingsStore().$patch({ followedSeries: ['motogp'] });
+    useSettingsStore().$patch({ followedSeries: ['motogp'], agendaLayout: 'evento' });
     const wrapper = await mountAgenda();
     const following = wrapper.find('.following-block');
     expect(following.findAll('.event-card-series').map((c) => c.text())).toEqual(['MotoGP']);
@@ -59,6 +60,7 @@ describe('AgendaView', () => {
   });
 
   it('"Finde" junta las sesiones del fin de semana y los horarios a confirmar', async () => {
+    useSettingsStore().$patch({ agendaLayout: 'evento' });
     const wrapper = await mountAgenda();
     await wrapper.get('.weekend-tab').trigger('click');
     await flushPromises();

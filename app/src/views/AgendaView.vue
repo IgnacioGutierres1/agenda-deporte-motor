@@ -24,16 +24,63 @@
         {{ d.label }}
       </button>
     </nav>
+    <RouterLink to="/calendario" class="day-tab strip-calendar" aria-label="Ver el calendario del mes" title="Calendario" data-test="open-calendar">
+      <AppIcon name="calendar" :size="20" />
+    </RouterLink>
     </div>
 
     <div class="page">
       <DataState />
 
       <template v-if="hasData">
+        <!-- Cómo se ordena: todas las sesiones por hora (predeterminado) o una tarjeta por evento -->
+        <div class="agenda-tools" role="group" aria-label="Cómo ver la agenda">
+          <button
+            type="button"
+            class="pill"
+            :class="{ active: layout === 'hora' }"
+            :aria-pressed="layout === 'hora'"
+            data-test="layout-hora"
+            @click="setAgendaLayout('hora')"
+          >
+            Por hora
+          </button>
+          <button
+            type="button"
+            class="pill"
+            :class="{ active: layout === 'evento' }"
+            :aria-pressed="layout === 'evento'"
+            data-test="layout-evento"
+            @click="setAgendaLayout('evento')"
+          >
+            Por evento
+          </button>
+          <button
+            v-if="layout === 'hora' && followedIds.length"
+            type="button"
+            class="pill"
+            :class="{ active: onlyFollowed }"
+            :aria-pressed="onlyFollowed"
+            data-test="only-followed"
+            @click="setAgendaOnlyFollowed(!onlyFollowed)"
+          >
+            <AppIcon name="star" :size="15" :filled="onlyFollowed" /> Las que sigo
+          </button>
+        </div>
         <p class="zone-note small dim">
           <AppIcon name="clock" :size="14" />
           <span>Horarios en {{ zoneName.charAt(0).toLowerCase() + zoneName.slice(1) }}</span>
         </p>
+
+        <!-- Lo que ya pasó en el día (o en el finde): resultados en una línea -->
+        <DaySummary
+          :key="selectedDay"
+          :items="summaryItems"
+          :title="summaryTitle"
+          :show-day="isWeekend"
+          :date="isWeekend ? '' : selectedDay"
+          :compact="summaryCompact"
+        />
 
         <!-- Día sin sesiones: que quede claro, con la próxima sesión -->
         <section v-if="!agendaCards.length && !stageCards.length && !stagesLoading" class="card flush empty-day" role="status">
@@ -54,6 +101,50 @@
           <p v-else class="card-foot small dim">No hay sesiones publicadas más adelante.</p>
         </section>
 
+        <!-- Por hora: todas las sesiones en una sola lista, en orden -->
+        <template v-if="layout === 'hora'">
+          <section v-if="followedEmpty" class="card flush followed-empty" role="status" data-test="followed-empty">
+            <p class="center dim followed-empty-text">{{ dayIsToday ? 'Hoy' : isWeekend ? 'Este finde' : 'Este día' }} no corren tus categorías</p>
+            <RouterLink v-if="nextFollowed" :to="`/evento/${nextFollowed.event.id}`" class="next-pill">
+              <SeriesCrest :series="nextFollowed.series" :size="22" />
+              <span>
+                <strong>{{ nextFollowed.series.shortName }}</strong>
+                <span class="small dim"> · {{ nextFollowed.event.name }}</span>
+                <span class="block small">{{ nextFollowedWhen }}</span>
+              </span>
+            </RouterLink>
+            <p class="center">
+              <button type="button" class="pill" @click="setAgendaOnlyFollowed(false)">Ver todas las categorías</button>
+            </p>
+          </section>
+          <SessionTimeline
+            v-if="timelineItems.length"
+            :key="`${selectedDay}|${onlyFollowed}`"
+            :items="timelineItems"
+            :collapse-finished="summaryCompact"
+            :show-day="isWeekend"
+            :next-id="nextSessionId"
+            :followed-ids="followedIds"
+            @select="selected = $event"
+          />
+          <!-- Rally sin horas de largada (Dakar): la etapa de cada día -->
+          <EventCard
+            v-for="c in timelineStageCards"
+            :key="c.key"
+            :series="c.series"
+            :event="c.event"
+            :items="[]"
+            :stage-days="c.rows"
+            :show-day="isWeekend"
+            :collapsed="isCollapsed(c.key, false)"
+            @toggle="toggle(c.key, false)"
+          />
+          <PendingList v-if="timelinePending.length" :items="timelinePending" :title="pendingTitle" />
+          <StarterPack v-if="!followedIds.length" variant="chips" />
+        </template>
+
+        <!-- Por evento: lo seguido primero, una tarjeta por evento -->
+        <template v-else>
         <!-- Siguiendo -->
         <section class="following-block">
           <h2 class="block-title">Siguiendo</h2>
@@ -143,6 +234,7 @@
           />
           <PendingList v-if="otherPending.length" :items="otherPending" :title="pendingTitle" />
         </template>
+        </template>
       </template>
     </div>
 
@@ -160,11 +252,14 @@ import type { MotorEvent, Series } from '@dm/shared';
 import AppIcon from '../components/AppIcon.vue';
 import CountdownBadge from '../components/CountdownBadge.vue';
 import DataState from '../components/DataState.vue';
+import DaySummary from '../components/DaySummary.vue';
 import EventCard from '../components/EventCard.vue';
 import PendingList from '../components/PendingList.vue';
 import SeriesCrest from '../components/SeriesCrest.vue';
 import SessionSheet from '../components/SessionSheet.vue';
+import SessionTimeline from '../components/SessionTimeline.vue';
 import StarterPack from '../components/StarterPack.vue';
+import { summaryTitle } from '../lib/daySummary.ts';
 import { useScheduleStore } from '../stores/schedule.ts';
 import { useSettingsStore } from '../stores/settings.ts';
 import { stagesKey, useStagesStore } from '../stores/stages.ts';
@@ -183,10 +278,13 @@ import { zoneDisplayName, fixMonthAbbr } from '../lib/format.ts';
 import { centerChild, tabStrip } from '../lib/tabStrip.ts';
 import type { GridItem, PendingItem } from '../lib/grid.ts';
 
-/** Pantalla principal: franja de días y sesiones agrupadas por evento (estilo FotMob). */
+/**
+ * Pantalla principal: franja de días, "Lo que pasó" y las sesiones del día, por hora (todas en orden, lo
+ * predeterminado) o agrupadas por evento con lo seguido primero (estilo FotMob).
+ */
 export default defineComponent({
   name: 'AgendaView',
-  components: { AppIcon, CountdownBadge, DataState, EventCard, PendingList, SeriesCrest, SessionSheet, StarterPack },
+  components: { AppIcon, CountdownBadge, DataState, DaySummary, EventCard, PendingList, SeriesCrest, SessionSheet, SessionTimeline, StarterPack },
   directives: { tabStrip },
   data() {
     return {
@@ -199,8 +297,43 @@ export default defineComponent({
     };
   },
   computed: {
-    ...mapState(useScheduleStore, ['hasData', 'strip', 'selectedDay', 'today', 'agendaCards', 'agendaPending', 'agendaNext', 'schedule', 'now', 'seriesById', 'agendaPeriod', 'visibleSeriesPredicate']),
-    ...mapState(useSettingsStore, { followedIds: 'followedSeriesIds', timeZone: 'timeZone' }),
+    ...mapState(useScheduleStore, ['hasData', 'strip', 'selectedDay', 'today', 'agendaItems', 'agendaCards', 'agendaPending', 'agendaNext', 'schedule', 'now', 'seriesById', 'agendaPeriod', 'visibleSeriesPredicate']),
+    ...mapState(useSettingsStore, { followedIds: 'followedSeriesIds', timeZone: 'timeZone', layout: 'agendaLayout', onlyFollowedSetting: 'agendaOnlyFollowed' }),
+    // ── Por hora ──
+    /** Filtro "Las que sigo": solo tiene sentido (y solo se aplica) si se sigue algo y en la vista por hora. */
+    onlyFollowed(): boolean {
+      return this.onlyFollowedSetting && this.followedIds.length > 0;
+    },
+    followedSet(): Set<string> {
+      return new Set(this.followedIds);
+    },
+    /** Sesiones de la lista por hora (ya vienen en orden de hora). */
+    timelineItems(): GridItem[] {
+      if (this.layout !== 'hora' || !this.onlyFollowed) return this.agendaItems;
+      return this.agendaItems.filter((i) => this.followedSet.has(i.series.id));
+    },
+    timelineStageCards(): StageAgendaCard[] {
+      return this.onlyFollowed ? this.followedStageCards : this.stageCards;
+    },
+    timelinePending(): PendingItem[] {
+      return this.onlyFollowed ? this.followedPending : [...this.followedPending, ...this.otherPending];
+    },
+    /** Con "Las que sigo": ese día corren otras categorías, pero ninguna de las seguidas. */
+    followedEmpty(): boolean {
+      if (!this.onlyFollowed || this.timelineItems.length || this.timelineStageCards.length || this.timelinePending.length) return false;
+      return this.agendaCards.length > 0 || this.stageCards.length > 0 || this.agendaPending.length > 0;
+    },
+    /** "Lo que pasó": con el mismo filtro que la lista. */
+    summaryItems(): GridItem[] {
+      return this.timelineItems;
+    },
+    /** Mientras quedan sesiones por correr en el día (o el finde), el resumen va acotado a lo último. */
+    summaryCompact(): boolean {
+      return this.summaryItems.some((i) => !i.finished);
+    },
+    summaryTitle(): string {
+      return summaryTitle(this.selectedDay, this.today, this.timeZone);
+    },
     ...mapState(useStagesStore, { stageFiles: 'files' }),
     /** Días de la franja (el "Finde" va fijo a la izquierda). */
     days() {
@@ -245,11 +378,9 @@ export default defineComponent({
     /** Próxima sesión (que todavía no empezó) del día o del finde elegido: se destaca con su cuenta regresiva. */
     nextSessionId(): string {
       let best: GridItem | undefined;
-      for (const card of this.agendaCards) {
-        for (const item of card.items) {
-          if (item.live || item.finished || item.session.startUtc <= this.now) continue;
-          if (!best || item.session.startUtc < best.session.startUtc) best = item;
-        }
+      for (const item of this.timelineItems) {
+        if (item.live || item.finished || item.session.startUtc <= this.now) continue;
+        if (!best || item.session.startUtc < best.session.startUtc) best = item;
       }
       return best?.session.id ?? '';
     },
@@ -374,6 +505,7 @@ export default defineComponent({
   },
   methods: {
     ...mapActions(useScheduleStore, ['setAgendaDay']),
+    ...mapActions(useSettingsStore, ['setAgendaLayout', 'setAgendaOnlyFollowed']),
     ...mapActions(useStagesStore, { loadStages: 'load' }),
     isCollapsed(key: string, _other: boolean): boolean {
       return this.toggled.includes(key);
@@ -461,6 +593,36 @@ export default defineComponent({
 
 .weekend-tab:not(.active) {
   color: var(--accent);
+}
+
+/* Acceso al calendario del mes, fijo a la derecha de la franja (como en FotMob). */
+.strip-calendar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid var(--border) !important;
+  color: var(--accent);
+}
+
+.strip-calendar:hover {
+  text-decoration: none;
+}
+
+.agenda-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+  margin: 0.15rem 0 0.5rem;
+}
+
+.followed-empty {
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 0.85rem 0.25rem;
+}
+
+.followed-empty-text {
+  margin: 0.4rem 0 0;
 }
 
 .following-block {

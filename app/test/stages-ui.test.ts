@@ -411,7 +411,7 @@ describe('Agenda: rally sin horas de largada', () => {
   it('si se sigue la categoría, la etapa del día va en "Siguiendo"; y cuenta al plegar', async () => {
     setup(DAKAR_NOW);
     stubData();
-    useSettingsStore().$patch({ followedSeries: ['dakar'] });
+    useSettingsStore().$patch({ followedSeries: ['dakar'], agendaLayout: 'evento' });
     const wrapper = await mountAt(AgendaView, '/');
     const following = wrapper.get('.following-block');
     expect(following.findAll('.event-card-series').map((c) => c.text())).toEqual(['Dakar']);
@@ -441,6 +441,7 @@ describe('Agenda: rally sin horas de largada', () => {
   it('WRC con horarios: las sesiones de tipo etapa van como cualquier sesión, con la superficie en la tarjeta', async () => {
     setup(WRC_NOW);
     const fetchMock = stubData();
+    useSettingsStore().$patch({ agendaLayout: 'evento' });
     const wrapper = await mountAt(AgendaView, '/');
     const card = wrapper.findAll('.event-card').find((c) => c.text().includes('WRC'))!;
     expect(card.get('.surface-badge').text()).toContain('Asfalto');
