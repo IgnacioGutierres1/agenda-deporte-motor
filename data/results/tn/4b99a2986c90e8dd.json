@@ -1,7 +1,7 @@
 {
   "seriesId": "tn",
   "eventId": "4b99a2986c90e8dd",
-  "updatedAt": "2026-11-28T19:40:33Z",
+  "updatedAt": "2026-11-28T21:53:49Z",
   "sessions": [
     {
       "sessionId": "a5b095782a0d17d9",
@@ -1289,6 +1289,258 @@
         "kind": "html",
         "method": "directo",
         "fetchedAt": "2026-11-28T19:40:33Z"
+      }
+    },
+    {
+      "sessionId": "133859b07cf2dd27",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "123",
+          "driver": "Lambiris, Mauricio",
+          "vehicle": "Ford Focus",
+          "laps": 3,
+          "bestLap": "1:35.280"
+        },
+        {
+          "pos": 2,
+          "number": "79",
+          "driver": "Chapur, Facundo",
+          "vehicle": "Honda Civic",
+          "laps": 1,
+          "gap": "+0.105",
+          "bestLap": "1:35.385"
+        },
+        {
+          "pos": 3,
+          "number": "24",
+          "driver": "Gomez, Sebastian",
+          "vehicle": "VW Vento GLI",
+          "laps": 2,
+          "gap": "+0.140",
+          "bestLap": "1:35.420"
+        },
+        {
+          "pos": 4,
+          "number": "99",
+          "driver": "Damiani, Bautista",
+          "vehicle": "VW Vento GLI",
+          "laps": 1,
+          "gap": "+0.278",
+          "bestLap": "1:35.558"
+        },
+        {
+          "pos": 5,
+          "number": "238",
+          "driver": "Franetovich, Ever",
+          "vehicle": "Ford Focus",
+          "laps": 3,
+          "gap": "+0.324",
+          "bestLap": "1:35.604"
+        },
+        {
+          "pos": 6,
+          "number": "86",
+          "driver": "Canapino, Agustin",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 1,
+          "gap": "+0.366",
+          "bestLap": "1:35.646"
+        },
+        {
+          "pos": 7,
+          "number": "9",
+          "driver": "Yannantuoni, Fabian",
+          "vehicle": "Ford Focus",
+          "laps": 3,
+          "gap": "+0.429",
+          "bestLap": "1:35.709"
+        },
+        {
+          "pos": 8,
+          "number": "7",
+          "driver": "Domenech, Alfonso",
+          "vehicle": "Honda Civic",
+          "laps": 1,
+          "gap": "+0.433",
+          "bestLap": "1:35.713"
+        },
+        {
+          "pos": 9,
+          "number": "88",
+          "driver": "Marques, Facundo",
+          "vehicle": "Ford Focus",
+          "laps": 4,
+          "gap": "+0.462",
+          "bestLap": "1:35.742"
+        },
+        {
+          "pos": 10,
+          "number": "83",
+          "driver": "Ardusso, Facundo",
+          "vehicle": "Toyota Corolla",
+          "laps": 1,
+          "gap": "+0.595",
+          "bestLap": "1:35.875"
+        },
+        {
+          "pos": 11,
+          "number": "144",
+          "driver": "Pernia, Leonel",
+          "vehicle": "Ford Focus",
+          "laps": 1,
+          "gap": "+0.645",
+          "bestLap": "1:35.925"
+        },
+        {
+          "pos": 12,
+          "number": "231",
+          "driver": "Urcera, Jose Manuel",
+          "vehicle": "Honda Civic",
+          "laps": 4,
+          "gap": "+0.670",
+          "bestLap": "1:35.950"
+        },
+        {
+          "pos": 13,
+          "number": "19",
+          "driver": "Vicino, Lucas",
+          "vehicle": "Toyota Corolla",
+          "laps": 4,
+          "gap": "+0.737",
+          "bestLap": "1:36.017"
+        },
+        {
+          "pos": 14,
+          "number": "89",
+          "driver": "Olmedo, Jeremias",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 4,
+          "gap": "+0.768",
+          "bestLap": "1:36.048"
+        },
+        {
+          "pos": 15,
+          "number": "169",
+          "driver": "Quevedo, Braian",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 4,
+          "gap": "+0.833",
+          "bestLap": "1:36.113"
+        },
+        {
+          "pos": 16,
+          "number": "152",
+          "driver": "Martinez, Thiago",
+          "vehicle": "Ford Focus",
+          "laps": 3,
+          "gap": "+0.933",
+          "bestLap": "1:36.213"
+        },
+        {
+          "pos": 17,
+          "number": "11",
+          "driver": "Castellano, Jonatan",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 3,
+          "gap": "+0.991",
+          "bestLap": "1:36.271"
+        },
+        {
+          "pos": 18,
+          "number": "96",
+          "driver": "Benvenuti, Juan Cruz",
+          "vehicle": "VW Vento GLI",
+          "laps": 3,
+          "gap": "+0.999",
+          "bestLap": "1:36.279"
+        },
+        {
+          "pos": 19,
+          "number": "8",
+          "driver": "Gassmann, Joel",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 4,
+          "gap": "+1.216",
+          "bestLap": "1:36.496"
+        },
+        {
+          "pos": 20,
+          "number": "177",
+          "driver": "Gonzalez, Leandro",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 4,
+          "gap": "+1.245",
+          "bestLap": "1:36.525"
+        },
+        {
+          "pos": 21,
+          "number": "18",
+          "driver": "Larrauri, Leonel",
+          "vehicle": "Honda Civic",
+          "laps": 4,
+          "gap": "+1.379",
+          "bestLap": "1:36.659"
+        },
+        {
+          "pos": 22,
+          "number": "46",
+          "driver": "Ciaurro, Miguel",
+          "vehicle": "VW Virtus",
+          "laps": 4,
+          "gap": "+1.508",
+          "bestLap": "1:36.788"
+        },
+        {
+          "pos": 23,
+          "number": "72",
+          "driver": "Tedeschi, Lucas",
+          "vehicle": "Ford Focus",
+          "laps": 3,
+          "gap": "+1.776",
+          "bestLap": "1:37.056"
+        },
+        {
+          "pos": 24,
+          "number": "16",
+          "driver": "Munoz Marchesi, Matias",
+          "vehicle": "VW Vento",
+          "laps": 3,
+          "gap": "+2.001",
+          "bestLap": "1:37.281"
+        },
+        {
+          "pos": 25,
+          "number": "66",
+          "driver": "Percaz, Adrian",
+          "vehicle": "Ford Focus",
+          "laps": 4,
+          "gap": "+2.111",
+          "bestLap": "1:37.391"
+        },
+        {
+          "pos": 26,
+          "number": "2",
+          "driver": "Barrio, Jorge",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 1,
+          "gap": "+5.144",
+          "bestLap": "1:40.424"
+        },
+        {
+          "pos": 27,
+          "number": "1",
+          "driver": "Santero, Julian",
+          "vehicle": "VW Virtus",
+          "laps": 1
+        }
+      ],
+      "source": {
+        "url": "https://apat.org.ar/resultados/c3/2026-11-29",
+        "title": "GENERAL CLASIFICACIÓN C3 — Autódromo Ciudad de Viedma (VIEDMA, Río Negro)",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-11-28T21:53:49Z"
       }
     }
   ]
