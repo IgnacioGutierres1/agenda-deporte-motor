@@ -68,7 +68,9 @@ describe('calendarios de la cuenta', () => {
   });
 
   it('canWrite: sí con permiso de edición; no si se borró, perdió el permiso o ya no existe', async () => {
-    const api = (body: unknown, status = 200) => new CalendarApi('tok', vi.fn<typeof fetch>().mockResolvedValue(json(body, status)));
+    // Sin esperas reales: un 500 se reintenta antes de darse por vencido.
+    const api = (body: unknown, status = 200) =>
+      new CalendarApi('tok', vi.fn<typeof fetch>().mockImplementation(async () => json(body, status)), async () => undefined);
     await expect(api({ id: 'a', accessRole: 'writer' }).canWrite('a')).resolves.toBe(true);
     await expect(api({ id: 'a', accessRole: 'owner' }).canWrite('a')).resolves.toBe(true);
     await expect(api({ id: 'a', accessRole: 'reader' }).canWrite('a')).resolves.toBe(false);
