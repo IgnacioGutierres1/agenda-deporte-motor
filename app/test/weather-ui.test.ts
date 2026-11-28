@@ -454,8 +454,8 @@ describe('la Agenda no pide clima', () => {
     const wrapper = mount(AgendaView, { global: { plugins: [pinia, router] }, attachTo: document.body });
     await flushPromises();
     expect(stub.weatherCalls()).toHaveLength(0);
-    // Primera tarjeta: TC en San Nicolás (en vivo).
-    await wrapper.get('.session-line-btn').trigger('click');
+    // La sesión en vivo: TC en San Nicolás.
+    await wrapper.get('.session-line.live .session-line-btn').trigger('click');
     await flushPromises();
     expect(stub.weatherCalls()).toHaveLength(1);
     expect(stub.weatherCalls()[0]).toContain('latitude=-33.37&longitude=-60.25');

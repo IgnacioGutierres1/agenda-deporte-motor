@@ -181,7 +181,7 @@ export default defineComponent({
             ? 'El enlace de mudanza no traía ajustes válidos; no se cambió nada.'
             : '',
       nav: [
-        { to: '/', label: 'Agenda', icon: 'calendar', match: ['/evento', '/exportar', '/en-vivo'] },
+        { to: '/', label: 'Agenda', icon: 'calendar', match: ['/evento', '/exportar', '/en-vivo', '/calendario'] },
         { to: '/noticias', label: 'Noticias', icon: 'news', match: [] },
         { to: '/categorias', label: 'Categorías', icon: 'trophy', match: ['/categoria', '/circuito'] },
         { to: '/siguiendo', label: 'Siguiendo', icon: 'star', match: ['/piloto'] },

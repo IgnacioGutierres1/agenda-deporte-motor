@@ -92,7 +92,7 @@ describe('pilotos', () => {
   });
 
   it('la agenda pone primero las categorías de los pilotos seguidos', async () => {
-    useSettingsStore().$patch({ followedDrivers: [{ id: 'x', name: 'Piloto MotoGP', seriesIds: ['motogp'] }] });
+    useSettingsStore().$patch({ followedDrivers: [{ id: 'x', name: 'Piloto MotoGP', seriesIds: ['motogp'] }], agendaLayout: 'evento' });
     const router = makeRouter();
     await router.push('/');
     const wrapper = mount(AgendaView, { global: { plugins: [pinia, router] } });

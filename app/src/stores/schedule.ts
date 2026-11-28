@@ -24,6 +24,7 @@ import {
 import { useSettingsStore } from './settings.ts';
 import { buildCircuits, type Circuit } from '../lib/circuits.ts';
 import {
+  WEEKEND,
   agendaPeriod,
   dayStrip,
   groupByEvent,
@@ -156,8 +157,17 @@ export const useScheduleStore = defineStore('schedule', {
     selectedDay(state): AgendaDay {
       return state.agendaDay || this.today;
     },
+    /** Franja de días: una semana atrás y un mes adelante, estirada hasta el día elegido si cae afuera (desde el calendario). */
     strip(state): StripDay[] {
-      return dayStrip(state.now, useSettingsStore().timeZone);
+      const zone = useSettingsStore().timeZone;
+      let back = 7;
+      let ahead = 30;
+      if (state.agendaDay && state.agendaDay !== WEEKEND) {
+        const diff = Math.round(DateTime.fromISO(state.agendaDay, { zone }).diff(DateTime.fromISO(this.today, { zone }), 'days').days);
+        back = Math.max(back, -diff);
+        ahead = Math.max(ahead, diff);
+      }
+      return dayStrip(state.now, zone, back, ahead);
     },
     agendaPeriod(state): Period {
       return agendaPeriod(this.selectedDay, state.now, useSettingsStore().timeZone);

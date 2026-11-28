@@ -140,7 +140,7 @@ describe('seguir equipos: pantallas', () => {
   });
 
   it('la agenda pone primero las categorías de los equipos seguidos', async () => {
-    useSettingsStore().$patch({ followedTeams: [{ id: 'team-wrt', name: 'Team WRT', seriesIds: ['motogp'] }] });
+    useSettingsStore().$patch({ followedTeams: [{ id: 'team-wrt', name: 'Team WRT', seriesIds: ['motogp'] }], agendaLayout: 'evento' });
     const router = makeRouter();
     await router.push('/');
     const wrapper = mount(AgendaView, { global: { plugins: [pinia, router] } });
