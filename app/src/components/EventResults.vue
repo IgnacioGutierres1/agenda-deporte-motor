@@ -78,7 +78,7 @@
                 </template>
               </span>
               <span v-if="row.team || row.vehicle" class="podium-team small dim">{{ row.team ?? row.vehicle }}</span>
-              <span v-if="row.time || row.gap" class="podium-time small">{{ row.time ?? row.gap }}</span>
+              <span v-if="row.time || row.gap" class="podium-time small">{{ timeText(row) }}</span>
             </li>
           </ol>
           <!-- En la general de una carrera con clases: el ganador de cada clase. -->
@@ -144,56 +144,60 @@
               </span>
             </span>
           </p>
-          <table class="data results" :class="{ 'with-classes': classes.length }">
-            <thead>
-              <tr>
-                <th class="num" :title="activeClass ? `Puesto en ${activeClass}` : undefined">#</th>
-                <th class="name-col">{{ crews ? 'Pilotos' : 'Piloto' }}</th>
-                <th v-if="activeClass" class="num" title="Puesto en la general">Gral.</th>
-                <th v-if="hasCol(viewRows, 'laps')" class="num">V</th>
-                <th class="num">Tiempo</th>
-                <th v-if="hasCol(viewRows, 'points')" class="num">Pts</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr
-                v-for="(row, i) in viewRows"
-                :key="i"
-                :class="{ podium: isTop(row), linked: !!singleLink(row.driver) }"
-                @click="openRow($event, row.driver)"
-              >
-                <td class="num pos">{{ activeClass ? (row.classPos ?? row.status ?? '—') : (row.pos ?? row.status ?? '—') }}</td>
-                <td class="name-td">
-                  <RouterLink v-if="singleLink(row.driver)" :to="singleLink(row.driver)" class="name-cell row-link">
-                    <span v-if="row.number" class="car-number">{{ row.number }}</span>
-                    <span class="grow">
-                      <span class="row-name">{{ row.driver }}</span>
-                      <span v-if="row.team || row.vehicle" class="small dim team">{{ row.team ?? row.vehicle }}</span>
-                      <span v-if="!activeClass && row.class && classes.length" class="class-chip" :class="`tone-${toneOf(row.class)}`" :title="classTitle(row)">{{ row.class }}</span>
-                    </span>
-                  </RouterLink>
-                  <div v-else class="name-cell row-link">
-                    <span v-if="row.number" class="car-number">{{ row.number }}</span>
-                    <span class="grow">
-                      <span class="row-name crew-names">
-                        <template v-for="(m, j) in membersOf(row.driver)" :key="j">
-                          <template v-if="j > 0"> / </template>
-                          <RouterLink v-if="m.link" :to="m.link" class="crew-member">{{ m.name }}</RouterLink>
-                          <template v-else>{{ m.name }}</template>
-                        </template>
+          <!-- Si en un teléfono angosto no entra (clases, puesto en la general), se desliza de costado: nunca se aprieta el nombre. -->
+          <div class="results-scroll">
+            <table class="data results" :class="{ 'with-classes': classes.length }">
+              <thead>
+                <tr>
+                  <th class="num" :title="activeClass ? `Puesto en ${activeClass}` : undefined">#</th>
+                  <th class="name-col">{{ crews ? 'Pilotos' : 'Piloto' }}</th>
+                  <th v-if="activeClass" class="num" title="Puesto en la general">Gral.</th>
+                  <th v-if="hasCol(viewRows, 'laps')" class="num laps-col" title="Vueltas">V</th>
+                  <th class="num">Tiempo</th>
+                  <th v-if="hasCol(viewRows, 'points')" class="num">Pts</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr
+                  v-for="(row, i) in viewRows"
+                  :key="i"
+                  :class="{ podium: isTop(row), linked: !!singleLink(row.driver) }"
+                  @click="openRow($event, row.driver)"
+                >
+                  <!-- Sin puesto: el código corto del estado (DNF, DSQ…), con su significado al tocarlo -->
+                  <td class="num pos" :title="statusTitle(row)">{{ posText(row) }}</td>
+                  <td class="name-td">
+                    <RouterLink v-if="singleLink(row.driver)" :to="singleLink(row.driver)" class="name-cell row-link">
+                      <span v-if="row.number" class="car-number">{{ row.number }}</span>
+                      <span class="grow">
+                        <span class="row-name">{{ row.driver }}</span>
+                        <span v-if="row.team || row.vehicle" class="small dim team">{{ row.team ?? row.vehicle }}</span>
+                        <span v-if="!activeClass && row.class && classes.length" class="class-chip" :class="`tone-${toneOf(row.class)}`" :title="classTitle(row)">{{ row.class }}</span>
                       </span>
-                      <span v-if="row.team || row.vehicle" class="small dim team">{{ row.team ?? row.vehicle }}</span>
-                      <span v-if="!activeClass && row.class && classes.length" class="class-chip" :class="`tone-${toneOf(row.class)}`" :title="classTitle(row)">{{ row.class }}</span>
-                    </span>
-                  </div>
-                </td>
-                <td v-if="activeClass" class="num small dim">{{ row.pos ?? '' }}</td>
-                <td v-if="hasCol(viewRows, 'laps')" class="num">{{ row.laps ?? '' }}</td>
-                <td class="num small">{{ row.time ?? row.gap ?? (row.pos === null ? row.status ?? '' : '') }}</td>
-                <td v-if="hasCol(viewRows, 'points')" class="num">{{ row.points ?? '' }}</td>
-              </tr>
-            </tbody>
-          </table>
+                    </RouterLink>
+                    <div v-else class="name-cell row-link">
+                      <span v-if="row.number" class="car-number">{{ row.number }}</span>
+                      <span class="grow">
+                        <span class="row-name crew-names">
+                          <template v-for="(m, j) in membersOf(row.driver)" :key="j">
+                            <template v-if="j > 0"> / </template>
+                            <RouterLink v-if="m.link" :to="m.link" class="crew-member">{{ m.name }}</RouterLink>
+                            <template v-else>{{ m.name }}</template>
+                          </template>
+                        </span>
+                        <span v-if="row.team || row.vehicle" class="small dim team">{{ row.team ?? row.vehicle }}</span>
+                        <span v-if="!activeClass && row.class && classes.length" class="class-chip" :class="`tone-${toneOf(row.class)}`" :title="classTitle(row)">{{ row.class }}</span>
+                      </span>
+                    </div>
+                  </td>
+                  <td v-if="activeClass" class="num small dim">{{ row.pos ?? '' }}</td>
+                  <td v-if="hasCol(viewRows, 'laps')" class="num laps-col">{{ row.laps ?? '' }}</td>
+                  <td class="num small">{{ timeText(row) }}</td>
+                  <td v-if="hasCol(viewRows, 'points')" class="num">{{ row.points ?? '' }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <div class="card-foot"><SourceLink :source="current.source" /></div>
         </div>
       </template>
@@ -232,6 +236,7 @@ import {
   type ClassRow,
 } from '../lib/classes.ts';
 import { finishedWithoutResults, officialResultsUrl } from '../lib/resultsInfo.ts';
+import { resultTimeText, statusCode, statusMeaning } from '../lib/resultStatus.ts';
 import { hostOf } from '../lib/bios.ts';
 
 interface Chip {
@@ -434,6 +439,20 @@ export default defineComponent({
       const p = this.placeOf(row);
       return p !== null && p !== undefined && p <= 3;
     },
+    /** Puesto (el de la clase si hay una elegida) o, sin puesto, el código corto del estado. */
+    posText(row: ClassRow): string {
+      const p = this.placeOf(row);
+      if (p !== null && p !== undefined) return String(p);
+      return statusCode(row.status) ?? '—';
+    },
+    statusTitle(row: ClassRow): string | undefined {
+      const p = this.placeOf(row);
+      if (p !== null && p !== undefined) return this.activeClass ? `Puesto en ${this.activeClass}` : undefined;
+      return statusMeaning(row.status) || undefined;
+    },
+    timeText(row: ResultRow): string {
+      return resultTimeText(row);
+    },
     toneOf(cls: string): number {
       return classTone(this.classes, cls);
     },
@@ -526,6 +545,45 @@ table.data.results .class-chip {
   font: inherit;
   font-size: 0.7rem;
   font-weight: 800;
+}
+
+.results-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/*
+ * Los nombres bajan de renglón entre palabras, no letra por letra: con "anywhere" la tabla podía achicar la columna
+ * del piloto a una sola letra cuando otra columna se ensanchaba.
+ */
+table.data.results .row-link {
+  overflow-wrap: break-word;
+}
+
+/* El equipo, en un renglón con "…": no ensancha la columna ni hace filas de cinco renglones en el teléfono. */
+table.data.results .name-cell .team {
+  width: 0;
+  min-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* En el teléfono: menos aire entre columnas y sin la de vueltas (la diferencia ya dice "+1 vuelta"). */
+@media (max-width: 420px) {
+  table.data.results th,
+  table.data.results td,
+  table.data.results .row-link {
+    padding-inline: 0.45rem;
+  }
+
+  table.data.results tr td.name-td {
+    padding: 0;
+  }
+
+  table.data.results .laps-col {
+    display: none;
+  }
 }
 
 table.data.results tr.podium td.pos {
