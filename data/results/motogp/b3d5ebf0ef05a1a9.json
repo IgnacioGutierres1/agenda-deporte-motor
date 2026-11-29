@@ -1,7 +1,7 @@
 {
   "seriesId": "motogp",
   "eventId": "b3d5ebf0ef05a1a9",
-  "updatedAt": "2026-11-29T11:39:02Z",
+  "updatedAt": "2026-11-29T17:29:47Z",
   "sessions": [
     {
       "sessionId": "37cdf9a4d9114c4f",
@@ -1463,6 +1463,235 @@
         "kind": "api",
         "method": "directo",
         "fetchedAt": "2026-11-29T11:39:02Z"
+      }
+    },
+    {
+      "sessionId": "d507ddfd8be139f8",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "25",
+          "driver": "Raul Fernandez",
+          "team": "SuperFile Trackhouse MotoGP Team",
+          "vehicle": "Aprilia",
+          "laps": 27,
+          "time": "40:46.900",
+          "points": 25
+        },
+        {
+          "pos": 2,
+          "number": "93",
+          "driver": "Marc Marquez",
+          "team": "Ducati Lenovo Team",
+          "vehicle": "Ducati",
+          "laps": 27,
+          "gap": "+2.200",
+          "points": 20
+        },
+        {
+          "pos": 3,
+          "number": "37",
+          "driver": "Pedro Acosta",
+          "team": "Red Bull KTM Factory Racing",
+          "vehicle": "KTM",
+          "laps": 27,
+          "gap": "+2.418",
+          "points": 16
+        },
+        {
+          "pos": 4,
+          "number": "72",
+          "driver": "Marco Bezzecchi",
+          "team": "Aprilia Racing",
+          "vehicle": "Aprilia",
+          "laps": 27,
+          "gap": "+3.660",
+          "points": 13
+        },
+        {
+          "pos": 5,
+          "number": "89",
+          "driver": "Jorge Martin",
+          "team": "Aprilia Racing",
+          "vehicle": "Aprilia",
+          "laps": 27,
+          "gap": "+7.555",
+          "points": 11
+        },
+        {
+          "pos": 6,
+          "number": "79",
+          "driver": "Ai Ogura",
+          "team": "SuperFile Trackhouse MotoGP Team",
+          "vehicle": "Aprilia",
+          "laps": 27,
+          "gap": "+10.309",
+          "points": 10
+        },
+        {
+          "pos": 7,
+          "number": "54",
+          "driver": "Fermin Aldeguer",
+          "team": "BK8 Gresini Racing MotoGP",
+          "vehicle": "Ducati",
+          "laps": 27,
+          "gap": "+11.687",
+          "points": 9
+        },
+        {
+          "pos": 8,
+          "number": "23",
+          "driver": "Enea Bastianini",
+          "team": "Red Bull KTM Tech3",
+          "vehicle": "KTM",
+          "laps": 27,
+          "gap": "+16.274",
+          "points": 8
+        },
+        {
+          "pos": 9,
+          "number": "49",
+          "driver": "Fabio Di Giannantonio",
+          "team": "Pertamina Enduro VR46 Racing Team",
+          "vehicle": "Ducati",
+          "laps": 27,
+          "gap": "+18.593",
+          "points": 7
+        },
+        {
+          "pos": 10,
+          "number": "36",
+          "driver": "Joan Mir",
+          "team": "Honda HRC Castrol",
+          "vehicle": "Honda",
+          "laps": 27,
+          "gap": "+20.308",
+          "points": 6
+        },
+        {
+          "pos": 11,
+          "number": "44",
+          "driver": "Pol Espargaro",
+          "team": "Red Bull KTM Tech3",
+          "vehicle": "KTM",
+          "laps": 27,
+          "gap": "+23.544",
+          "points": 5
+        },
+        {
+          "pos": 12,
+          "number": "11",
+          "driver": "Diogo Moreira",
+          "team": "Pro Honda LCR",
+          "vehicle": "Honda",
+          "laps": 27,
+          "gap": "+24.271",
+          "points": 4
+        },
+        {
+          "pos": 13,
+          "number": "5",
+          "driver": "Johann Zarco",
+          "team": "Castrol Honda LCR",
+          "vehicle": "Honda",
+          "laps": 27,
+          "gap": "+24.687",
+          "points": 3
+        },
+        {
+          "pos": 14,
+          "number": "20",
+          "driver": "Fabio Quartararo",
+          "team": "Monster Energy Yamaha MotoGP Team",
+          "vehicle": "Yamaha",
+          "laps": 27,
+          "gap": "+24.776",
+          "points": 2
+        },
+        {
+          "pos": 15,
+          "number": "10",
+          "driver": "Luca Marini",
+          "team": "Honda HRC Castrol",
+          "vehicle": "Honda",
+          "laps": 27,
+          "gap": "+28.310",
+          "points": 1
+        },
+        {
+          "pos": 16,
+          "number": "21",
+          "driver": "Franco Morbidelli",
+          "team": "Pertamina Enduro VR46 Racing Team",
+          "vehicle": "Ducati",
+          "laps": 27,
+          "gap": "+33.048",
+          "points": 0
+        },
+        {
+          "pos": 17,
+          "number": "33",
+          "driver": "Brad Binder",
+          "team": "Red Bull KTM Factory Racing",
+          "vehicle": "KTM",
+          "laps": 27,
+          "gap": "+36.166",
+          "points": 0
+        },
+        {
+          "pos": 18,
+          "number": "42",
+          "driver": "Alex Rins",
+          "team": "Monster Energy Yamaha MotoGP Team",
+          "vehicle": "Yamaha",
+          "laps": 27,
+          "gap": "+42.980",
+          "points": 0
+        },
+        {
+          "pos": 19,
+          "number": "47",
+          "driver": "Augusto Fernandez",
+          "team": "Prima Pramac Yamaha MotoGP",
+          "vehicle": "Yamaha",
+          "laps": 27,
+          "gap": "+43.320",
+          "points": 0
+        },
+        {
+          "pos": 20,
+          "number": "43",
+          "driver": "Jack Miller",
+          "team": "Prima Pramac Yamaha MotoGP",
+          "vehicle": "Yamaha",
+          "laps": 27,
+          "gap": "+58.364",
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "27",
+          "driver": "Iker Lecuona",
+          "team": "Ducati Lenovo Team",
+          "vehicle": "Ducati",
+          "laps": 5,
+          "points": 0
+        }
+      ],
+      "conditions": {
+        "airC": 16,
+        "trackC": 19,
+        "humidity": 59,
+        "track": "Seca",
+        "weather": "Parcialmente nublado"
+      },
+      "source": {
+        "url": "https://www.motogp.com/en/gp-results/2026/val/motogp/rac/classification",
+        "title": "MotoGP.com – Resultados VAL MotoGP RAC",
+        "kind": "api",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T17:29:47Z"
       }
     }
   ]

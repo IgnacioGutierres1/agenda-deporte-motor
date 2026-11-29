@@ -1,7 +1,7 @@
 {
   "seriesId": "moto2",
   "eventId": "4cb316d0e4b35300",
-  "updatedAt": "2026-11-28T17:25:50Z",
+  "updatedAt": "2026-11-29T17:29:47Z",
   "sessions": [
     {
       "sessionId": "d884eea96d01c009",
@@ -1256,6 +1256,305 @@
         "kind": "api",
         "method": "directo",
         "fetchedAt": "2026-11-28T17:25:50Z"
+      }
+    },
+    {
+      "sessionId": "80344ffe5c8bb2b2",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "81",
+          "driver": "Senna Agius",
+          "team": "LIQUI MOLY Dynavolt Intact GP",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "time": "34:09.493",
+          "points": 25
+        },
+        {
+          "pos": 2,
+          "number": "28",
+          "driver": "Izan Guevara",
+          "team": "BLU CRU Pramac Yamaha Moto2",
+          "vehicle": "Boscoscuro",
+          "laps": 22,
+          "gap": "+5.338",
+          "points": 20
+        },
+        {
+          "pos": 3,
+          "number": "18",
+          "driver": "Manuel Gonzalez",
+          "team": "LIQUI MOLY Dynavolt Intact GP",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+6.859",
+          "points": 16
+        },
+        {
+          "pos": 4,
+          "number": "32",
+          "driver": "Luca Lunetta",
+          "team": "BETA Tools SpeedRS Team",
+          "vehicle": "Boscoscuro",
+          "laps": 22,
+          "gap": "+9.054",
+          "points": 13
+        },
+        {
+          "pos": 5,
+          "number": "99",
+          "driver": "Adrian Huertas",
+          "team": "Italtrans Racing Team",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+9.666",
+          "points": 11
+        },
+        {
+          "pos": 6,
+          "number": "13",
+          "driver": "Celestino Vietti",
+          "team": "BETA Tools SpeedRS Team",
+          "vehicle": "Boscoscuro",
+          "laps": 22,
+          "gap": "+10.388",
+          "points": 10
+        },
+        {
+          "pos": 7,
+          "number": "17",
+          "driver": "Daniel Muñoz",
+          "team": "Italtrans Racing Team",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+12.622",
+          "points": 9
+        },
+        {
+          "pos": 8,
+          "number": "12",
+          "driver": "Filip Salac",
+          "team": "OnlyFans American Racing Team",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+14.062",
+          "points": 8
+        },
+        {
+          "pos": 9,
+          "number": "7",
+          "driver": "Barry Baltus",
+          "team": "REDS Fantic Racing",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+15.771",
+          "points": 7
+        },
+        {
+          "pos": 10,
+          "number": "14",
+          "driver": "Tony Arbolino",
+          "team": "REDS Fantic Racing",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+17.436",
+          "points": 6
+        },
+        {
+          "pos": 11,
+          "number": "11",
+          "driver": "Alex Escrig",
+          "team": "KLINT Racing Team",
+          "vehicle": "Forward",
+          "laps": 22,
+          "gap": "+18.157",
+          "points": 5
+        },
+        {
+          "pos": 12,
+          "number": "53",
+          "driver": "Deniz öncü",
+          "team": "ELF Marc VDS Racing Team",
+          "vehicle": "Boscoscuro",
+          "laps": 22,
+          "gap": "+18.305",
+          "points": 4
+        },
+        {
+          "pos": 13,
+          "number": "36",
+          "driver": "Angel Piqueras",
+          "team": "QJMOTOR - MSI",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+20.893",
+          "points": 3
+        },
+        {
+          "pos": 14,
+          "number": "95",
+          "driver": "Collin Veijer",
+          "team": "Red Bull KTM Ajo",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+20.908",
+          "points": 2
+        },
+        {
+          "pos": 15,
+          "number": "44",
+          "driver": "Aron Canet",
+          "team": "ELF Marc VDS Racing Team",
+          "vehicle": "Boscoscuro",
+          "laps": 22,
+          "gap": "+21.703",
+          "points": 1
+        },
+        {
+          "pos": 16,
+          "number": "84",
+          "driver": "Zonta Vd Goorbergh",
+          "team": "Momoven Idrofoglia RW Racing Team",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+21.767",
+          "points": 0
+        },
+        {
+          "pos": 17,
+          "number": "64",
+          "driver": "Mario Aji",
+          "team": "Idemitsu Honda Team Asia",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+27.291",
+          "points": 0
+        },
+        {
+          "pos": 18,
+          "number": "71",
+          "driver": "Ayumu Sasaki",
+          "team": "Momoven Idrofoglia RW Racing Team",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+27.804",
+          "points": 0
+        },
+        {
+          "pos": 19,
+          "number": "23",
+          "driver": "Matteo Ferrari",
+          "team": "ITALJET Gresini Moto2",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "gap": "+44.959",
+          "points": 0
+        },
+        {
+          "pos": 20,
+          "number": "54",
+          "driver": "Alberto Ferrandez",
+          "team": "BLU CRU Pramac Yamaha Moto2",
+          "vehicle": "Boscoscuro",
+          "laps": 21,
+          "gap": "+1 vuelta",
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "16",
+          "driver": "Joe Roberts",
+          "team": "OnlyFans American Racing Team",
+          "vehicle": "Kalex",
+          "laps": 12,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "85",
+          "driver": "Xabi Zurutuza",
+          "team": "KLINT Racing Team",
+          "vehicle": "Forward",
+          "laps": 6,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "21",
+          "driver": "Alonso Lopez",
+          "team": "ITALJET Gresini Moto2",
+          "vehicle": "Kalex",
+          "laps": 0,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "72",
+          "driver": "Taiyo Furusato",
+          "team": "Idemitsu Honda Team Asia",
+          "vehicle": "Kalex",
+          "laps": 0,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "4",
+          "driver": "Ivan Ortola",
+          "team": "QJMOTOR - MSI",
+          "vehicle": "Kalex",
+          "laps": 0,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "80",
+          "driver": "David Alonso",
+          "team": "CFMOTO Inde Aspar Team",
+          "vehicle": "Kalex",
+          "laps": 0,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "96",
+          "driver": "Daniel Holgado",
+          "team": "CFMOTO Inde Aspar Team",
+          "vehicle": "Kalex",
+          "laps": 0,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DISQUALIFIED",
+          "number": "98",
+          "driver": "Jose Antonio Rueda",
+          "team": "Red Bull KTM Ajo",
+          "vehicle": "Kalex",
+          "laps": 22,
+          "points": 0
+        }
+      ],
+      "conditions": {
+        "airC": 15,
+        "trackC": 20,
+        "humidity": 64,
+        "track": "Seca",
+        "weather": "Parcialmente nublado"
+      },
+      "source": {
+        "url": "https://www.motogp.com/en/gp-results/2026/val/moto2/rac/classification",
+        "title": "MotoGP.com – Resultados VAL Moto2 RAC",
+        "kind": "api",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T17:29:47Z"
       }
     }
   ]

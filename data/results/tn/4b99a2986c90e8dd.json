@@ -1,7 +1,7 @@
 {
   "seriesId": "tn",
   "eventId": "4b99a2986c90e8dd",
-  "updatedAt": "2026-11-28T21:53:49Z",
+  "updatedAt": "2026-11-29T17:29:47Z",
   "sessions": [
     {
       "sessionId": "a5b095782a0d17d9",
@@ -1541,6 +1541,741 @@
         "kind": "html",
         "method": "directo",
         "fetchedAt": "2026-11-28T21:53:49Z"
+      }
+    },
+    {
+      "sessionId": "2ad6a38f9d19dc0f",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "177",
+          "driver": "Vitar, Tomas",
+          "vehicle": "Nissan March",
+          "laps": 5,
+          "time": "8:19.460"
+        },
+        {
+          "pos": 2,
+          "number": "29",
+          "driver": "Evolo, Horacio",
+          "vehicle": "Toyota Etios",
+          "laps": 5,
+          "gap": "+4.845"
+        },
+        {
+          "pos": 3,
+          "number": "89",
+          "driver": "Quattrocchi, Valentino",
+          "vehicle": "Toyota Yaris",
+          "laps": 5,
+          "gap": "+5.003"
+        },
+        {
+          "pos": 4,
+          "number": "151",
+          "driver": "Bastidas, Exequiel",
+          "vehicle": "Toyota Yaris",
+          "laps": 5,
+          "gap": "+5.062"
+        },
+        {
+          "pos": 5,
+          "number": "150",
+          "driver": "Eluchans, Juan Martin",
+          "vehicle": "Toyota Yaris",
+          "laps": 5,
+          "gap": "+5.835"
+        },
+        {
+          "pos": 6,
+          "number": "25",
+          "driver": "Robledo, Santiago",
+          "vehicle": "Toyota Yaris",
+          "laps": 5,
+          "gap": "+8.393"
+        },
+        {
+          "pos": 7,
+          "number": "201",
+          "driver": "GOMEZ FREDES FERNANDO",
+          "vehicle": "Toyota Yaris",
+          "laps": 5,
+          "gap": "+9.435"
+        },
+        {
+          "pos": 8,
+          "number": "221",
+          "driver": "Ferrari, Thiago",
+          "vehicle": "Ford F. Kinetic",
+          "laps": 5,
+          "gap": "+10.274"
+        },
+        {
+          "pos": 9,
+          "number": "84",
+          "driver": "Martinez Minetti, Gaston",
+          "vehicle": "Toyota Etios",
+          "laps": 5,
+          "gap": "+11.146"
+        },
+        {
+          "pos": 10,
+          "number": "98",
+          "driver": "Reinoso, Braian",
+          "vehicle": "Chevrolet Onix",
+          "laps": 5,
+          "gap": "+14.044"
+        },
+        {
+          "pos": 11,
+          "number": "22",
+          "driver": "PEREZ SEBASTIÁN",
+          "vehicle": "Chevrolet Onix",
+          "laps": 5,
+          "gap": "+15.095"
+        },
+        {
+          "pos": 12,
+          "number": "93",
+          "driver": "Mura, Martin",
+          "vehicle": "Chevrolet Onix",
+          "laps": 5,
+          "gap": "+27.347"
+        },
+        {
+          "pos": 13,
+          "number": "71",
+          "driver": "Donzino, Maximo",
+          "vehicle": "Ford F. Kinetic",
+          "laps": 5,
+          "gap": "+37.361"
+        },
+        {
+          "pos": 14,
+          "number": "119",
+          "driver": "Della Santina, Nahuel",
+          "vehicle": "Toyota Yaris",
+          "laps": 2,
+          "gap": "+3 vueltas"
+        }
+      ],
+      "source": {
+        "url": "https://apat.org.ar/resultados/c2/2026-11-29",
+        "title": "PRIMERA SERIE C2 — Autódromo Ciudad de Viedma (VIEDMA, Río Negro)",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T17:29:47Z"
+      }
+    },
+    {
+      "sessionId": "9b1cb5b3951a7186",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "155",
+          "driver": "Iansa, Gaston",
+          "vehicle": "Peugeot 208",
+          "laps": 5,
+          "time": "8:24.646"
+        },
+        {
+          "pos": 2,
+          "number": "86",
+          "driver": "Leston, Martin",
+          "vehicle": "Peugeot 208",
+          "laps": 5,
+          "gap": "+0.634"
+        },
+        {
+          "pos": 3,
+          "number": "70",
+          "driver": "Canela, Juan Ignacio",
+          "vehicle": "Toyota Yaris",
+          "laps": 5,
+          "gap": "+3.327"
+        },
+        {
+          "pos": 4,
+          "number": "2",
+          "driver": "Coltrinari, Francisco",
+          "vehicle": "Peugeot 208",
+          "laps": 5,
+          "gap": "+3.840"
+        },
+        {
+          "pos": 5,
+          "number": "95",
+          "driver": "Balerini, Santino",
+          "vehicle": "Peugeot 208",
+          "laps": 5,
+          "gap": "+4.202"
+        },
+        {
+          "pos": 6,
+          "number": "3",
+          "driver": "Blotta, Renzo",
+          "vehicle": "Peugeot 208",
+          "laps": 5,
+          "gap": "+4.246"
+        },
+        {
+          "pos": 7,
+          "number": "14",
+          "driver": "Kreitz, Juan Eduardo",
+          "vehicle": "Peugeot 208",
+          "laps": 5,
+          "gap": "+4.743"
+        },
+        {
+          "pos": 8,
+          "number": "79",
+          "driver": "Calderon, Andres",
+          "vehicle": "Peugeot 208",
+          "laps": 5,
+          "gap": "+5.801"
+        },
+        {
+          "pos": 9,
+          "number": "117",
+          "driver": "Collazo, Pablo",
+          "vehicle": "Toyota Yaris",
+          "laps": 5,
+          "gap": "+17.904"
+        },
+        {
+          "pos": 10,
+          "number": "75",
+          "driver": "GRIPPO PABLO",
+          "vehicle": "Toyota Yaris",
+          "laps": 5,
+          "gap": "+19.342"
+        },
+        {
+          "pos": 11,
+          "number": "116",
+          "driver": "Farina, Diego",
+          "vehicle": "VW Gol Trend",
+          "laps": 5,
+          "gap": "+19.515"
+        },
+        {
+          "pos": 12,
+          "number": "137",
+          "driver": "JARA VALENTÍN",
+          "vehicle": "Nissan March",
+          "laps": 5,
+          "gap": "+21.423"
+        },
+        {
+          "pos": 13,
+          "number": "47",
+          "driver": "Roqueta, Bautista",
+          "vehicle": "Peugeot 208",
+          "laps": 5,
+          "gap": "+28.942"
+        }
+      ],
+      "source": {
+        "url": "https://apat.org.ar/resultados/c2/2026-11-29",
+        "title": "SEGUNDA SERIE C2 — Autódromo Ciudad de Viedma (VIEDMA, Río Negro)",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T17:29:47Z"
+      }
+    },
+    {
+      "sessionId": "50f26f9c45f035ea",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "177",
+          "driver": "Vitar, Tomas",
+          "vehicle": "Nissan March",
+          "laps": 1,
+          "bestLap": "1:38.174"
+        },
+        {
+          "pos": 2,
+          "number": "70",
+          "driver": "Canela, Juan Ignacio",
+          "vehicle": "Toyota Yaris",
+          "laps": 1,
+          "gap": "+0.096",
+          "bestLap": "1:38.270"
+        },
+        {
+          "pos": 3,
+          "number": "89",
+          "driver": "Quattrocchi, Valentino",
+          "vehicle": "Toyota Yaris",
+          "laps": 1,
+          "gap": "+0.109",
+          "bestLap": "1:38.283"
+        },
+        {
+          "pos": 4,
+          "number": "86",
+          "driver": "Leston, Martin",
+          "vehicle": "Peugeot 208",
+          "laps": 1,
+          "gap": "+0.297",
+          "bestLap": "1:38.471"
+        },
+        {
+          "pos": 5,
+          "number": "117",
+          "driver": "Collazo, Pablo",
+          "vehicle": "Toyota Yaris",
+          "laps": 2,
+          "gap": "+0.471",
+          "bestLap": "1:38.645"
+        },
+        {
+          "pos": 6,
+          "number": "150",
+          "driver": "Eluchans, Juan Martin",
+          "vehicle": "Toyota Yaris",
+          "laps": 1,
+          "gap": "+0.537",
+          "bestLap": "1:38.711"
+        },
+        {
+          "pos": 7,
+          "number": "221",
+          "driver": "Ferrari, Thiago",
+          "vehicle": "Ford F. Kinetic",
+          "laps": 1,
+          "gap": "+0.641",
+          "bestLap": "1:38.815"
+        },
+        {
+          "pos": 8,
+          "number": "3",
+          "driver": "Blotta, Renzo",
+          "vehicle": "Peugeot 208",
+          "laps": 1,
+          "gap": "+0.643",
+          "bestLap": "1:38.817"
+        },
+        {
+          "pos": 9,
+          "number": "29",
+          "driver": "Evolo, Horacio",
+          "vehicle": "Toyota Etios",
+          "laps": 1,
+          "gap": "+0.719",
+          "bestLap": "1:38.893"
+        },
+        {
+          "pos": 10,
+          "number": "25",
+          "driver": "Robledo, Santiago",
+          "vehicle": "Toyota Yaris",
+          "laps": 1,
+          "gap": "+0.804",
+          "bestLap": "1:38.978"
+        },
+        {
+          "pos": 11,
+          "number": "2",
+          "driver": "Coltrinari, Francisco",
+          "vehicle": "Peugeot 208",
+          "laps": 1,
+          "gap": "+0.865",
+          "bestLap": "1:39.039"
+        },
+        {
+          "pos": 12,
+          "number": "14",
+          "driver": "Kreitz, Juan Eduardo",
+          "vehicle": "Peugeot 208",
+          "laps": 1,
+          "gap": "+1.033",
+          "bestLap": "1:39.207"
+        },
+        {
+          "pos": 13,
+          "number": "151",
+          "driver": "Bastidas, Exequiel",
+          "vehicle": "Toyota Yaris",
+          "laps": 1,
+          "gap": "+1.050",
+          "bestLap": "1:39.224"
+        },
+        {
+          "pos": 14,
+          "number": "98",
+          "driver": "Reinoso, Braian",
+          "vehicle": "Chevrolet Onix",
+          "laps": 1,
+          "gap": "+1.117",
+          "bestLap": "1:39.291"
+        },
+        {
+          "pos": 15,
+          "number": "43",
+          "driver": "Guevara, Marcelo",
+          "vehicle": "Chevrolet Onix",
+          "laps": 1,
+          "gap": "+1.159",
+          "bestLap": "1:39.333"
+        },
+        {
+          "pos": 16,
+          "number": "22",
+          "driver": "PEREZ SEBASTIÁN",
+          "vehicle": "Chevrolet Onix",
+          "laps": 4,
+          "gap": "+1.375",
+          "bestLap": "1:39.549"
+        },
+        {
+          "pos": 17,
+          "number": "84",
+          "driver": "Martinez Minetti, Gaston",
+          "vehicle": "Toyota Etios",
+          "laps": 3,
+          "gap": "+1.652",
+          "bestLap": "1:39.826"
+        },
+        {
+          "pos": 18,
+          "number": "201",
+          "driver": "GOMEZ FREDES FERNANDO",
+          "vehicle": "Toyota Yaris",
+          "laps": 4,
+          "gap": "+1.742",
+          "bestLap": "1:39.916"
+        },
+        {
+          "pos": 19,
+          "number": "137",
+          "driver": "JARA VALENTÍN",
+          "vehicle": "Nissan March",
+          "laps": 5,
+          "gap": "+1.811",
+          "bestLap": "1:39.985"
+        },
+        {
+          "pos": 20,
+          "number": "119",
+          "driver": "Della Santina, Nahuel",
+          "vehicle": "Toyota Yaris",
+          "laps": 4,
+          "gap": "+2.042",
+          "bestLap": "1:40.216"
+        },
+        {
+          "pos": 21,
+          "number": "75",
+          "driver": "GRIPPO PABLO",
+          "vehicle": "Toyota Yaris",
+          "laps": 4,
+          "gap": "+2.227",
+          "bestLap": "1:40.401"
+        },
+        {
+          "pos": 22,
+          "number": "79",
+          "driver": "Calderon, Andres",
+          "vehicle": "Peugeot 208",
+          "laps": 1,
+          "gap": "+2.331",
+          "bestLap": "1:40.505"
+        },
+        {
+          "pos": 23,
+          "number": "93",
+          "driver": "Mura, Martin",
+          "vehicle": "Chevrolet Onix",
+          "laps": 4,
+          "gap": "+2.668",
+          "bestLap": "1:40.842"
+        },
+        {
+          "pos": 24,
+          "number": "116",
+          "driver": "Farina, Diego",
+          "vehicle": "VW Gol Trend",
+          "laps": 5,
+          "gap": "+3.218",
+          "bestLap": "1:41.392"
+        },
+        {
+          "pos": 25,
+          "number": "71",
+          "driver": "Donzino, Maximo",
+          "vehicle": "Ford F. Kinetic",
+          "laps": 4,
+          "gap": "+3.299",
+          "bestLap": "1:41.473"
+        },
+        {
+          "pos": 26,
+          "number": "95",
+          "driver": "Balerini, Santino",
+          "vehicle": "Peugeot 208"
+        },
+        {
+          "pos": 27,
+          "number": "155",
+          "driver": "Iansa, Gaston",
+          "vehicle": "Peugeot 208",
+          "laps": 1
+        },
+        {
+          "pos": 28,
+          "number": "47",
+          "driver": "Roqueta, Bautista",
+          "vehicle": "Peugeot 208"
+        }
+      ],
+      "source": {
+        "url": "https://apat.org.ar/resultados/c2/2026-11-29",
+        "title": "2º CLASIFICACIÓN C2 — Autódromo Ciudad de Viedma (VIEDMA, Río Negro)",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T17:29:47Z"
+      }
+    },
+    {
+      "sessionId": "3379ca8fa1fce050",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "123",
+          "driver": "Lambiris, Mauricio",
+          "vehicle": "Ford Focus",
+          "laps": 5,
+          "time": "9:21.990"
+        },
+        {
+          "pos": 2,
+          "number": "24",
+          "driver": "Gomez, Sebastian",
+          "vehicle": "VW Vento GLI",
+          "laps": 5,
+          "gap": "+0.261"
+        },
+        {
+          "pos": 3,
+          "number": "9",
+          "driver": "Yannantuoni, Fabian",
+          "vehicle": "Ford Focus",
+          "laps": 5,
+          "gap": "+1.794"
+        },
+        {
+          "pos": 4,
+          "number": "144",
+          "driver": "Pernia, Leonel",
+          "vehicle": "Ford Focus",
+          "laps": 5,
+          "gap": "+2.084"
+        },
+        {
+          "pos": 5,
+          "number": "88",
+          "driver": "Marques, Facundo",
+          "vehicle": "Ford Focus",
+          "laps": 5,
+          "gap": "+2.596"
+        },
+        {
+          "pos": 6,
+          "number": "19",
+          "driver": "Vicino, Lucas",
+          "vehicle": "Toyota Corolla",
+          "laps": 5,
+          "gap": "+2.839"
+        },
+        {
+          "pos": 7,
+          "number": "177",
+          "driver": "Gonzalez, Leandro",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 5,
+          "gap": "+4.583"
+        },
+        {
+          "pos": 8,
+          "number": "169",
+          "driver": "Quevedo, Braian",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 5,
+          "gap": "+4.871"
+        },
+        {
+          "pos": 9,
+          "number": "11",
+          "driver": "Castellano, Jonatan",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 5,
+          "gap": "+4.932"
+        },
+        {
+          "pos": 10,
+          "number": "46",
+          "driver": "Ciaurro, Miguel",
+          "vehicle": "VW Virtus",
+          "laps": 5,
+          "gap": "+5.454"
+        },
+        {
+          "pos": 11,
+          "number": "2",
+          "driver": "Barrio, Jorge",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 5,
+          "gap": "+6.692"
+        },
+        {
+          "pos": 12,
+          "number": "16",
+          "driver": "Munoz Marchesi, Matias",
+          "vehicle": "VW Vento",
+          "laps": 5,
+          "gap": "+6.852"
+        },
+        {
+          "pos": 13,
+          "number": "96",
+          "driver": "Benvenuti, Juan Cruz",
+          "vehicle": "VW Vento GLI",
+          "laps": 5,
+          "gap": "+6.886"
+        },
+        {
+          "pos": 14,
+          "number": "238",
+          "driver": "Franetovich, Ever",
+          "vehicle": "Ford Focus",
+          "laps": 1,
+          "gap": "+4 vueltas"
+        }
+      ],
+      "source": {
+        "url": "https://apat.org.ar/resultados/c3/2026-11-29",
+        "title": "PRIMERA SERIE C3 — Autódromo Ciudad de Viedma (VIEDMA, Río Negro)",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T17:29:47Z"
+      }
+    },
+    {
+      "sessionId": "92798eb390376d45",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "79",
+          "driver": "Chapur, Facundo",
+          "vehicle": "Honda Civic",
+          "laps": 5,
+          "time": "8:10.117"
+        },
+        {
+          "pos": 2,
+          "number": "99",
+          "driver": "Damiani, Bautista",
+          "vehicle": "VW Vento GLI",
+          "laps": 5,
+          "gap": "+0.288"
+        },
+        {
+          "pos": 3,
+          "number": "7",
+          "driver": "Domenech, Alfonso",
+          "vehicle": "Honda Civic",
+          "laps": 5,
+          "gap": "+0.657"
+        },
+        {
+          "pos": 4,
+          "number": "86",
+          "driver": "Canapino, Agustin",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 5,
+          "gap": "+0.698"
+        },
+        {
+          "pos": 5,
+          "number": "1",
+          "driver": "Santero, Julian",
+          "vehicle": "VW Virtus",
+          "laps": 5,
+          "gap": "+2.836"
+        },
+        {
+          "pos": 6,
+          "number": "231",
+          "driver": "Urcera, Jose Manuel",
+          "vehicle": "Honda Civic",
+          "laps": 5,
+          "gap": "+3.899"
+        },
+        {
+          "pos": 7,
+          "number": "89",
+          "driver": "Olmedo, Jeremias",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 5,
+          "gap": "+4.365"
+        },
+        {
+          "pos": 8,
+          "number": "152",
+          "driver": "Martinez, Thiago",
+          "vehicle": "Ford Focus",
+          "laps": 5,
+          "gap": "+4.705"
+        },
+        {
+          "pos": 9,
+          "number": "8",
+          "driver": "Gassmann, Joel",
+          "vehicle": "Chevrolet Cruze",
+          "laps": 5,
+          "gap": "+5.334"
+        },
+        {
+          "pos": 10,
+          "number": "18",
+          "driver": "Larrauri, Leonel",
+          "vehicle": "Honda Civic",
+          "laps": 5,
+          "gap": "+10.423"
+        },
+        {
+          "pos": 11,
+          "number": "66",
+          "driver": "Percaz, Adrian",
+          "vehicle": "Ford Focus",
+          "laps": 5,
+          "gap": "+13.273"
+        },
+        {
+          "pos": 12,
+          "number": "72",
+          "driver": "Tedeschi, Lucas",
+          "vehicle": "Ford Focus",
+          "laps": 5,
+          "gap": "+29.030"
+        },
+        {
+          "pos": 13,
+          "number": "83",
+          "driver": "Ardusso, Facundo",
+          "vehicle": "Toyota Corolla",
+          "laps": 2,
+          "gap": "+3 vueltas"
+        }
+      ],
+      "source": {
+        "url": "https://apat.org.ar/resultados/c3/2026-11-29",
+        "title": "SEGUNDA SERIE C3 — Autódromo Ciudad de Viedma (VIEDMA, Río Negro)",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T17:29:47Z"
       }
     }
   ]
