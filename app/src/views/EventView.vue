@@ -232,10 +232,12 @@ export default defineComponent({
     tab(): Tab {
       const q = this.$route.query.tab;
       if (q === 'etapas' && this.showStages) return 'etapas';
-      if (q === 'contexto' || q === 'resultados' || q === 'tabla') return q;
-      // Horarios queda por defecto; "Ponerme en contexto" (En vivo, ficha de la sesión) abre ?tab=contexto.
+      if (q === 'horarios' || q === 'contexto' || q === 'resultados' || q === 'tabla') return q;
+      // Sin pestaña elegida: un evento ya corrido (todas las sesiones terminadas y con algún resultado) abre en
+      // Resultados, que es lo que se busca; si no, Horarios. "Ponerme en contexto" abre ?tab=contexto.
+      if (this.allFinishedWithResults) return 'resultados';
       // En un rally sin horarios de largada, por defecto va el recorrido.
-      return this.showStages && !this.items.length && q !== 'horarios' ? 'etapas' : 'horarios';
+      return this.showStages && !this.items.length ? 'etapas' : 'horarios';
     },
     focusSession(): string {
       return (this.$route.query.session as string | undefined) ?? '';
