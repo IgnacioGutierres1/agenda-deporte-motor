@@ -16,7 +16,7 @@
     </nav>
 
     <div class="page">
-      <!-- Para ti -->
+      <!-- Para vos -->
       <template v-if="tab === 'para-ti'">
         <p v-if="!followedIds.length" class="small dim">
           Seguí categorías o pilotos para ver acá sus noticias. Mientras tanto, las últimas de todas.
@@ -70,7 +70,7 @@ export default defineComponent({
   data() {
     return {
       tabs: [
-        { id: 'para-ti' as Tab, label: 'Para ti' },
+        { id: 'para-ti' as Tab, label: 'Para vos' },
         { id: 'ultimas' as Tab, label: 'Últimas' },
         { id: 'categorias' as Tab, label: 'Por categoría' },
       ],
