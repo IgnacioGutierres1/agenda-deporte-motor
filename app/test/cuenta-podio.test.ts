@@ -135,9 +135,28 @@ describe('resultados de un vistazo', () => {
 
   it('Horarios: con todo terminado, "Ganador" en el encabezado', async () => {
     withQatarResults();
-    const wrapper = await mountAt(EventView, `/evento/${QATAR}`);
+    const wrapper = await mountAt(EventView, `/evento/${QATAR}?tab=horarios`);
     expect(wrapper.find('.hero-countdown').exists()).toBe(false);
     expect(wrapper.get('.hero-winner').text()).toBe('Ganador: Kimi Antonelli · Mercedes');
+  });
+
+  it('un evento ya corrido abre en Resultados; uno con sesiones por correr, en Horarios', async () => {
+    withQatarResults();
+    const done = await mountAt(EventView, `/evento/${QATAR}`);
+    expect(done.get('.underline-tab.active').text()).toBe('Resultados');
+    expect(done.find('.podium-card').exists()).toBe(true);
+    // El encabezado no repite el ganador: el podio ya está a la vista.
+    expect(done.find('.hero-winner').exists()).toBe(false);
+
+    withQatarResults('2026-11-28T12:00:00Z');
+    const ongoing = await mountAt(EventView, `/evento/${QATAR}`);
+    expect(ongoing.get('.underline-tab.active').text()).toBe('Horarios');
+  });
+
+  it('un evento terminado sin ningún resultado publicado abre en Horarios', async () => {
+    useScheduleStore().$patch({ now: '2026-11-30T12:00:00Z' });
+    const wrapper = await mountAt(EventView, `/evento/${QATAR}`);
+    expect(wrapper.get('.underline-tab.active').text()).toBe('Horarios');
   });
 
   it('Horarios: sin el ganador mientras falten sesiones', async () => {

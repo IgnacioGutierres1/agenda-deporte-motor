@@ -1,7 +1,7 @@
 <template>
   <section class="session-timeline card flush" data-test="timeline">
     <ul class="event-card-rows">
-      <!-- Lo ya terminado (resumido en "Lo que pasó") va plegado mientras quedan sesiones por correr -->
+      <!-- Lo ya terminado va plegado mientras quedan sesiones por correr; al abrirlo, cada una con su resultado -->
       <li v-if="canFold" class="timeline-finished">
         <button
           type="button"
@@ -10,7 +10,8 @@
           data-test="timeline-finished"
           @click="showFinished = !showFinished"
         >
-          <span class="grow">{{ showFinished ? 'Ocultar las que ya terminaron' : `Ya terminaron ${hiddenCount} · Mostrar` }}</span>
+          <AppIcon name="trophy" :size="16" class="timeline-finished-icon" />
+          <span class="grow">{{ showFinished ? 'Ocultar lo que ya terminó' : `Ya terminaron ${hiddenCount} · Ver resultados` }}</span>
           <AppIcon name="chevron" :size="16" class="chev" :class="{ open: showFinished }" />
         </button>
       </li>
@@ -22,7 +23,13 @@
           class="session-line timeline-line"
           :class="{ live: item.live, finished: item.finished, next: item.session.id === nextId }"
         >
-          <button type="button" class="session-line-btn" @click="$emit('select', item)">
+          <!-- Terminada con resultado publicado: el renglón lleva directo al resultado; si no, abre la ficha. -->
+          <component
+            :is="resultLink(item) ? 'RouterLink' : 'button'"
+            v-bind="resultLink(item) ? { to: resultLink(item) } : { type: 'button' }"
+            class="session-line-btn"
+            @click="resultLink(item) ? undefined : $emit('select', item)"
+          >
             <span class="session-time">
               <template v-if="item.live"><span class="live-dot" />En vivo</template>
               <template v-else>
@@ -44,23 +51,30 @@
                   aria-label="La seguís"
                 />
               </span>
-              <span class="session-sub small dim">
+              <!-- Terminada: el resultado en una línea (podio, o el más rápido en una práctica) -->
+              <span v-if="resultOf(item)?.state === 'ok'" class="timeline-result small" data-test="timeline-result">
+                {{ keepTogether(resultOf(item)!.line) }}
+              </span>
+              <span v-else-if="resultOf(item)?.state === 'cargando'" class="session-sub small dim">Buscando el resultado…</span>
+              <span v-else-if="resultOf(item)" class="session-sub small dim">Terminó · resultado todavía no publicado</span>
+              <span v-else class="session-sub small dim">
                 <span v-if="lateNight(item.session.startUtc)" class="late-tag" title="De madrugada en tu zona horaria">
                   <AppIcon name="moon" :size="12" />madrugada
                 </span>
                 <template v-if="lateNight(item.session.startUtc)"> · </template>
-                <template v-if="item.event">{{ item.event.name }} · </template>{{ broadcast(item) }}
+                <template v-if="item.event">{{ item.event.name }}</template>
+                <template v-if="item.event && !item.finished"> · </template>
+                <template v-if="!item.finished">{{ broadcast(item) }}</template>
               </span>
               <!-- Debajo del nombre (y no a la derecha) para que el nombre no se apriete en varios renglones -->
-              <span v-if="item.session.id === nextId || item.session.changedAt" class="timeline-badges">
+              <!-- "Cambió" solo importa antes de que se corra -->
+              <span v-if="item.session.id === nextId || (item.session.changedAt && !item.finished)" class="timeline-badges">
                 <CountdownBadge v-if="item.session.id === nextId" :start-utc="item.session.startUtc" :end-utc="item.session.endUtc" />
-                <span v-if="item.session.changedAt" class="badge badge-warn">Cambió</span>
+                <span v-if="item.session.changedAt && !item.finished" class="badge badge-warn">Cambió</span>
               </span>
             </span>
-            <span v-if="item.finished && item.session.hasResults" class="session-flags">
-              <span class="results-dot" title="Con resultados" />
-            </span>
-          </button>
+            <AppIcon v-if="resultLink(item)" name="chevron" :size="16" class="dim timeline-chev" />
+          </component>
         </li>
       </template>
     </ul>
@@ -69,23 +83,27 @@
 
 <script lang="ts">
 import { defineComponent, type PropType } from 'vue';
-import { mapState } from 'pinia';
+import { mapActions, mapState } from 'pinia';
+import { RouterLink } from 'vue-router';
 import { DateTime } from 'luxon';
 import AppIcon from './AppIcon.vue';
 import CountdownBadge from './CountdownBadge.vue';
 import SeriesCrest from './SeriesCrest.vue';
+import { useResultsStore } from '../stores/results.ts';
 import { useSettingsStore } from '../stores/settings.ts';
 import type { GridItem } from '../lib/grid.ts';
 import { groupSessionsByDay, isLateNight, type SessionDayGroup } from '../lib/agenda.ts';
+import { buildDaySummary, summaryResultsToLoad, type SummaryRow } from '../lib/daySummary.ts';
 
 /**
  * Agenda "Por hora": todas las sesiones del día (o del finde) en una sola lista, en orden de hora, sin importar la
- * categoría. Cada renglón lleva el escudo y el nombre de la categoría para ubicarla de un vistazo.
+ * categoría. Cada renglón lleva el escudo y el nombre de la categoría para ubicarla de un vistazo; las terminadas,
+ * su resultado en una línea (así la lista es también "lo que pasó", sin repetir las sesiones en otro bloque).
  * Usa los mismos renglones que las tarjetas por evento (estilos de EventCard).
  */
 export default defineComponent({
   name: 'SessionTimeline',
-  components: { AppIcon, CountdownBadge, SeriesCrest },
+  components: { AppIcon, CountdownBadge, RouterLink, SeriesCrest },
   props: {
     /** Sesiones ya ordenadas por hora. */
     items: { type: Array as PropType<GridItem[]>, required: true },
@@ -107,6 +125,7 @@ export default defineComponent({
   },
   computed: {
     ...mapState(useSettingsStore, ['timeZone']),
+    ...mapState(useResultsStore, { resultsMap: 'results' }),
     /** Se pliega solo si hay algo terminado y algo por correr (un día ya terminado se ve entero). */
     canFold(): boolean {
       return this.collapseFinished && this.items.some((i) => i.finished) && this.items.some((i) => !i.finished);
@@ -130,8 +149,42 @@ export default defineComponent({
     followedSet(): Set<string> {
       return new Set(this.followedIds);
     },
+    /**
+     * Resultado de cada sesión terminada a la vista, por id de sesión. Las prácticas sin resultado no tienen renglón
+     * (muestran el evento, como antes).
+     */
+    results(): Map<string, SummaryRow> {
+      return new Map(buildDaySummary(this.visibleItems, this.resultsMap).map((r) => [r.item.session.id, r]));
+    },
+    /** Archivos de resultados a bajar: solo de lo que está a la vista (lo plegado se baja al abrirlo). */
+    toLoadKey(): string {
+      return summaryResultsToLoad(this.visibleItems)
+        .map((x) => `${x.seriesId}/${x.eventId}`)
+        .join(' ');
+    },
+  },
+  watch: {
+    toLoadKey: {
+      immediate: true,
+      handler() {
+        for (const x of summaryResultsToLoad(this.visibleItems)) void this.loadResults(x.seriesId, x.eventId);
+      },
+    },
   },
   methods: {
+    ...mapActions(useResultsStore, ['loadResults']),
+    /** "3. Acosta" no se parte entre el puesto y el nombre: la línea baja de renglón entre pilotos. */
+    keepTogether(line: string): string {
+      return line.replace(/(\d+)\. /g, '$1. ');
+    },
+    resultOf(item: GridItem): SummaryRow | undefined {
+      return this.results.get(item.session.id);
+    },
+    /** Pestaña Resultados del evento con esta sesión elegida ('' si la sesión no terminó o no tiene resultado). */
+    resultLink(item: GridItem): string {
+      if (!item.finished || !item.session.hasResults) return '';
+      return `/evento/${item.session.eventId}?tab=resultados&session=${item.session.id}`;
+    },
     time(iso: string): string {
       return DateTime.fromISO(iso, { zone: 'utc' }).setZone(this.timeZone).toFormat('HH:mm');
     },
@@ -187,6 +240,27 @@ export default defineComponent({
 .timeline-finished + .session-line,
 .timeline-finished + .session-day-head {
   border-top: 1px solid var(--border);
+}
+
+.timeline-result {
+  display: block;
+  margin-top: 0.1rem;
+  color: var(--text);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.timeline-line a.session-line-btn {
+  color: inherit;
+}
+
+.timeline-chev {
+  flex: none;
+}
+
+.timeline-finished-icon {
+  flex: none;
+  color: var(--accent);
 }
 
 .timeline-finished-btn {

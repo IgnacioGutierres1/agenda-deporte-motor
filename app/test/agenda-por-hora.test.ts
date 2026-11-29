@@ -1,6 +1,6 @@
 /**
- * Agenda por hora (todas las sesiones en orden, sin agrupar por categoría), "Lo que pasó" (resultados del día) y
- * calendario del mes.
+ * Agenda por hora (todas las sesiones en orden, sin agrupar por categoría, con el resultado de las terminadas),
+ * "Lo que pasó" (resultados del día, en la vista por evento) y calendario del mes.
  */
 // @vitest-environment jsdom
 import { beforeEach, describe, expect, it } from 'vitest';
@@ -11,6 +11,7 @@ import type { EventResultsFile } from '@dm/shared';
 import AgendaView from '../src/views/AgendaView.vue';
 import CalendarView from '../src/views/CalendarView.vue';
 import DaySummary from '../src/components/DaySummary.vue';
+import SessionTimeline from '../src/components/SessionTimeline.vue';
 import { routes } from '../src/router.ts';
 import { useScheduleStore } from '../src/stores/schedule.ts';
 import { PERSISTED_SETTINGS, useSettingsStore } from '../src/stores/settings.ts';
@@ -148,15 +149,15 @@ describe('Agenda por hora', () => {
     const { wrapper } = await mountAt(AgendaView, '/');
     expect(wrapper.find('.event-card').exists()).toBe(false);
     expect(wrapper.get('[data-test="layout-hora"]').attributes('aria-pressed')).toBe('true');
-    // Lo ya terminado (resumido arriba en "Lo que pasó") va plegado: lo que sigue queda primero.
+    // Lo ya terminado va plegado: lo que sigue queda primero.
     expect(lineTexts(wrapper)).toEqual(['TC Clasificación']);
     expect(wrapper.get('.timeline-line.live').text()).toContain('En vivo');
     const fold = wrapper.get('[data-test="timeline-finished"]');
-    expect(fold.text()).toBe('Ya terminaron 1 · Mostrar');
+    expect(fold.text()).toBe('Ya terminaron 1 · Ver resultados');
     await fold.trigger('click');
     expect(lineTexts(wrapper)).toEqual(['MotoGP Clasificación 2', 'TC Clasificación']);
     expect(wrapper.get('.timeline-line.finished').text()).toContain('06:50');
-    expect(wrapper.get('[data-test="timeline-finished"]').text()).toBe('Ocultar las que ya terminaron');
+    expect(wrapper.get('[data-test="timeline-finished"]').text()).toBe('Ocultar lo que ya terminó');
   });
 
   it('un día que ya terminó se ve entero, sin plegar', async () => {
@@ -211,8 +212,6 @@ describe('Agenda por hora', () => {
     await flushPromises();
     expect(useSettingsStore().agendaOnlyFollowed).toBe(true);
     expect(lineTexts(wrapper)).toEqual(['TC Clasificación']);
-    // El resumen del día usa el mismo filtro: la clasificación de MotoGP ya no aparece.
-    expect(wrapper.find('[data-test="day-summary"]').exists()).toBe(false);
   });
 
   it('con "Las que sigo", un día en que no corren lo dice y deja ver todas', async () => {
@@ -235,7 +234,76 @@ describe('Agenda por hora', () => {
   });
 });
 
-describe('Agenda: "Lo que pasó"', () => {
+describe('Agenda por hora: el resultado en cada sesión terminada', () => {
+  const tcResultsLink = () => {
+    const id = scheduleFixture().sessions.find((s) => s.eventId === 'ev-tc-sannicolas' && s.name === 'Entrenamiento 1')!.id;
+    return `/evento/ev-tc-sannicolas?tab=resultados&session=${id}`;
+  };
+
+  it('no hay un bloque aparte de "Lo que pasó": cada renglón terminado lleva su resultado y va directo a él', async () => {
+    useResultsStore().$patch({ results: { 'tc/ev-tc-sannicolas': { status: 'ok', data: TC_RESULTS() } } });
+    const { wrapper } = await mountAt(AgendaView, '/');
+    useScheduleStore().setAgendaDay('2026-11-13');
+    await flushPromises();
+    expect(wrapper.find('[data-test="day-summary"]').exists()).toBe(false);
+    const line = wrapper.get('.timeline-line.finished');
+    expect(line.get('[data-test="timeline-result"]').text()).toMatch(/^Más rápido: Werner/);
+    const link = line.get('a.session-line-btn');
+    expect(link.attributes('href')).toBe(tcResultsLink());
+    // Ya terminó: no se ofrece la transmisión.
+    expect(line.text()).not.toContain('TV a confirmar');
+  });
+
+  it('el podio no se parte entre el puesto y el nombre; una sesión ya corrida no muestra "Cambió"', async () => {
+    useResultsStore().$patch({ results: { 'tc/ev-tc-sannicolas': { status: 'ok', data: TC_RESULTS() } } });
+    const base = sessionsInPeriod(scheduleFixture(), FINDE, (s) => s.id === 'tc', NOW).find((i) => i.session.name === 'Entrenamiento 1')!;
+    const race = { ...base, session: { ...base.session, type: 'carrera' as const, name: 'Final', changedAt: '2026-11-12T10:00:00Z' } };
+    const wrapper = mount(SessionTimeline, {
+      props: { items: [race] },
+      global: { plugins: [pinia, createRouter({ history: createMemoryHistory(), routes })] },
+    });
+    await flushPromises();
+    expect(wrapper.get('[data-test="timeline-result"]').text()).toBe('1. Werner · 2. Santero · 3. Canapino');
+    expect(wrapper.find('.badge-warn').exists()).toBe(false);
+  });
+
+  it('una carrera o clasificación terminada sin resultado publicado lo dice y abre la ficha de la sesión', async () => {
+    const { wrapper } = await mountAt(AgendaView, '/');
+    await wrapper.get('[data-test="timeline-finished"]').trigger('click');
+    const line = wrapper.get('.timeline-line.finished');
+    expect(line.text()).toContain('MotoGP · Clasificación 2');
+    expect(line.text()).toContain('Terminó · resultado todavía no publicado');
+    expect(line.find('a').exists()).toBe(false);
+    expect(document.body.querySelector('.session-sheet')).toBeNull();
+    await line.get('button.session-line-btn').trigger('click');
+    await flushPromises();
+    expect(document.body.querySelector('.session-sheet')?.textContent).toContain('MotoGP');
+  });
+
+  it('en "Finde": resultados en lo terminado y transmisión en lo que viene; lo plegado no se descarga', async () => {
+    const { wrapper } = await mountAt(AgendaView, '/');
+    await wrapper.get('.weekend-tab').trigger('click');
+    await flushPromises();
+    // Plegado: el resultado del Entrenamiento 1 de TC todavía no se pidió.
+    expect(useResultsStore().results['tc/ev-tc-sannicolas']).toBeUndefined();
+    await wrapper.get('[data-test="timeline-finished"]').trigger('click');
+    await flushPromises();
+    expect(useResultsStore().results['tc/ev-tc-sannicolas']).toBeDefined();
+    useResultsStore().$patch({ results: { 'tc/ev-tc-sannicolas': { status: 'ok', data: TC_RESULTS() } } });
+    await flushPromises();
+    const results = wrapper.findAll('[data-test="timeline-result"]').map((r) => r.text());
+    expect(results).toHaveLength(1);
+    expect(results[0]).toMatch(/^Más rápido: Werner/);
+    expect(wrapper.get('.timeline-line.next .session-sub').text()).not.toBe('');
+  });
+});
+
+describe('Agenda por evento: "Lo que pasó"', () => {
+  // El bloque "Lo que pasó" queda en la vista por evento (en "Por hora" el resultado va en cada renglón).
+  beforeEach(() => {
+    useSettingsStore().$patch({ agendaLayout: 'evento' });
+  });
+
   it('hoy: lo ya terminado arriba, aunque el resultado todavía no esté publicado', async () => {
     const { wrapper } = await mountAt(AgendaView, '/');
     const summary = wrapper.get('[data-test="day-summary"]');
@@ -316,7 +384,7 @@ describe('Agenda: "Lo que pasó"', () => {
     useScheduleStore().setAgendaDay('2026-11-27');
     await flushPromises();
     expect(wrapper.find('[data-test="day-summary"]').exists()).toBe(false);
-    expect(lineTexts(wrapper)).toEqual(['F1 Práctica 1']);
+    expect(wrapper.get('.event-card').text()).toContain('Práctica 1');
   });
 });
 

@@ -72,14 +72,18 @@
           <span>Horarios en {{ zoneName.charAt(0).toLowerCase() + zoneName.slice(1) }}</span>
         </p>
 
-        <!-- Lo que ya pasó en el día (o en el finde): resultados en una línea -->
+        <!--
+          Lo que ya pasó en el día (o en el finde), en la vista por evento. En "Por hora" cada sesión terminada ya
+          muestra su resultado en la lista: un bloque aparte repetía las mismas sesiones.
+        -->
         <DaySummary
+          v-if="layout === 'evento'"
           :key="selectedDay"
           :items="summaryItems"
           :title="summaryTitle"
           :show-day="isWeekend"
           :date="isWeekend ? '' : selectedDay"
-          :compact="summaryCompact"
+          :compact="periodOngoing"
         />
 
         <!-- Día sin sesiones: que quede claro, con la próxima sesión -->
@@ -121,7 +125,7 @@
             v-if="timelineItems.length"
             :key="`${selectedDay}|${onlyFollowed}`"
             :items="timelineItems"
-            :collapse-finished="summaryCompact"
+            :collapse-finished="periodOngoing"
             :show-day="isWeekend"
             :next-id="nextSessionId"
             :followed-ids="followedIds"
@@ -327,8 +331,11 @@ export default defineComponent({
     summaryItems(): GridItem[] {
       return this.timelineItems;
     },
-    /** Mientras quedan sesiones por correr en el día (o el finde), el resumen va acotado a lo último. */
-    summaryCompact(): boolean {
+    /**
+     * Todavía quedan sesiones por correr en el día (o el finde): lo terminado va plegado en la lista por hora y el
+     * resumen de la vista por evento, acotado a lo último.
+     */
+    periodOngoing(): boolean {
       return this.summaryItems.some((i) => !i.finished);
     },
     summaryTitle(): string {
