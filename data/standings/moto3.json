@@ -1,7 +1,7 @@
 {
   "seriesId": "moto3",
   "season": 2026,
-  "updatedAt": "2026-11-25T19:01:43Z",
+  "updatedAt": "2026-11-29T11:39:02Z",
   "tables": [
     {
       "title": "Pilotos",
@@ -9,9 +9,9 @@
         {
           "pos": 1,
           "name": "Maximo Quiles",
-          "team": "CFMOTO Gaviota Aspar Team",
+          "team": "CFMOTO Valresa Aspar Team",
           "number": "28",
-          "points": 417,
+          "points": 433,
           "wins": 12
         },
         {
@@ -19,15 +19,15 @@
           "name": "David Almansa",
           "team": "Liqui Moly Dynavolt Intact GP",
           "number": "22",
-          "points": 266,
-          "wins": 4
+          "points": 291,
+          "wins": 5
         },
         {
           "pos": 3,
           "name": "Alvaro Carpe",
           "team": "Red Bull KTM Ajo",
           "number": "83",
-          "points": 224,
+          "points": 244,
           "wins": 0
         },
         {
@@ -35,7 +35,7 @@
           "name": "Brian Uriarte",
           "team": "Red Bull KTM Ajo",
           "number": "51",
-          "points": 217,
+          "points": 230,
           "wins": 2
         },
         {
@@ -43,27 +43,35 @@
           "name": "Adrian Fernandez",
           "team": "Leopard Racing",
           "number": "31",
-          "points": 193,
+          "points": 202,
           "wins": 0
         },
         {
           "pos": 6,
-          "name": "Veda Pratama",
-          "team": "Honda Team Asia",
-          "number": "9",
-          "points": 144,
+          "name": "Marco Morelli",
+          "team": "CFMOTO Valresa Aspar Team",
+          "number": "97",
+          "points": 151,
           "wins": 0
         },
         {
           "pos": 7,
-          "name": "Marco Morelli",
-          "team": "CFMOTO Gaviota Aspar Team",
-          "number": "97",
-          "points": 141,
+          "name": "Veda Pratama",
+          "team": "Honda Team Asia",
+          "number": "9",
+          "points": 148,
           "wins": 0
         },
         {
           "pos": 8,
+          "name": "Hakim Danish",
+          "team": "AEON Credit - MT Helmets - MSI",
+          "number": "13",
+          "points": 128,
+          "wins": 1
+        },
+        {
+          "pos": 9,
           "name": "Valentin Perrone",
           "team": "Red Bull KTM Tech3",
           "number": "73",
@@ -71,19 +79,11 @@
           "wins": 0
         },
         {
-          "pos": 9,
-          "name": "Hakim Danish",
-          "team": "AEON Credit - MT Helmets - MSI",
-          "number": "13",
-          "points": 125,
-          "wins": 1
-        },
-        {
           "pos": 10,
           "name": "Rico Salmela",
           "team": "Red Bull KTM Tech3",
           "number": "27",
-          "points": 113,
+          "points": 124,
           "wins": 0
         },
         {
@@ -91,7 +91,7 @@
           "name": "Matteo Bertelle",
           "team": "LEVEL UP - MTA",
           "number": "18",
-          "points": 103,
+          "points": 105,
           "wins": 0
         },
         {
@@ -104,26 +104,26 @@
         },
         {
           "pos": 13,
-          "name": "Joel Kelso",
-          "team": "GRYD Racing",
-          "number": "66",
-          "points": 85,
+          "name": "Adrian Cruces",
+          "team": "CIP Green Power",
+          "number": "11",
+          "points": 91,
           "wins": 0
         },
         {
           "pos": 14,
-          "name": "Adrian Cruces",
-          "team": "CIP Green Power",
-          "number": "11",
-          "points": 84,
+          "name": "Joel Esteban",
+          "team": "LEVEL UP - MTA",
+          "number": "78",
+          "points": 89,
           "wins": 0
         },
         {
           "pos": 15,
-          "name": "Joel Esteban",
-          "team": "LEVEL UP - MTA",
-          "number": "78",
-          "points": 83,
+          "name": "Joel Kelso",
+          "team": "GRYD Racing",
+          "number": "66",
+          "points": 85,
           "wins": 0
         },
         {
@@ -139,7 +139,7 @@
           "name": "Casey O'gorman",
           "team": "SIC58 Squadra Corse",
           "number": "67",
-          "points": 68,
+          "points": 73,
           "wins": 0
         },
         {
@@ -152,6 +152,14 @@
         },
         {
           "pos": 19,
+          "name": "Jesus Rios",
+          "team": "Rivacold Snipers Team",
+          "number": "54",
+          "points": 57,
+          "wins": 0
+        },
+        {
+          "pos": 20,
           "name": "Ryusei Yamanaka",
           "team": "AEON Credit - MT Helmets - MSI",
           "number": "6",
@@ -159,19 +167,11 @@
           "wins": 0
         },
         {
-          "pos": 20,
-          "name": "Jesus Rios",
-          "team": "Rivacold Snipers Team",
-          "number": "54",
-          "points": 49,
-          "wins": 0
-        },
-        {
           "pos": 21,
           "name": "Scott Ogden",
           "team": "CIP Green Power",
           "number": "19",
-          "points": 46,
+          "points": 47,
           "wins": 0
         },
         {
@@ -285,43 +285,43 @@
       "rows": [
         {
           "pos": 1,
-          "name": "CFMOTO Gaviota Aspar Team",
-          "points": 558
+          "name": "CFMOTO Valresa Aspar Team",
+          "points": 584
         },
         {
           "pos": 2,
           "name": "Red Bull KTM Ajo",
-          "points": 441
+          "points": 474
         },
         {
           "pos": 3,
           "name": "Liqui Moly Dynavolt Intact GP",
-          "points": 353
+          "points": 378
         },
         {
           "pos": 4,
           "name": "Leopard Racing",
-          "points": 288
+          "points": 297
         },
         {
           "pos": 5,
           "name": "Red Bull KTM Tech3",
-          "points": 240
+          "points": 251
         },
         {
           "pos": 6,
           "name": "LEVEL UP - MTA",
-          "points": 186
+          "points": 194
         },
         {
           "pos": 7,
           "name": "AEON Credit - MT Helmets - MSI",
-          "points": 178
+          "points": 181
         },
         {
           "pos": 8,
           "name": "Honda Team Asia",
-          "points": 151
+          "points": 155
         },
         {
           "pos": 9,
@@ -331,17 +331,17 @@
         {
           "pos": 10,
           "name": "CIP Green Power",
-          "points": 130
+          "points": 138
         },
         {
           "pos": 11,
           "name": "SIC58 Squadra Corse",
-          "points": 70
+          "points": 75
         },
         {
           "pos": 12,
           "name": "Rivacold Snipers Team",
-          "points": 49
+          "points": 57
         },
         {
           "pos": 13,
@@ -356,12 +356,12 @@
         {
           "pos": 1,
           "name": "KTM",
-          "points": 495
+          "points": 520
         },
         {
           "pos": 2,
           "name": "Honda",
-          "points": 269
+          "points": 278
         }
       ]
     }
@@ -371,6 +371,6 @@
     "title": "MotoGP.com – Campeonato 2026 (Moto3)",
     "kind": "api",
     "method": "directo",
-    "fetchedAt": "2026-11-25T19:01:43Z"
+    "fetchedAt": "2026-11-29T11:39:02Z"
   }
 }

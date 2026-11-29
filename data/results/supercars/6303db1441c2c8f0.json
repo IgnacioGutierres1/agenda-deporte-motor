@@ -1,7 +1,7 @@
 {
   "seriesId": "supercars",
   "eventId": "6303db1441c2c8f0",
-  "updatedAt": "2026-11-28T11:27:22Z",
+  "updatedAt": "2026-11-29T11:39:02Z",
   "sessions": [
     {
       "sessionId": "c6babf7a5cdfb7da",
@@ -1650,6 +1650,620 @@
         "kind": "html",
         "method": "directo",
         "fetchedAt": "2026-11-28T11:27:22Z"
+      }
+    },
+    {
+      "sessionId": "108a3f1a0227b250",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "88",
+          "driver": "Broc Feeney",
+          "team": "Red Bull Ampol Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 78,
+          "time": "1:54:55.376",
+          "bestLap": "1:19.400",
+          "points": 125
+        },
+        {
+          "pos": 2,
+          "number": "26",
+          "driver": "Kai Allen",
+          "team": "Penrite Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 78,
+          "gap": "+3.425",
+          "bestLap": "1:19.697",
+          "points": 115
+        },
+        {
+          "pos": 3,
+          "number": "36",
+          "driver": "Cooper Murray",
+          "team": "PremiAir Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 78,
+          "gap": "+8.839",
+          "bestLap": "1:20.100",
+          "points": 106
+        },
+        {
+          "pos": 4,
+          "number": "6",
+          "driver": "Cameron Waters",
+          "team": "Monster Castrol Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 78,
+          "gap": "+13.569",
+          "bestLap": "1:20.079",
+          "points": 97
+        },
+        {
+          "pos": 5,
+          "number": "8",
+          "driver": "Andre Heimgartner",
+          "team": "R & J Batteries Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 78,
+          "gap": "+13.930",
+          "bestLap": "1:19.922",
+          "points": 90
+        },
+        {
+          "pos": 6,
+          "number": "14",
+          "driver": "Cameron Hill",
+          "team": "FarmersUnion IcedCoffee Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 78,
+          "gap": "+14.821",
+          "bestLap": "1:20.122",
+          "points": 82
+        },
+        {
+          "pos": 7,
+          "number": "55",
+          "driver": "Thomas Randle",
+          "team": "Monster Castrol Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 78,
+          "gap": "+16.272",
+          "bestLap": "1:19.886",
+          "points": 76
+        },
+        {
+          "pos": 8,
+          "number": "2",
+          "driver": "Ryan Wood",
+          "team": "Mobil 1 Truck Assist Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 78,
+          "gap": "+17.610",
+          "bestLap": "1:19.935",
+          "points": 70
+        },
+        {
+          "pos": 9,
+          "number": "31",
+          "driver": "Jayden Ojeda",
+          "team": "PremiAir Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 78,
+          "gap": "+17.941",
+          "bestLap": "1:19.932",
+          "points": 64
+        },
+        {
+          "pos": 10,
+          "number": "19",
+          "driver": "Matthew Payne",
+          "team": "Penrite Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 78,
+          "gap": "+22.498",
+          "bestLap": "1:20.035",
+          "points": 59
+        },
+        {
+          "pos": 11,
+          "number": "10",
+          "driver": "Zach Bates",
+          "team": "Bendix Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 78,
+          "gap": "+23.207",
+          "bestLap": "1:20.198",
+          "points": 54
+        },
+        {
+          "pos": 12,
+          "number": "1",
+          "driver": "Chaz Mostert",
+          "team": "Mobil 1 Optus Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 78,
+          "gap": "+1:05.093",
+          "bestLap": "1:19.554",
+          "points": 50
+        },
+        {
+          "pos": 13,
+          "number": "9",
+          "driver": "Jobe Stewart",
+          "team": "Greenworks Racing By Erebus",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 72,
+          "gap": "+6 vueltas",
+          "bestLap": "1:20.178",
+          "points": 46
+        },
+        {
+          "pos": null,
+          "status": "NC",
+          "number": "888",
+          "driver": "William Brown",
+          "team": "Red Bull Ampol Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 69,
+          "bestLap": "1:19.979",
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "NC",
+          "number": "20",
+          "driver": "David Reynolds",
+          "team": "Snowy River Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 54,
+          "bestLap": "1:19.876",
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "NC",
+          "number": "18",
+          "driver": "Anton De Pasquale",
+          "team": "Dewalt Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 26,
+          "bestLap": "1:20.411",
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "NC",
+          "number": "38",
+          "driver": "Rylan Gray",
+          "team": "Shell V-Power Racing Team",
+          "vehicle": "Ford Mustang GT",
+          "laps": 26,
+          "bestLap": "1:20.464",
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "NC",
+          "number": "17",
+          "driver": "Brodie Kostecki",
+          "team": "Shell V-Power Racing Team",
+          "vehicle": "Ford Mustang GT",
+          "laps": 26,
+          "bestLap": "1:20.400",
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "NC",
+          "number": "4",
+          "driver": "Jack Le Brocq",
+          "team": "Sherrin Rentals Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 6,
+          "bestLap": "1:21.978",
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "NC",
+          "number": "11",
+          "driver": "Jackson Walls",
+          "team": "Objective Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 1,
+          "bestLap": "1:53.426",
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "NC",
+          "number": "96",
+          "driver": "Macauley Jones",
+          "team": "TRG Transport Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 0,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "NC",
+          "number": "7",
+          "driver": "James Golding",
+          "team": "Redarc Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 0,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "NC",
+          "number": "99",
+          "driver": "Jarrod Hughes",
+          "team": "Total Energies Quartz Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 0,
+          "points": 0
+        }
+      ],
+      "source": {
+        "url": "https://www.supercars.com/results/2026/2026-adelaide/R16",
+        "title": "Results — bp Adelaide Grand Final — Race 37",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T11:39:02Z"
+      }
+    },
+    {
+      "sessionId": "7fe70219bf130980",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "88",
+          "driver": "Broc Feeney",
+          "team": "Red Bull Ampol Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 1,
+          "time": "1:18.664"
+        },
+        {
+          "pos": 2,
+          "number": "26",
+          "driver": "Kai Allen",
+          "team": "Penrite Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 1,
+          "time": "1:18.711",
+          "gap": "+0.048"
+        },
+        {
+          "pos": 3,
+          "number": "4",
+          "driver": "Jack Le Brocq",
+          "team": "Sherrin Rentals Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 1,
+          "time": "1:18.788",
+          "gap": "+0.124"
+        },
+        {
+          "pos": 4,
+          "number": "14",
+          "driver": "Cameron Hill",
+          "team": "FarmersUnion IcedCoffee Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 1,
+          "time": "1:18.912",
+          "gap": "+0.248"
+        },
+        {
+          "pos": 5,
+          "number": "2",
+          "driver": "Ryan Wood",
+          "team": "Mobil 1 Truck Assist Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 1,
+          "time": "1:18.924",
+          "gap": "+0.260"
+        },
+        {
+          "pos": 6,
+          "number": "36",
+          "driver": "Cooper Murray",
+          "team": "PremiAir Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 1,
+          "time": "1:19.003",
+          "gap": "+0.339"
+        },
+        {
+          "pos": 7,
+          "number": "6",
+          "driver": "Cameron Waters",
+          "team": "Monster Castrol Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 1,
+          "time": "1:19.005",
+          "gap": "+0.341"
+        },
+        {
+          "pos": 8,
+          "number": "19",
+          "driver": "Matthew Payne",
+          "team": "Penrite Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 1,
+          "time": "1:19.036",
+          "gap": "+0.372"
+        },
+        {
+          "pos": 9,
+          "number": "10",
+          "driver": "Zach Bates",
+          "team": "Bendix Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 1,
+          "time": "1:19.092",
+          "gap": "+0.428"
+        },
+        {
+          "pos": 10,
+          "number": "8",
+          "driver": "Andre Heimgartner",
+          "team": "R & J Batteries Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 1,
+          "time": "1:19.504",
+          "gap": "+0.840"
+        }
+      ],
+      "source": {
+        "url": "https://www.supercars.com/results/2026/2026-adelaide/Q12",
+        "title": "Results — bp Adelaide Grand Final — Top 10 Shootout (Race 37)",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T11:39:02Z"
+      }
+    },
+    {
+      "sessionId": "c40001cd6f889f42",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "26",
+          "driver": "Kai Allen",
+          "team": "Penrite Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 15,
+          "time": "1:18.212"
+        },
+        {
+          "pos": 2,
+          "number": "88",
+          "driver": "Broc Feeney",
+          "team": "Red Bull Ampol Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 15,
+          "time": "1:18.289",
+          "gap": "+0.077"
+        },
+        {
+          "pos": 3,
+          "number": "19",
+          "driver": "Matthew Payne",
+          "team": "Penrite Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 15,
+          "time": "1:18.317",
+          "gap": "+0.106"
+        },
+        {
+          "pos": 4,
+          "number": "36",
+          "driver": "Cooper Murray",
+          "team": "PremiAir Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 15,
+          "time": "1:18.360",
+          "gap": "+0.148"
+        },
+        {
+          "pos": 5,
+          "number": "10",
+          "driver": "Zach Bates",
+          "team": "Bendix Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 16,
+          "time": "1:18.477",
+          "gap": "+0.265"
+        },
+        {
+          "pos": 6,
+          "number": "6",
+          "driver": "Cameron Waters",
+          "team": "Monster Castrol Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 15,
+          "time": "1:18.505",
+          "gap": "+0.293"
+        },
+        {
+          "pos": 7,
+          "number": "14",
+          "driver": "Cameron Hill",
+          "team": "FarmersUnion IcedCoffee Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 15,
+          "time": "1:18.512",
+          "gap": "+0.300"
+        },
+        {
+          "pos": 8,
+          "number": "4",
+          "driver": "Jack Le Brocq",
+          "team": "Sherrin Rentals Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 16,
+          "time": "1:18.534",
+          "gap": "+0.323"
+        },
+        {
+          "pos": 9,
+          "number": "2",
+          "driver": "Ryan Wood",
+          "team": "Mobil 1 Truck Assist Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 15,
+          "time": "1:18.542",
+          "gap": "+0.331"
+        },
+        {
+          "pos": 10,
+          "number": "8",
+          "driver": "Andre Heimgartner",
+          "team": "R & J Batteries Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 15,
+          "time": "1:18.548",
+          "gap": "+0.337"
+        },
+        {
+          "pos": 11,
+          "number": "18",
+          "driver": "Anton De Pasquale",
+          "team": "Dewalt Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 14,
+          "time": "1:18.556",
+          "gap": "+0.344"
+        },
+        {
+          "pos": 12,
+          "number": "20",
+          "driver": "David Reynolds",
+          "team": "Snowy River Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 15,
+          "time": "1:18.557",
+          "gap": "+0.345"
+        },
+        {
+          "pos": 13,
+          "number": "17",
+          "driver": "Brodie Kostecki",
+          "team": "Shell V-Power Racing Team",
+          "vehicle": "Ford Mustang GT",
+          "laps": 15,
+          "time": "1:18.568",
+          "gap": "+0.356"
+        },
+        {
+          "pos": 14,
+          "number": "1",
+          "driver": "Chaz Mostert",
+          "team": "Mobil 1 Optus Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 13,
+          "time": "1:18.571",
+          "gap": "+0.359"
+        },
+        {
+          "pos": 15,
+          "number": "55",
+          "driver": "Thomas Randle",
+          "team": "Monster Castrol Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 15,
+          "time": "1:18.599",
+          "gap": "+0.387"
+        },
+        {
+          "pos": 16,
+          "number": "888",
+          "driver": "William Brown",
+          "team": "Red Bull Ampol Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 16,
+          "time": "1:18.670",
+          "gap": "+0.458"
+        },
+        {
+          "pos": 17,
+          "number": "31",
+          "driver": "Jayden Ojeda",
+          "team": "PremiAir Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 14,
+          "time": "1:18.751",
+          "gap": "+0.539"
+        },
+        {
+          "pos": 18,
+          "number": "9",
+          "driver": "Jobe Stewart",
+          "team": "Greenworks Racing By Erebus",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 14,
+          "time": "1:18.920",
+          "gap": "+0.709"
+        },
+        {
+          "pos": 19,
+          "number": "11",
+          "driver": "Jackson Walls",
+          "team": "Objective Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 8,
+          "time": "1:19.056",
+          "gap": "+0.844"
+        },
+        {
+          "pos": 20,
+          "number": "96",
+          "driver": "Macauley Jones",
+          "team": "TRG Transport Racing",
+          "vehicle": "Toyota GR Supra A90",
+          "laps": 7,
+          "time": "1:19.181",
+          "gap": "+0.970"
+        },
+        {
+          "pos": 21,
+          "number": "38",
+          "driver": "Rylan Gray",
+          "team": "Shell V-Power Racing Team",
+          "vehicle": "Ford Mustang GT",
+          "laps": 8,
+          "time": "1:19.184",
+          "gap": "+0.972"
+        },
+        {
+          "pos": 22,
+          "number": "7",
+          "driver": "James Golding",
+          "team": "Redarc Racing",
+          "vehicle": "Ford Mustang GT",
+          "laps": 8,
+          "time": "1:19.764",
+          "gap": "+1.552"
+        },
+        {
+          "pos": 23,
+          "number": "99",
+          "driver": "Jarrod Hughes",
+          "team": "Total Energies Quartz Racing",
+          "vehicle": "Chev Camaro ZL1",
+          "laps": 7,
+          "time": "1:19.773",
+          "gap": "+1.562"
+        }
+      ],
+      "source": {
+        "url": "https://www.supercars.com/results/2026/2026-adelaide/Q11",
+        "title": "Results — bp Adelaide Grand Final — Qualifying (Race 37)",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T11:39:02Z"
       }
     }
   ]

@@ -1,7 +1,7 @@
 {
   "seriesId": "moto3",
   "eventId": "f213139d4273504b",
-  "updatedAt": "2026-11-28T17:25:50Z",
+  "updatedAt": "2026-11-29T11:39:02Z",
   "sessions": [
     {
       "sessionId": "f334af7f4dd4f0b8",
@@ -1165,6 +1165,265 @@
         "kind": "api",
         "method": "directo",
         "fetchedAt": "2026-11-28T17:25:50Z"
+      }
+    },
+    {
+      "sessionId": "8f87f1a034facb89",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "22",
+          "driver": "David Almansa",
+          "team": "Liqui Moly Dynavolt Intact GP",
+          "vehicle": "KTM",
+          "laps": 20,
+          "time": "32:36.808",
+          "points": 25
+        },
+        {
+          "pos": 2,
+          "number": "83",
+          "driver": "Alvaro Carpe",
+          "team": "Red Bull KTM Ajo",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+0.337",
+          "points": 20
+        },
+        {
+          "pos": 3,
+          "number": "28",
+          "driver": "Maximo Quiles",
+          "team": "CFMOTO Valresa Aspar Team",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+0.386",
+          "points": 16
+        },
+        {
+          "pos": 4,
+          "number": "51",
+          "driver": "Brian Uriarte",
+          "team": "Red Bull KTM Ajo",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+0.480",
+          "points": 13
+        },
+        {
+          "pos": 5,
+          "number": "27",
+          "driver": "Rico Salmela",
+          "team": "Red Bull KTM Tech3",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+0.923",
+          "points": 11
+        },
+        {
+          "pos": 6,
+          "number": "97",
+          "driver": "Marco Morelli",
+          "team": "CFMOTO Valresa Aspar Team",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+10.995",
+          "points": 10
+        },
+        {
+          "pos": 7,
+          "number": "31",
+          "driver": "Adrian Fernandez",
+          "team": "Leopard Racing",
+          "vehicle": "Honda",
+          "laps": 20,
+          "gap": "+11.050",
+          "points": 9
+        },
+        {
+          "pos": 8,
+          "number": "54",
+          "driver": "Jesus Rios",
+          "team": "Rivacold Snipers Team",
+          "vehicle": "Honda",
+          "laps": 20,
+          "gap": "+11.192",
+          "points": 8
+        },
+        {
+          "pos": 9,
+          "number": "11",
+          "driver": "Adrian Cruces",
+          "team": "CIP Green Power",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+11.441",
+          "points": 7
+        },
+        {
+          "pos": 10,
+          "number": "78",
+          "driver": "Joel Esteban",
+          "team": "LEVEL UP - MTA",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+14.500",
+          "points": 6
+        },
+        {
+          "pos": 11,
+          "number": "67",
+          "driver": "Casey O'gorman",
+          "team": "SIC58 Squadra Corse",
+          "vehicle": "Honda",
+          "laps": 20,
+          "gap": "+16.891",
+          "points": 5
+        },
+        {
+          "pos": 12,
+          "number": "9",
+          "driver": "Veda Pratama",
+          "team": "Honda Team Asia",
+          "vehicle": "Honda",
+          "laps": 20,
+          "gap": "+21.534",
+          "points": 4
+        },
+        {
+          "pos": 13,
+          "number": "13",
+          "driver": "Hakim Danish",
+          "team": "AEON Credit - MT Helmets - MSI",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+21.721",
+          "points": 3
+        },
+        {
+          "pos": 14,
+          "number": "18",
+          "driver": "Matteo Bertelle",
+          "team": "LEVEL UP - MTA",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+21.954",
+          "points": 2
+        },
+        {
+          "pos": 15,
+          "number": "19",
+          "driver": "Scott Ogden",
+          "team": "CIP Green Power",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+25.647",
+          "points": 1
+        },
+        {
+          "pos": 16,
+          "number": "73",
+          "driver": "Valentin Perrone",
+          "team": "Red Bull KTM Tech3",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+25.698",
+          "points": 0
+        },
+        {
+          "pos": 17,
+          "number": "32",
+          "driver": "Zen Mitani",
+          "team": "Honda Team Asia",
+          "vehicle": "Honda",
+          "laps": 20,
+          "gap": "+25.992",
+          "points": 0
+        },
+        {
+          "pos": 18,
+          "number": "85",
+          "driver": "Kiattisak Singhapong",
+          "team": "Rivacold Snipers Team",
+          "vehicle": "Honda",
+          "laps": 20,
+          "gap": "+26.235",
+          "points": 0
+        },
+        {
+          "pos": 19,
+          "number": "8",
+          "driver": "Eddie O'shea",
+          "team": "GRYD Racing",
+          "vehicle": "Honda",
+          "laps": 20,
+          "gap": "+26.864",
+          "points": 0
+        },
+        {
+          "pos": 20,
+          "number": "5",
+          "driver": "Leo Rammerstorfer",
+          "team": "SIC58 Squadra Corse",
+          "vehicle": "Honda",
+          "laps": 20,
+          "gap": "+36.055",
+          "points": 0
+        },
+        {
+          "pos": 21,
+          "number": "14",
+          "driver": "Cormac Buchanan",
+          "team": "CODE Motorsports",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+36.101",
+          "points": 0
+        },
+        {
+          "pos": 22,
+          "number": "21",
+          "driver": "Ruche Moodley",
+          "team": "CODE Motorsports",
+          "vehicle": "KTM",
+          "laps": 20,
+          "gap": "+36.193",
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "64",
+          "driver": "David Muñoz",
+          "team": "Liqui Moly Dynavolt Intact GP",
+          "vehicle": "KTM",
+          "laps": 10,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "94",
+          "driver": "Guido Pini",
+          "team": "Leopard Racing",
+          "vehicle": "Honda",
+          "laps": 2,
+          "points": 0
+        }
+      ],
+      "conditions": {
+        "airC": 15,
+        "trackC": 17,
+        "humidity": 67,
+        "track": "Seca",
+        "weather": "Parcialmente nublado"
+      },
+      "source": {
+        "url": "https://www.motogp.com/en/gp-results/2026/val/moto3/rac/classification",
+        "title": "MotoGP.com – Resultados VAL Moto3 RAC",
+        "kind": "api",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T11:39:02Z"
       }
     }
   ]

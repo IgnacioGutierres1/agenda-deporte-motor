@@ -1,7 +1,7 @@
 {
   "seriesId": "motogp",
   "eventId": "b3d5ebf0ef05a1a9",
-  "updatedAt": "2026-11-28T17:25:50Z",
+  "updatedAt": "2026-11-29T11:39:02Z",
   "sessions": [
     {
       "sessionId": "37cdf9a4d9114c4f",
@@ -1235,6 +1235,234 @@
         "kind": "api",
         "method": "directo",
         "fetchedAt": "2026-11-28T17:25:50Z"
+      }
+    },
+    {
+      "sessionId": "b300f09941754f22",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "93",
+          "driver": "Marc Marquez",
+          "team": "Ducati Lenovo Team",
+          "vehicle": "Ducati",
+          "laps": 6,
+          "time": "1:30.214",
+          "bestLap": "1:30.214"
+        },
+        {
+          "pos": 2,
+          "number": "25",
+          "driver": "Raul Fernandez",
+          "team": "SuperFile Trackhouse MotoGP Team",
+          "vehicle": "Aprilia",
+          "laps": 7,
+          "gap": "+0.172",
+          "bestLap": "1:30.386"
+        },
+        {
+          "pos": 3,
+          "number": "49",
+          "driver": "Fabio Di Giannantonio",
+          "team": "Pertamina Enduro VR46 Racing Team",
+          "vehicle": "Ducati",
+          "laps": 7,
+          "gap": "+0.347",
+          "bestLap": "1:30.561"
+        },
+        {
+          "pos": 4,
+          "number": "72",
+          "driver": "Marco Bezzecchi",
+          "team": "Aprilia Racing",
+          "vehicle": "Aprilia",
+          "laps": 7,
+          "gap": "+0.495",
+          "bestLap": "1:30.709"
+        },
+        {
+          "pos": 5,
+          "number": "37",
+          "driver": "Pedro Acosta",
+          "team": "Red Bull KTM Factory Racing",
+          "vehicle": "KTM",
+          "laps": 7,
+          "gap": "+0.577",
+          "bestLap": "1:30.791"
+        },
+        {
+          "pos": 6,
+          "number": "89",
+          "driver": "Jorge Martin",
+          "team": "Aprilia Racing",
+          "vehicle": "Aprilia",
+          "laps": 5,
+          "gap": "+0.608",
+          "bestLap": "1:30.822"
+        },
+        {
+          "pos": 7,
+          "number": "23",
+          "driver": "Enea Bastianini",
+          "team": "Red Bull KTM Tech3",
+          "vehicle": "KTM",
+          "laps": 7,
+          "gap": "+0.783",
+          "bestLap": "1:30.997"
+        },
+        {
+          "pos": 8,
+          "number": "44",
+          "driver": "Pol Espargaro",
+          "team": "Red Bull KTM Tech3",
+          "vehicle": "KTM",
+          "laps": 7,
+          "gap": "+0.916",
+          "bestLap": "1:31.130"
+        },
+        {
+          "pos": 9,
+          "number": "10",
+          "driver": "Luca Marini",
+          "team": "Honda HRC Castrol",
+          "vehicle": "Honda",
+          "laps": 5,
+          "gap": "+0.970",
+          "bestLap": "1:31.184"
+        },
+        {
+          "pos": 10,
+          "number": "11",
+          "driver": "Diogo Moreira",
+          "team": "Pro Honda LCR",
+          "vehicle": "Honda",
+          "laps": 7,
+          "gap": "+0.991",
+          "bestLap": "1:31.205"
+        },
+        {
+          "pos": 11,
+          "number": "36",
+          "driver": "Joan Mir",
+          "team": "Honda HRC Castrol",
+          "vehicle": "Honda",
+          "laps": 6,
+          "gap": "+1.004",
+          "bestLap": "1:31.218"
+        },
+        {
+          "pos": 12,
+          "number": "33",
+          "driver": "Brad Binder",
+          "team": "Red Bull KTM Factory Racing",
+          "vehicle": "KTM",
+          "laps": 7,
+          "gap": "+1.013",
+          "bestLap": "1:31.227"
+        },
+        {
+          "pos": 13,
+          "number": "47",
+          "driver": "Augusto Fernandez",
+          "team": "Prima Pramac Yamaha MotoGP",
+          "vehicle": "Yamaha",
+          "laps": 7,
+          "gap": "+1.049",
+          "bestLap": "1:31.263"
+        },
+        {
+          "pos": 14,
+          "number": "21",
+          "driver": "Franco Morbidelli",
+          "team": "Pertamina Enduro VR46 Racing Team",
+          "vehicle": "Ducati",
+          "laps": 6,
+          "gap": "+1.103",
+          "bestLap": "1:31.317"
+        },
+        {
+          "pos": 15,
+          "number": "27",
+          "driver": "Iker Lecuona",
+          "team": "Ducati Lenovo Team",
+          "vehicle": "Ducati",
+          "laps": 7,
+          "gap": "+1.115",
+          "bestLap": "1:31.329"
+        },
+        {
+          "pos": 16,
+          "number": "54",
+          "driver": "Fermin Aldeguer",
+          "team": "BK8 Gresini Racing MotoGP",
+          "vehicle": "Ducati",
+          "laps": 7,
+          "gap": "+1.120",
+          "bestLap": "1:31.334"
+        },
+        {
+          "pos": 17,
+          "number": "5",
+          "driver": "Johann Zarco",
+          "team": "Castrol Honda LCR",
+          "vehicle": "Honda",
+          "laps": 6,
+          "gap": "+1.429",
+          "bestLap": "1:31.643"
+        },
+        {
+          "pos": 18,
+          "number": "43",
+          "driver": "Jack Miller",
+          "team": "Prima Pramac Yamaha MotoGP",
+          "vehicle": "Yamaha",
+          "laps": 7,
+          "gap": "+1.538",
+          "bestLap": "1:31.752"
+        },
+        {
+          "pos": 19,
+          "number": "79",
+          "driver": "Ai Ogura",
+          "team": "SuperFile Trackhouse MotoGP Team",
+          "vehicle": "Aprilia",
+          "laps": 7,
+          "gap": "+1.651",
+          "bestLap": "1:31.865"
+        },
+        {
+          "pos": 20,
+          "number": "42",
+          "driver": "Alex Rins",
+          "team": "Monster Energy Yamaha MotoGP Team",
+          "vehicle": "Yamaha",
+          "laps": 3,
+          "gap": "+2.791",
+          "bestLap": "1:33.005"
+        },
+        {
+          "pos": null,
+          "status": "Sin tiempo",
+          "number": "20",
+          "driver": "Fabio Quartararo",
+          "team": "Monster Energy Yamaha MotoGP Team",
+          "vehicle": "Yamaha",
+          "laps": 0
+        }
+      ],
+      "conditions": {
+        "airC": 8,
+        "trackC": 9,
+        "humidity": 84,
+        "track": "Seca",
+        "weather": "Despejado"
+      },
+      "source": {
+        "url": "https://www.motogp.com/en/gp-results/2026/val/motogp/wup/classification",
+        "title": "MotoGP.com – Resultados VAL MotoGP WUP",
+        "kind": "api",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T11:39:02Z"
       }
     }
   ]

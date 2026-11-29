@@ -1,7 +1,7 @@
 {
   "seriesId": "gtwc-australia",
   "eventId": "6c29adb6f985003b",
-  "updatedAt": "2026-11-28T11:27:22Z",
+  "updatedAt": "2026-11-29T11:39:02Z",
   "sessions": [
     {
       "sessionId": "46e6a8e930e38c43",
@@ -1135,6 +1135,221 @@
         "kind": "pdf",
         "method": "directo",
         "fetchedAt": "2026-11-28T11:27:22Z"
+      }
+    },
+    {
+      "sessionId": "406c5ccdb7b32b1a",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "26",
+          "driver": "J. Evans / E. Schutte",
+          "team": "ARGT",
+          "vehicle": "Ferrari 296 GT3",
+          "laps": 38,
+          "time": "59:39.8028",
+          "bestLap": "1:18.3887",
+          "class": "Pro-Am",
+          "classPos": 1
+        },
+        {
+          "pos": 2,
+          "number": "44",
+          "driver": "B. Leitch / S. Pires",
+          "team": "Geyer Valmont Racing by Tigani",
+          "vehicle": "Mercedes-AMG GT3 EVO",
+          "laps": 38,
+          "gap": "+2.838",
+          "bestLap": "1:18.4268",
+          "class": "Pro-Am",
+          "classPos": 2
+        },
+        {
+          "pos": 3,
+          "number": "1",
+          "driver": "F. Vervisch / B. Schumacher",
+          "team": "Kelso Electrical / Team MPC",
+          "vehicle": "Audi R8 LMS EVO ll",
+          "laps": 38,
+          "gap": "+3.737",
+          "bestLap": "1:18.3135",
+          "class": "Pro-Am",
+          "classPos": 3
+        },
+        {
+          "pos": 4,
+          "number": "268",
+          "driver": "A. Peroni / M. Rosser",
+          "team": "Team BRM",
+          "vehicle": "Audi R8 LMS EVO ll",
+          "laps": 38,
+          "gap": "+5.414",
+          "bestLap": "1:18.3889",
+          "class": "Pro-Am",
+          "classPos": 4
+        },
+        {
+          "pos": 5,
+          "number": "24",
+          "driver": "H. Fitzsimmons / P. Stokell",
+          "team": "KFC / Team MPC",
+          "vehicle": "Audi R8 LMS EVO 11",
+          "laps": 38,
+          "gap": "+7.287",
+          "bestLap": "1:18.4378",
+          "class": "Trophy",
+          "classPos": 1
+        },
+        {
+          "pos": 6,
+          "number": "92",
+          "driver": "L. Heinrich / Y. Shahin",
+          "team": "The Bend EMB",
+          "vehicle": "Porsche 992 GT3R EVO",
+          "laps": 38,
+          "gap": "+8.125",
+          "bestLap": "1:17.8521",
+          "class": "Pro-Am",
+          "classPos": 5
+        },
+        {
+          "pos": 7,
+          "number": "666",
+          "driver": "G. Patterson / J. Drake",
+          "team": "Team BRM",
+          "vehicle": "Audi R8 LMS EVO ll",
+          "laps": 38,
+          "gap": "+15.053",
+          "bestLap": "1:18.3447",
+          "class": "Pro-Am",
+          "classPos": 6
+        },
+        {
+          "pos": 8,
+          "number": "181",
+          "driver": "W. Davison / R. Gracie",
+          "team": "OnlyFans Racing",
+          "vehicle": "Ferrari 296 GT3",
+          "laps": 38,
+          "gap": "+16.494",
+          "bestLap": "1:18.5288",
+          "class": "Pro-Am",
+          "classPos": 7
+        },
+        {
+          "pos": 9,
+          "number": "56",
+          "driver": "O. Targett / S. Smollen",
+          "team": "Kollosche AMG by Tigani",
+          "vehicle": "Mercedes-AMG GT3 EVO",
+          "laps": 38,
+          "gap": "+18.281",
+          "bestLap": "1:18.4038",
+          "class": "Pro-Am",
+          "classPos": 8
+        },
+        {
+          "pos": 10,
+          "number": "66",
+          "driver": "S. Andrews / P. Lucchitti",
+          "team": "Move My Wheels by Tigani",
+          "vehicle": "Mercedes-AMG GT3 EVO",
+          "laps": 38,
+          "gap": "+18.795",
+          "bestLap": "1:18.3145",
+          "class": "Pro-Am",
+          "classPos": 9
+        },
+        {
+          "pos": 11,
+          "number": "47",
+          "driver": "J. Koundouris / T. Koundouris",
+          "team": "Supabarn Supermarkets / Tigani",
+          "vehicle": "Mercedes-AMG GT3 EVO",
+          "laps": 38,
+          "gap": "+24.997",
+          "bestLap": "1:21.2962",
+          "class": "Am",
+          "classPos": 1
+        },
+        {
+          "pos": 12,
+          "number": "45",
+          "driver": "B. Hobson / M. Sheargold",
+          "team": "RAM Motorsport / GWR Australia",
+          "vehicle": "Mercedes-AMG GT3 EVO",
+          "laps": 38,
+          "gap": "+26.153",
+          "bestLap": "1:19.6078",
+          "class": "Am",
+          "classPos": 2
+        },
+        {
+          "pos": 13,
+          "number": "2",
+          "driver": "V. Astuti / D. Currie",
+          "team": "Team MPC",
+          "vehicle": "Audi R8 LMS EVO ll",
+          "laps": 38,
+          "gap": "+40.818",
+          "bestLap": "1:18.6041",
+          "class": "Pro-Am",
+          "classPos": 10
+        },
+        {
+          "pos": 14,
+          "number": "9",
+          "driver": "N. McBride / M. Cini",
+          "team": "Hallmarc / Team MPC",
+          "vehicle": "Audi R8 LMS EVO ll",
+          "laps": 37,
+          "gap": "+1 vuelta",
+          "bestLap": "1:18.6120",
+          "class": "Pro-Am",
+          "classPos": 11
+        },
+        {
+          "pos": 15,
+          "number": "71",
+          "driver": "L. Youlden / N. Halstead",
+          "team": "AED Consulting by Tigani",
+          "vehicle": "Porsche 911 GT3R",
+          "laps": 36,
+          "gap": "+2 vueltas",
+          "bestLap": "1:19.6743",
+          "class": "Trophy",
+          "classPos": 2
+        },
+        {
+          "pos": 16,
+          "number": "23",
+          "driver": "J. Buchan / C. Campbell",
+          "team": "Zagame Autosport",
+          "vehicle": "Ferrari 296 GT3",
+          "laps": 35,
+          "gap": "+3 vueltas",
+          "bestLap": "1:18.3891",
+          "class": "Pro-Am",
+          "classPos": 12
+        },
+        {
+          "pos": null,
+          "status": "NC",
+          "number": "7",
+          "driver": "Chris Van Der Drift NZL",
+          "team": "Team NZ",
+          "vehicle": "Mercedes-AMG GT3 EVO",
+          "laps": 11,
+          "bestLap": "1:18.5985",
+          "class": "Pro-Am"
+        }
+      ],
+      "source": {
+        "url": "https://www.gt-world-challenge-australia.com/images/results/28/Final%20Results%20Race%202%20GTWC%20Australia%20powered%20by%20AWS%20R6.pdf",
+        "title": "Race 2 — Adelaide Parklands Circuit · Australia · 2026",
+        "kind": "pdf",
+        "method": "directo",
+        "fetchedAt": "2026-11-29T11:39:02Z"
       }
     }
   ]
