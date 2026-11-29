@@ -24,4 +24,17 @@ describe('agenda', () => {
     expect(nextEventOf(schedule, 'nascar-cup', NOW)?.nextSession).toBeUndefined();
     expect(pastEventsOf(schedule, 'tc', NOW).map((e) => e.id)).toEqual(['ev-tc-sannicolas']);
   });
+
+  it('un evento que termina hoy con todas sus sesiones ya corridas no es el próximo', () => {
+    const schedule = scheduleFixture();
+    const tc = schedule.events.find((e) => e.id === 'ev-tc-sannicolas')!;
+    const last = schedule.sessions.filter((s) => s.eventId === tc.id).sort((a, b) => b.endUtc.localeCompare(a.endUtc))[0]!;
+    // Todavía es el día del evento, pero después de la última sesión.
+    const after = new Date(Date.parse(last.endUtc) + 60_000).toISOString().replace('.000', '');
+    expect(tc.dateEnd >= after.slice(0, 10)).toBe(true);
+    expect(nextEventOf(schedule, 'tc', after)?.event.id).not.toBe('ev-tc-sannicolas');
+    // Un minuto antes de terminar, sigue siendo el próximo (en vivo).
+    const before = new Date(Date.parse(last.endUtc) - 60_000).toISOString().replace('.000', '');
+    expect(nextEventOf(schedule, 'tc', before)?.event.id).toBe('ev-tc-sannicolas');
+  });
 });

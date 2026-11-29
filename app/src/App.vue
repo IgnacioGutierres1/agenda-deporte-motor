@@ -30,7 +30,8 @@
           aria-label="Exportar o cargar en el calendario"
           title="Exportar / calendario"
         >
-          <AppIcon name="calendar" />
+          <!-- No el ícono de calendario: ese abre el calendario del mes, junto a la franja de días. -->
+          <AppIcon name="share" />
         </RouterLink>
         <button class="icon-btn rail-dup" type="button" aria-label="Menú" title="Menú" @click="menuOpen = true">
           <AppIcon name="menu" />
@@ -91,7 +92,7 @@
         <span v-if="liveCount" class="live-dot-badge" />
       </RouterLink>
       <RouterLink to="/exportar" class="nav-item rail-only rail-extra">
-        <AppIcon name="calendar" />
+        <AppIcon name="share" />
         <span>Exportar</span>
       </RouterLink>
       <button type="button" class="nav-item rail-only rail-extra rail-menu" @click="menuOpen = true">

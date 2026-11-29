@@ -90,10 +90,20 @@ export interface NextEvent {
 
 export function nextEventOf(schedule: ScheduleFile | null, seriesId: string, now: string): NextEvent | null {
   if (!schedule) return null;
-  const events = schedule.events
-    .filter((e) => e.seriesId === seriesId && e.dateEnd >= todayIn(now, e.tz))
-    .sort((a, b) => a.dateStart.localeCompare(b.dateStart));
-  const event = events[0];
+  const candidates = schedule.events.filter((e) => e.seriesId === seriesId && e.dateEnd >= todayIn(now, e.tz));
+  if (!candidates.length) return null;
+  // Un evento que termina hoy pero ya corrió todas sus sesiones no es el próximo (no es "horarios a confirmar").
+  const ids = new Set(candidates.map((e) => e.id));
+  const withSessions = new Set<string>();
+  const pending = new Set<string>();
+  for (const s of schedule.sessions) {
+    if (!ids.has(s.eventId)) continue;
+    withSessions.add(s.eventId);
+    if (s.endUtc > now) pending.add(s.eventId);
+  }
+  const event = candidates
+    .filter((e) => !withSessions.has(e.id) || pending.has(e.id))
+    .sort((a, b) => a.dateStart.localeCompare(b.dateStart))[0];
   if (!event) return null;
   const sessions = schedule.sessions
     .filter((s) => s.eventId === event.id && s.endUtc > now)
