@@ -131,8 +131,13 @@
                 <span v-if="r.classResult?.classPos" class="pos-badge" :class="{ top: r.classResult.classPos <= 3 }" :title="`Puesto en ${r.classResult.class}`">
                   P{{ r.classResult.classPos }}
                 </span>
-                <span v-else class="pos-badge" :class="{ top: r.pos !== null && r.pos <= 3 && !r.classResult, out: r.pos === null }">
-                  {{ r.pos !== null ? `P${r.pos}` : r.status ?? '—' }}
+                <span
+                  v-else
+                  class="pos-badge"
+                  :class="{ top: r.pos !== null && r.pos <= 3 && !r.classResult, out: r.pos === null }"
+                  :title="r.pos === null ? statusMeaning(r.status) || undefined : undefined"
+                >
+                  {{ r.pos !== null ? `P${r.pos}` : (statusCode(r.status) ?? r.status ?? '—') }}
                 </span>
               </RouterLink>
             </li>
@@ -183,6 +188,7 @@ import { commonSeason, standingsSeason } from '../lib/season.ts';
 import { useResultsStore } from '../stores/results.ts';
 import { useBiosStore } from '../stores/bios.ts';
 import { driverClassResult } from '../lib/classes.ts';
+import { statusCode, statusMeaning } from '../lib/resultStatus.ts';
 
 /** Ficha de un piloto (como la de un jugador en FotMob). */
 export default defineComponent({
@@ -333,6 +339,8 @@ export default defineComponent({
     },
   },
   methods: {
+    statusCode,
+    statusMeaning,
     ...mapActions(useDriversStore, { loadDetail: 'loadDetail', loadIndex: 'load' }),
     retry() {
       void this.loadDetail(this.driverId, true);

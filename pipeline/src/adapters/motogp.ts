@@ -326,6 +326,25 @@ async function buildSchedule(series: Series, ctx: AdapterContext): Promise<Built
 
 // ---------- Resultados ----------
 
+/** Estados de la API en una carrera sin puesto, con los códigos cortos del resto de las fuentes. */
+const RACE_STATUS: Record<string, string> = {
+  '': 'DNF',
+  OUTSTND: 'DNF',
+  NOTFINISHFIRST: 'DNF',
+  // No volvió a largar tras una bandera roja: en las estadísticas cuenta como abandono.
+  NOTONRESTARTGRID: 'DNF',
+  NOTSTARTED: 'DNS',
+  DISQUALIFIED: 'DSQ',
+  // No completó las vueltas mínimas para clasificar.
+  OUTOFLAPS: 'NC',
+};
+
+/** "DISQUALIFIED" → "DSQ", "NOTSTARTED" → "DNS"…; un estado desconocido queda como viene. */
+export function motogpRaceStatus(status: string): string {
+  const st = status.trim().toUpperCase();
+  return RACE_STATUS[st] ?? st;
+}
+
 function rowFromClassification(r: ApiClassificationRow, isRace: boolean): ResultRow | null {
   const driver = r.rider?.full_name?.trim();
   if (!driver) return null;
@@ -336,9 +355,7 @@ function rowFromClassification(r: ApiClassificationRow, isRace: boolean): Result
   if (row.pos === null) {
     const st = (r.status ?? '').toUpperCase();
     if (!isRace) row.status = st === 'NOTSTARTED' ? 'DNS' : 'Sin tiempo';
-    else if (st === 'NOTSTARTED') row.status = 'DNS';
-    else if (st === 'OUTSTND' || st === 'NOTFINISHFIRST' || st === '') row.status = 'DNF';
-    else row.status = st;
+    else row.status = motogpRaceStatus(st);
   }
   if (r.rider.number != null) row.number = String(r.rider.number);
   if (r.team?.name) row.team = r.team.name;

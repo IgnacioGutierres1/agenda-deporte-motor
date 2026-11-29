@@ -12,6 +12,7 @@ import {
   pdfClassification,
   MOTOGP_API,
   motogpAdapter,
+  motogpRaceStatus,
   parseStandingsXml,
   titleCase,
 } from '../src/adapters/motogp.ts';
@@ -72,6 +73,16 @@ describe('MotoGP: helpers', () => {
     expect(describeSession('SPR', 'Tissot Sprint')).toEqual({ type: 'sprint', name: 'Sprint' });
     expect(describeSession('WUP', 'Warm Up')).toEqual({ type: 'warmup', name: 'Warm Up' });
     expect(describeSession('RAC', 'Grand Prix')).toEqual({ type: 'carrera', name: 'Carrera' });
+  });
+  it('lleva los estados de carrera de la API a códigos cortos', () => {
+    // "DISQUALIFIED" sin abreviar rompía la tabla de resultados en el teléfono (Moto2, Valencia 2026).
+    expect(motogpRaceStatus('DISQUALIFIED')).toBe('DSQ');
+    expect(motogpRaceStatus('NOTSTARTED')).toBe('DNS');
+    expect(motogpRaceStatus('NOTONRESTARTGRID')).toBe('DNF');
+    expect(motogpRaceStatus('OUTOFLAPS')).toBe('NC');
+    expect(motogpRaceStatus('OUTSTND')).toBe('DNF');
+    expect(motogpRaceStatus('')).toBe('DNF');
+    expect(motogpRaceStatus('EXCLUDED')).toBe('EXCLUDED');
   });
   it('pasa el nombre del GP a formato título', () => {
     expect(titleCase('REPSOL GRAND PRIX OF PORTUGAL ')).toBe('Repsol Grand Prix of Portugal');
