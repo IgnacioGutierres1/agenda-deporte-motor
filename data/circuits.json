@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T00:57:17Z",
+  "generatedAt": "2026-11-30T22:28:03Z",
   "circuits": [
     {
       "id": "aberdeen",
@@ -52,8 +52,8 @@
         "license": "CC BY-SA 3.0",
         "page": "https://commons.wikimedia.org/wiki/File:Adelaide_(short_route).svg"
       },
-      "checkedAt": "2026-11-30T00:57:17Z",
-      "hasTrack": false
+      "hasTrack": false,
+      "checkedAt": "2026-11-30T00:57:17Z"
     },
     {
       "id": "adelaide-final",
@@ -3804,8 +3804,8 @@
         "license": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Detalles.svg"
       },
-      "checkedAt": "2026-11-30T00:57:17Z",
-      "hasTrack": true
+      "hasTrack": true,
+      "checkedAt": "2026-11-30T00:57:17Z"
     },
     {
       "id": "parana",
@@ -5821,6 +5821,48 @@
       },
       "hasTrack": true,
       "checkedAt": "2026-11-13T04:56:42Z"
+    },
+    {
+      "id": "texas",
+      "name": "Texas Motor Speedway",
+      "wikidata": "Q1636819",
+      "lat": 33.0363,
+      "lon": -97.2816,
+      "city": "Fort Worth",
+      "lengthM": 2317,
+      "turns": 4,
+      "opened": 1997,
+      "capacity": 75000,
+      "elevationM": 195,
+      "lapRecord": {
+        "time": "0:23.0816",
+        "driver": "Tony Kanaan",
+        "vehicle": "Dallara DW12",
+        "year": 2017,
+        "series": "ICS"
+      },
+      "summary": "Texas Motor Speedway es un óvalo de 1,5 millas (2400 metros) de extensión, situado 40 km al norte de la ciudad de Fort Worth, Texas, Estados Unidos. Se comenzó a construir en abril de 1995 y se inauguró en febrero de 1996.",
+      "summaryLang": "es",
+      "website": "https://www.texasmotorspeedway.com/",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Texas_Motor_Speedway",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2017_Rainguard_Water_Sealers_600_02.jpg/960px-2017_Rainguard_Water_Sealers_600_02.jpg",
+        "width": 960,
+        "height": 640,
+        "credit": "Michael Barera",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_Rainguard_Water_Sealers_600_02.jpg"
+      },
+      "map": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Texas_Motor_Speedway_2024.svg/960px-Texas_Motor_Speedway_2024.svg.png",
+        "width": 960,
+        "height": 673,
+        "credit": "Stl66dmk",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Texas_Motor_Speedway_2024.svg"
+      },
+      "checkedAt": "2026-11-30T22:28:03Z",
+      "hasTrack": true
     },
     {
       "id": "texas-motor-speedway",

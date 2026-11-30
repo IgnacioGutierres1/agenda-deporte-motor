@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:MotoGP
 BEGIN:VEVENT
 UID:b300f09941754f22@agendadeportemotor.local
-DTSTAMP:20261130T213339Z
+DTSTAMP:20261130T222803Z
 DTSTART:20261129T084000Z
 DTEND:20261129T085000Z
 SUMMARY:MotoGP (Circuit Ricardo Tormo) - Warm Up
@@ -20,7 +20,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d507ddfd8be139f8@agendadeportemotor.local
-DTSTAMP:20261130T213339Z
+DTSTAMP:20261130T222803Z
 DTSTART:20261129T130000Z
 DTEND:20261129T135000Z
 SUMMARY:MotoGP (Circuit Ricardo Tormo) - Carrera
@@ -29,6 +29,34 @@ DESCRIPTION:Transmisión habitual: ESPN\, Disney+\, MotoGP VideoPass\nFuent
  9e-9714-338814e7537f\nDónde verlo:\nESPN: https://www.espn.com.ar/\nDisne
  y+: https://www.disneyplus.com/es-ar\nMotoGP VideoPass: https://www.motogp
  .com/es/videopass
+LOCATION:Circuit Ricardo Tormo\, España
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:757dadfe422b3f5d@agendadeportemotor.local
+DTSTAMP:20261130T222803Z
+DTSTART:20261201T090000Z
+DTEND:20261201T120000Z
+SUMMARY:MotoGP (Circuit Ricardo Tormo) - Test · Sesión 1
+DESCRIPTION:Transmisión habitual: ESPN\, Disney+\, MotoGP VideoPass\nFuent
+ e: https://www.motogp.com/en/calendar/2027/event/valencia-test/07de47da-64
+ d3-4db8-b89e-ef945c0dae4d\nDónde verlo:\nESPN: https://www.espn.com.ar/\n
+ Disney+: https://www.disneyplus.com/es-ar\nMotoGP VideoPass: https://www.m
+ otogp.com/es/videopass
+LOCATION:Circuit Ricardo Tormo\, España
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7581abfe422f24ce@agendadeportemotor.local
+DTSTAMP:20261130T222803Z
+DTSTART:20261201T122000Z
+DTEND:20261201T160000Z
+SUMMARY:MotoGP (Circuit Ricardo Tormo) - Test · Sesión 2
+DESCRIPTION:Transmisión habitual: ESPN\, Disney+\, MotoGP VideoPass\nFuent
+ e: https://www.motogp.com/en/calendar/2027/event/valencia-test/07de47da-64
+ d3-4db8-b89e-ef945c0dae4d\nDónde verlo:\nESPN: https://www.espn.com.ar/\n
+ Disney+: https://www.disneyplus.com/es-ar\nMotoGP VideoPass: https://www.m
+ otogp.com/es/videopass
 LOCATION:Circuit Ricardo Tormo\, España
 STATUS:CONFIRMED
 END:VEVENT

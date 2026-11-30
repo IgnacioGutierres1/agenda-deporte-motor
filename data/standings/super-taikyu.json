@@ -1,438 +1,427 @@
 {
   "seriesId": "super-taikyu",
   "season": 2026,
-  "updatedAt": "2026-11-30T22:09:10Z",
+  "updatedAt": "2026-11-30T22:28:03Z",
   "tables": [
     {
-      "title": "ST-X",
+      "title": "Equipos Clase ST-X",
       "rows": [
         {
           "pos": 1,
           "name": "TKRI",
-          "team": "TKRI松永建設AMG GT3",
+          "number": "23",
           "points": 150.5
         },
         {
           "pos": 2,
           "name": "apr",
-          "team": "DENSO LEXUS RC F GT3",
+          "number": "31",
           "points": 117.5
         },
         {
           "pos": 3,
           "name": "Craft-Bamboo Racing",
-          "team": "Craft-Bamboo Racing Mercedes-AMG GT3",
+          "number": "33",
           "points": 113
         },
         {
           "pos": 4,
           "name": "D'station Racing",
-          "team": "D'station Ferrari 296 GT3",
+          "number": "777",
           "points": 108
         },
         {
           "pos": 5,
           "name": "GTNET MotorSports",
-          "team": "DAISHIN GT-R GT3",
-          "points": 81
+          "number": "81",
+          "points": 81.25
         },
         {
           "pos": 6,
           "name": "R ZERO Racing",
-          "team": "R ZERO Mercedes-AMG GT3 EVO",
+          "number": "182",
           "points": 68.5
         },
         {
           "pos": 7,
           "name": "TEAM POP RACE",
-          "team": "TEAM POP RACE AMG GT3 EVO",
+          "number": "44",
           "points": 4.5
         },
         {
           "pos": 8,
           "name": "bankcy x racing",
-          "team": "bankcy x racing PORSCHE GT3R EVO",
+          "number": "666",
           "points": 3
         }
       ]
     },
     {
-      "title": "ST-Z",
+      "title": "Equipos Clase ST-Z",
       "rows": [
         {
           "pos": 1,
           "name": "TEAM ZEROONE",
-          "team": "日産メカニックチャレンジ Z NISMO GT4",
+          "number": "25",
           "points": 144.5
         },
         {
           "pos": 2,
           "name": "埼玉Green Brave",
-          "team": "埼玉 GB GR Supra GT4 EVO2",
+          "number": "52",
           "points": 126.75
         },
         {
           "pos": 3,
           "name": "TECHNO FIRST",
-          "team": "TECHNO FIRST R8 LMS GT4",
+          "number": "34",
           "points": 100.5
         },
         {
           "pos": 4,
           "name": "KOKUSAI GROUP SPORTS TEAM",
-          "team": "KOKUSAI GROUP GT4 RS CS",
+          "number": "22",
           "points": 86
         },
         {
           "pos": 5,
           "name": "チームインパル",
-          "team": "NANIWA DENSO IMPUL with マツモトキヨシ Z",
+          "number": "20",
           "points": 73.5
         },
         {
           "pos": 6,
           "name": "SHADE RACING",
-          "team": "シェイドレーシング GR Supra GT4 EVO2",
+          "number": "885",
           "points": 71
         },
         {
           "pos": 7,
           "name": "WING HIN MOTORSPORTS JAPAN",
-          "team": "GR Garage Balakong GR Supra GT4",
+          "number": "338",
           "points": 56.25
         },
         {
           "pos": 8,
           "name": "青山学院大学自動車部S耐チーム",
-          "team": "青山学院自動車部GR Supra GT4 EVO2",
+          "number": "8",
           "points": 36.5
         },
         {
           "pos": 9,
           "name": "チームノア",
-          "team": "マッハ車検 GR Supra GT4 EVO2 マッハ号",
+          "number": "5",
           "points": 19
         },
         {
           "pos": 10,
           "name": "Team YUK HIRATA-G",
-          "team": "HIRATA-G YUK AMG GT4",
-          "points": 38
+          "number": "77",
+          "points": 14
         },
         {
           "pos": 11,
           "name": "TRACY SPORTS",
-          "team": "ATLAS APEX GR Supra GT4",
-          "points": 12
+          "number": "38",
+          "points": 11
         },
         {
           "pos": 12,
           "name": "OKABEJIDOSHA motorsport",
-          "team": "岡部自動車R-nスポーツGRSupra",
+          "number": "15",
           "points": 8.75
         }
       ]
     },
     {
-      "title": "ST-TCR",
+      "title": "Equipos Clase ST-TCR",
       "rows": [
         {
           "pos": 1,
           "name": "バースレーシングプロジェクト【BRP】",
-          "team": "BRP★TONE制動屋NUTEC CUPRA TCR",
+          "number": "19",
           "points": 104
         },
         {
           "pos": 2,
           "name": "M&K Racing",
-          "team": "Racer ホンダカーズ桶川 CIVIC",
+          "number": "97",
           "points": 97.5
         },
         {
           "pos": 3,
           "name": "HITONOWA THE TEAM STANDARD",
-          "team": "HITONOWA TTS CIVIC-TCR",
+          "number": "100",
           "points": 66
         },
         {
           "pos": 4,
           "name": "Audi Team SHOW APEX",
-          "team": "エヴァRT初号機 Monster RS3 LMS",
+          "number": "430",
           "points": 47
         },
         {
           "pos": 5,
           "name": "WAIMARAMA Racing",
-          "team": "WAIMARAMA Elantra N TCR",
-          "points": 0
-        }
-      ]
-    },
-    {
-      "title": "ST-USA",
-      "rows": [
-        {
-          "pos": 1,
-          "name": "バースレーシングプロジェクト【BRP】",
-          "team": "BRP★HOJUST MUSTANG DHR",
-          "points": 172
-        }
-      ]
-    },
-    {
-      "title": "ST-1",
-      "rows": [
-        {
-          "pos": 1,
-          "name": "D'station Racing",
-          "team": "D'station Porsche 992",
-          "points": 148.75
-        },
-        {
-          "pos": 2,
-          "name": "Ksフロンティア",
-          "team": "KTMカーズ シンティアム アップル KTM",
-          "points": 134.5
-        }
-      ]
-    },
-    {
-      "title": "ST-2",
-      "rows": [
-        {
-          "pos": 1,
-          "name": "ENDLESS SPORTS",
-          "team": "ENDLESS GRYARIS",
-          "points": 117
-        },
-        {
-          "pos": 2,
-          "name": "TEAM SPOON",
-          "team": "SPOON リジカラ CIVIC",
-          "points": 96
-        },
-        {
-          "pos": 3,
-          "name": "日本自動車大学校",
-          "team": "OHLINS CIVIC NATS",
-          "points": 96
-        },
-        {
-          "pos": 4,
-          "name": "KTMS",
-          "team": "KTMS GR YARIS",
-          "points": 82.25
-        },
-        {
-          "pos": 5,
-          "name": "Honda R&D Challenge",
-          "team": "Honda R&D Challenge FL5",
-          "points": 53.25
-        },
-        {
-          "pos": 6,
-          "name": "シンリョウレーシングチーム",
-          "team": "新菱オートＤＸＬネオグローブＥＶＯⅩ",
-          "points": 37.5
-        },
-        {
-          "pos": 7,
-          "name": "HCM UCHINO RACING",
-          "team": "HCM 内野製作所FL5",
-          "points": 37.5
-        },
-        {
-          "pos": 8,
-          "name": "シンリョウレーシングチーム",
-          "team": "新菱オートＤＸＬ☆ＭＡＲＴ☆VARISエボ",
-          "points": 35
-        },
-        {
-          "pos": 9,
-          "name": "TEAM YAMATO",
-          "team": "YAMATO CIVIC",
-          "points": 0
-        }
-      ]
-    },
-    {
-      "title": "ST-3",
-      "rows": [
-        {
-          "pos": 1,
-          "name": "TRACY SPORTS with RCIT",
-          "team": "エアバスター Winmax RC350 EXEDY",
-          "points": 172
-        },
-        {
-          "pos": 2,
-          "name": "Hitotsuyama Racing",
-          "team": "Hitotsuyama BMW M2 Racing",
-          "points": 121.25
-        }
-      ]
-    },
-    {
-      "title": "ST-4",
-      "rows": [
-        {
-          "pos": 1,
-          "name": "TRACY SPORTS",
-          "team": "HC GALLERY EXEDY GR86 WINMAX",
-          "points": 116.25
-        },
-        {
-          "pos": 2,
-          "name": "ENDLESS SPORTS",
-          "team": "ENDLESS GR86",
-          "points": 103.75
-        },
-        {
-          "pos": 3,
-          "name": "SHADE RACING",
-          "team": "シェイドレーシング GR86",
-          "points": 101
-        },
-        {
-          "pos": 4,
-          "name": "OVER DRIVE",
-          "team": "odula TONE MOTUL ROADSTER RF",
-          "points": 80
-        },
-        {
-          "pos": 5,
-          "name": "TEAM NOPRO",
-          "team": "DXLパワーミネラルEVO☆NOPRO☆NCロードスター",
-          "points": 65.5
-        },
-        {
-          "pos": 6,
-          "name": "HMR Racing",
-          "team": "HMRスポーツカー専門店GR86",
-          "points": 59
-        },
-        {
-          "pos": 7,
-          "name": "木附製作所モータースポーツ事業部",
-          "team": "Ｋ・Ｍ・Ｓ・Ｄ GR86",
-          "points": 42
-        },
-        {
-          "pos": 8,
-          "name": "AutoLabo",
-          "team": "AutoLabo Racing SWIFT Sport",
-          "points": 18.5
-        },
-        {
-          "pos": 9,
-          "name": "チーム ジーモーション",
-          "team": "Zenyaku GR86",
-          "points": 17.5
-        },
-        {
-          "pos": 10,
-          "name": "浅野レーシングサービス",
-          "team": "WedsSport GR86",
+          "number": "98",
           "points": 11.25
         }
       ]
     },
     {
-      "title": "ST-5F",
+      "title": "Equipos Clase ST-1",
+      "rows": [
+        {
+          "pos": 1,
+          "name": "D'station Racing",
+          "number": "47",
+          "points": 148.75
+        },
+        {
+          "pos": 2,
+          "name": "Ksフロンティア KTMカーズ",
+          "number": "2",
+          "points": 134.5
+        }
+      ]
+    },
+    {
+      "title": "Equipos Clase ST-2",
+      "rows": [
+        {
+          "pos": 1,
+          "name": "ENDLESS SPORTS",
+          "number": "13",
+          "points": 117
+        },
+        {
+          "pos": 2,
+          "name": "TEAM SPOON",
+          "number": "95",
+          "points": 96
+        },
+        {
+          "pos": 3,
+          "name": "日本自動車大学校",
+          "number": "72",
+          "points": 96
+        },
+        {
+          "pos": 4,
+          "name": "KTMS",
+          "number": "225",
+          "points": 82.25
+        },
+        {
+          "pos": 5,
+          "name": "Honda R&D Challenge",
+          "number": "743",
+          "points": 53.25
+        },
+        {
+          "pos": 6,
+          "name": "シンリョウレーシングチーム",
+          "number": "6",
+          "points": 37.5
+        },
+        {
+          "pos": 7,
+          "name": "HCM UCHINO RACING",
+          "number": "36",
+          "points": 37.5
+        },
+        {
+          "pos": 8,
+          "name": "シンリョウレーシングチーム",
+          "number": "7",
+          "points": 35
+        },
+        {
+          "pos": 9,
+          "name": "TEAM YAMATO",
+          "number": "67",
+          "points": 15
+        }
+      ]
+    },
+    {
+      "title": "Equipos Clase ST-3",
+      "rows": [
+        {
+          "pos": 1,
+          "name": "TRACY SPORTS with RCIT",
+          "number": "39",
+          "points": 172
+        },
+        {
+          "pos": 2,
+          "name": "Hitotsuyama Racing",
+          "number": "21",
+          "points": 121.25
+        }
+      ]
+    },
+    {
+      "title": "Equipos Clase ST-4",
+      "rows": [
+        {
+          "pos": 1,
+          "name": "TRACY SPORTS",
+          "number": "41",
+          "points": 116.25
+        },
+        {
+          "pos": 2,
+          "name": "ENDLESS SPORTS",
+          "number": "3",
+          "points": 103.75
+        },
+        {
+          "pos": 3,
+          "name": "SHADE RACING",
+          "number": "884",
+          "points": 101
+        },
+        {
+          "pos": 4,
+          "name": "OVER DRIVE",
+          "number": "66",
+          "points": 80
+        },
+        {
+          "pos": 5,
+          "name": "TEAM NOPRO",
+          "number": "37",
+          "points": 65.5
+        },
+        {
+          "pos": 6,
+          "name": "HMR Racing",
+          "number": "216",
+          "points": 59
+        },
+        {
+          "pos": 7,
+          "name": "木附製作所モータースポーツ事業部",
+          "number": "86",
+          "points": 42
+        },
+        {
+          "pos": 8,
+          "name": "AutoLabo",
+          "number": "290",
+          "points": 18.5
+        },
+        {
+          "pos": 9,
+          "name": "チーム ジーモーション",
+          "number": "60",
+          "points": 17.5
+        },
+        {
+          "pos": 10,
+          "name": "浅野レーシングサービス",
+          "number": "18",
+          "points": 11.25
+        }
+      ]
+    },
+    {
+      "title": "Equipos Clase ST-5F",
       "rows": [
         {
           "pos": 1,
           "name": "チームBRIDE",
-          "team": "THE BRIDE FIT",
+          "number": "4",
           "points": 123
         },
         {
           "pos": 2,
           "name": "SAKAE MOTORSPORTS",
-          "team": "SAKAE MOTORSPORTS FIT",
+          "number": "11",
           "points": 102.75
         },
         {
           "pos": 3,
           "name": "AndLegal Racing",
-          "team": "アンドリーガル Moty's FIT",
+          "number": "821",
           "points": 92.5
         },
         {
           "pos": 4,
           "name": "AndLegal Racing",
-          "team": "アンドリーガル ドリフトスピリッツ Moty's FIT",
+          "number": "822",
           "points": 70
         },
         {
           "pos": 5,
           "name": "TEAM NOPRO",
-          "team": "DXLアラゴスタNOPRO☆DEMIO",
+          "number": "17",
           "points": 63
         },
         {
           "pos": 6,
           "name": "AutoLabo",
-          "team": "AutoLabo Racing 素ヤリス",
+          "number": "291",
           "points": 40.5
         },
         {
           "pos": 7,
           "name": "TEAM YAMATO",
-          "team": "YAMATO CIVIC",
-          "points": 0
+          "number": "67",
+          "points": 2
         }
       ]
     },
     {
-      "title": "ST-5R",
+      "title": "Equipos Clase ST-5R",
       "rows": [
         {
           "pos": 1,
           "name": "村上モータース",
-          "team": "トレジャーワンwith 村上モータースMAZDAロードスター",
+          "number": "88",
           "points": 142.5
         },
         {
           "pos": 2,
           "name": "メイプル広島レーシングチーム",
-          "team": "Maple Hiroshima MAZDA ROADSTER",
+          "number": "27",
           "points": 100.5
         },
         {
           "pos": 3,
           "name": "KOSHIDO RACING",
-          "team": "KOSHIDO RACING ロードスター",
+          "number": "610",
           "points": 82.25
         },
         {
           "pos": 4,
           "name": "倶楽部 MAZDA SPIRIT RACING",
-          "team": "倶楽部 MAZDA SPIRIT RACING ROADSTER",
+          "number": "120",
           "points": 75
         },
         {
           "pos": 5,
           "name": "OVER DRIVE",
-          "team": "odula TONE 制動屋 ROADSTER",
+          "number": "65",
           "points": 72
         },
         {
           "pos": 6,
           "name": "村上モータース",
-          "team": "村上モータースMAZDAロードスター",
+          "number": "89",
           "points": 49.5
         },
         {
           "pos": 7,
           "name": "FETSレーシング",
-          "team": "Fets高砂NIWA Racingロードスター",
+          "number": "888",
           "points": 32.5
         },
         {
           "pos": 8,
           "name": "LOVEDRIVE RACING",
-          "team": "LOVEDRIVE ロードスター",
+          "number": "50",
           "points": 21.25
         }
       ]
@@ -440,10 +429,9 @@
   ],
   "source": {
     "url": "https://supertaikyu.com/race/standing.html",
-    "title": "年間ランキングボード",
+    "title": "Super Taikyu 2026 — Standing",
     "kind": "html",
-    "method": "ia",
-    "fetchedAt": "2026-11-30T22:09:10Z",
-    "model": "groq/openai/gpt-oss-20b"
+    "method": "directo",
+    "fetchedAt": "2026-11-30T22:28:03Z"
   }
 }
