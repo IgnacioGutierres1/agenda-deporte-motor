@@ -618,6 +618,12 @@ a.list-row:hover {
   margin-right: 0.3rem;
 }
 
+/* Las que se tocan (links de la ficha de un piloto, filtros) necesitan más alto que las que solo informan. */
+a.pill-small,
+button.pill-small {
+  min-height: 30px;
+}
+
 .hero-status {
   margin: 0.55rem 0 0;
   font-weight: 700;

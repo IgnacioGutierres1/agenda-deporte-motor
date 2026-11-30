@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { flushPromises, mount } from '@vue/test-utils';
 import { createPinia, setActivePinia, type Pinia } from 'pinia';
 import { createMemoryHistory, createRouter } from 'vue-router';
@@ -64,6 +64,23 @@ describe('noticias', () => {
     wrapper = await mountNews('/noticias?tab=categorias&serie=f1');
     expect(wrapper.findAll('.news-row').map((r) => r.text())).toEqual([expect.stringContaining('Verstappen')]);
     expect(wrapper.findAll('.session-chips .pill')).toHaveLength(3);
+  });
+
+  it('si fallan todas las fotos (sin conexión), no hay destacada ni error, aunque el aviso llegue repetido', async () => {
+    const errors = vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    const warnings = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    const wrapper = await mountNews('/noticias');
+    const img = wrapper.get('.news-hero img').element;
+    img.dispatchEvent(new Event('error'));
+    // Antes, este segundo aviso (la destacada ya no existe) rompía con "Cannot read properties of undefined".
+    img.dispatchEvent(new Event('error'));
+    await flushPromises();
+    expect(wrapper.find('.news-hero').exists()).toBe(false);
+    expect(wrapper.findAll('.news-row')).toHaveLength(3);
+    expect(errors).not.toHaveBeenCalled();
+    expect(warnings).not.toHaveBeenCalled();
+    errors.mockRestore();
+    warnings.mockRestore();
   });
 
   it('filtros por categoría y por piloto', () => {

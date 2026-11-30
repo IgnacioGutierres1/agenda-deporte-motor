@@ -163,9 +163,12 @@ export default defineComponent({
     hasDriver(id: string): boolean {
       return this.driversStatus === 'ok' && this.driversById.has(id);
     },
-    /** teamId viene solo si el equipo figura en la app; si no, se prueba con el índice de equipos si ya está. */
+    /**
+     * teamId viene si el equipo figuraba en la app cuando se armó el historial (se rehace cada tanto): con el índice
+     * de equipos cargado se confirma. Sin teamId, se prueba con el índice si ya está.
+     */
     teamLinkOf(c: SeriesChampion): string {
-      if (c.teamId) return `/equipo/${c.teamId}`;
+      if (c.teamId && (this.teamsStatus !== 'ok' || this.teamsById.has(c.teamId))) return `/equipo/${c.teamId}`;
       if (!c.team || this.teamsStatus !== 'ok') return '';
       const id = teamId(c.team);
       return this.teamsById.has(id) ? `/equipo/${id}` : '';

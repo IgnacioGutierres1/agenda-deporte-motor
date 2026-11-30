@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { flushPromises, mount } from '@vue/test-utils';
 import { createPinia, setActivePinia, type Pinia } from 'pinia';
 import { createMemoryHistory, createRouter } from 'vue-router';
+import { driverId } from '@dm/shared';
 import type { EventResultsFile, MotorEvent, NewsItem, RosterRow, Session, SessionType, StandingsFile, StandingsTable } from '@dm/shared';
 import EventView from '../src/views/EventView.vue';
 import { routes } from '../src/router.ts';
@@ -27,6 +28,7 @@ import {
   whoToWatch,
   durationText,
 } from '../src/lib/context.ts';
+import { useDriversStore } from '../src/stores/drivers.ts';
 import { useNewsStore } from '../src/stores/news.ts';
 import { useResultsStore } from '../src/stores/results.ts';
 import { useScheduleStore } from '../src/stores/schedule.ts';
@@ -406,6 +408,32 @@ describe('pestaña Contexto', () => {
     expect(text).toContain('Fuentes');
     // TC no tiene cuentas del título (Copa de Oro): solo diferencias.
     expect(wrapper.find('.ctx-math').exists()).toBe(false);
+  });
+
+  it('"A quién mirar" enlaza solo a pilotos con ficha (SCORE no publica tabla ni inscriptos)', async () => {
+    const results = fixture<EventResultsFile>('results/tc/ev-tc-sannicolas.json');
+    const schedule = scheduleFixture();
+    const race = schedule.sessions.find((x) => x.eventId === 'ev-tc-sannicolas' && x.type === 'carrera')!;
+    race.hasResults = true;
+    useScheduleStore().$patch({ schedule });
+    // Ganó alguien que no está en la tabla ni entre los inscriptos.
+    useResultsStore().$patch({
+      results: { 'tc/ev-tc-sannicolas': { status: 'ok', data: { ...results, sessions: [{ sessionId: race.id, rows: [{ pos: 1, driver: 'Lynn Tyler' }], source }] } } },
+    });
+    useSettingsStore().$patch({ followedDrivers: [] });
+    const row = async (drivers: Array<{ id: string; name: string }>) => {
+      useDriversStore().$patch({ status: 'ok', file: { version: 1, generatedAt: NOW, drivers } as never });
+      const router = createRouter({ history: createMemoryHistory(), routes });
+      await router.push('/evento/ev-tc-sannicolas?tab=contexto');
+      const wrapper = mount(EventView, { global: { plugins: [pinia, router] } });
+      await flushPromises();
+      const card = wrapper.findAll('.context-panel .card').find((c) => c.text().startsWith('A quién mirar'))!;
+      const item = card.findAll('li').find((li) => li.text().includes('Lynn Tyler'))!;
+      return item.find('a').exists() ? item.get('a').attributes('href') : '';
+    };
+    expect(await row([])).toBe('');
+    const id = driverId('Lynn Tyler', 'tc');
+    expect(await row([{ id, name: 'Lynn Tyler' }])).toBe(`/piloto/${id}`);
   });
 
   /** Contexto de San Nicolás con la tabla de otra temporada (la del evento es 2026). */

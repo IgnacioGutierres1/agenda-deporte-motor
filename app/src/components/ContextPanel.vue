@@ -157,15 +157,15 @@
       <h3 class="card-title">A quién mirar</h3>
       <ul class="list-card inset">
         <li v-for="w in watch" :key="`${w.kind}-${w.id}`">
-          <RouterLink :to="`/${w.kind}/${w.id}`" class="list-row">
+          <component :is="watchLink(w) ? 'RouterLink' : 'div'" :to="watchLink(w) || undefined" class="list-row">
             <DriverAvatar :name="w.name" :color="color" :size="34" />
             <span class="grow">
               {{ w.name }}
               <AppIcon v-if="w.followed" name="star" :size="13" filled class="accent-text ctx-star" />
               <span class="block small dim">{{ w.reason }}<template v-if="w.detail"> · {{ w.detail }}</template></span>
             </span>
-            <AppIcon name="chevron" :size="16" class="dim" />
-          </RouterLink>
+            <AppIcon v-if="watchLink(w)" name="chevron" :size="16" class="dim" />
+          </component>
         </li>
       </ul>
     </section>
@@ -233,7 +233,9 @@ import { mapActions, mapState } from 'pinia';
 import { DateTime } from 'luxon';
 import {
   AR_TZ,
+  driverId,
   isDriverTable,
+  splitDriverNames,
   type CircuitInfo,
   type EventResultsFile,
   type MotorEvent,
@@ -252,6 +254,7 @@ import NewsList from './NewsList.vue';
 import SeriesCrest from './SeriesCrest.vue';
 import SourceLink from './SourceLink.vue';
 import { useCircuitInfoStore } from '../stores/circuitInfo.ts';
+import { useDriversStore } from '../stores/drivers.ts';
 import { useNewsStore } from '../stores/news.ts';
 import { useResultsStore } from '../stores/results.ts';
 import { useRostersStore } from '../stores/rosters.ts';
@@ -331,6 +334,7 @@ export default defineComponent({
     ...mapState(useResultsStore, { standingsMap: 'standings', resultsMap: 'results' }),
     ...mapState(useRostersStore, { rostersMap: 'rosters' }),
     ...mapState(useNewsStore, { newsItems: 'items', newsStatus: 'status' }),
+    ...mapState(useDriversStore, { driversById: 'byId', driversStatus: 'status' }),
     ...mapState(useCircuitInfoStore, { circuitInfoById: 'byId', circuitTracks: 'tracks' }),
     color(): string {
       return seriesColor(this.series);
@@ -523,6 +527,22 @@ export default defineComponent({
       });
     },
 
+    /** Pilotos que seguro tienen ficha: los que seguís y los de la tabla o los inscriptos que se muestran. */
+    listedDrivers(): Set<string> {
+      const names = [
+        ...(this.currentTable ? this.driverTablesList : []).flatMap((t) => t.rows.map((r) => r.name)),
+        ...(this.rosterFile?.rows ?? []).map((r) => r.driver),
+      ];
+      return new Set([...this.followed.driverIds, ...names.flatMap((n) => splitDriverNames(n)).map((n) => driverId(n, this.series.id))]);
+    },
+    /**
+     * Hay ganadores que no figuran en la tabla ni entre los inscriptos (SCORE no publica ninguna de las dos): hace
+     * falta el índice de pilotos para saber si tienen ficha.
+     */
+    needsDriversIndex(): boolean {
+      return this.watch.some((w) => w.kind === 'piloto' && !this.listedDrivers.has(w.id));
+    },
+
     // ── Notas ──
     news(): NewsItem[] {
       const drivers = this.followedDrivers.filter((d) => d.seriesIds.includes(this.series.id)).map((d) => d.name);
@@ -552,6 +572,7 @@ export default defineComponent({
   },
   watch: {
     'event.id': { immediate: true, handler() { void this.loadAll(); } },
+    needsDriversIndex: { immediate: true, handler(needed: boolean) { if (needed) void this.loadDrivers(); } },
     /** La fecha anterior se conoce recién con el calendario cargado. */
     'previous.id'() {
       void this.loadPrevious();
@@ -564,6 +585,12 @@ export default defineComponent({
       return parts.length ? `${parts.join(' · ')}: ` : '';
     },
     ...mapActions(useResultsStore, ['loadStandings', 'loadResults']),
+    /** Ficha de "A quién mirar"; vacío si el piloto no tiene (o todavía no se sabe). */
+    watchLink(w: WatchItem): string {
+      const known = w.kind !== 'piloto' || this.listedDrivers.has(w.id) || (this.driversStatus === 'ok' && this.driversById.has(w.id));
+      return known ? `/${w.kind}/${w.id}` : '';
+    },
+    ...mapActions(useDriversStore, { loadDrivers: 'load' }),
     ...mapActions(useRostersStore, ['loadRoster']),
     ...mapActions(useNewsStore, { loadNews: 'load' }),
     ...mapActions(useCircuitInfoStore, { loadCircuitInfo: 'load' }),

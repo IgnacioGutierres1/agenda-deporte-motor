@@ -171,9 +171,13 @@ export default defineComponent({
     driverLink(title: string, name: string): string {
       return isDriverTable(title) && isSingleDriverName(name) ? `/piloto/${driverId(name, this.series.id)}` : '';
     },
-    /** Link a la ficha del equipo (no para tablas de marcas ni de propietarios). */
+    /**
+     * Link a la ficha del equipo (no para tablas de marcas ni de propietarios). "Constructores" son los equipos en la
+     * F1, pero si la categoría tiene además una tabla de equipos (MotoGP), son las marcas.
+     */
     teamTableLink(title: string, name: string): string {
       if (!/equipo|team|constructor|escuder/i.test(title) || /marca|manufacturer|fabricante|propietario|owner/i.test(title)) return '';
+      if (/constructor/i.test(title) && this.titles.some((t) => /equipo|team/i.test(t))) return '';
       return this.teamLink(name);
     },
     teamLink(name: string): string {

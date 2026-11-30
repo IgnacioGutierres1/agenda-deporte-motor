@@ -537,7 +537,10 @@ table.data.results .class-chip {
   overflow-wrap: anywhere;
 }
 
+/* El chip es bajito para que la tabla no crezca: ::after agranda la zona de toque sin cambiar el dibujo. */
 .class-chip.as-button {
+  position: relative;
+  overflow: visible;
   flex: none;
   min-width: 3.4rem;
   justify-content: center;
@@ -545,6 +548,12 @@ table.data.results .class-chip {
   font: inherit;
   font-size: 0.7rem;
   font-weight: 800;
+}
+
+.class-chip.as-button::after {
+  content: '';
+  position: absolute;
+  inset: -0.6rem -0.3rem;
 }
 
 .results-scroll {
