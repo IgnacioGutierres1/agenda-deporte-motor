@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-26T18:52:26Z",
+  "generatedAt": "2026-11-30T00:57:17Z",
   "circuits": [
     {
       "id": "aberdeen",
@@ -15,6 +15,45 @@
       "id": "abu-dhabi-desert-challenge",
       "name": "Abu Dhabi Desert Challenge",
       "checkedAt": "2026-11-16T18:42:54Z"
+    },
+    {
+      "id": "adelaide",
+      "name": "Circuito callejero de Adelaida",
+      "wikidata": "Q83234",
+      "lat": -34.93047,
+      "lon": 138.62061,
+      "city": "Adelaida",
+      "lengthM": 3780,
+      "turns": 14,
+      "opened": 1985,
+      "lapRecord": {
+        "time": "1:16.0357",
+        "driver": "Aaron Cameron",
+        "vehicle": "Rogers AF01/V8",
+        "year": 2023,
+        "series": "S5000"
+      },
+      "summary": "El circuito urbano de Adelaida es un circuito de carreras urbano ubicado en el parque East Parklands, adyacente al centro financiero de la ciudad de Adelaida, Australia. Ha albergado once veces el Gran Premio de Australia de Fórmula 1, entre 1985 y 1995, una prueba de la American Le Mans Series el 31 de diciembre de 2000 (la Carrera de los Mil Años), y una carrera clásica de V8 Supercars denominada 500 km de…",
+      "summaryLang": "es",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Circuito_callejero_de_Adelaida",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Clipsal_500_-_main_straight_on_friday_2008.jpg/960px-Clipsal_500_-_main_straight_on_friday_2008.jpg",
+        "width": 960,
+        "height": 720,
+        "credit": "Muzzamo",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:Clipsal_500_-_main_straight_on_friday_2008.jpg"
+      },
+      "map": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Adelaide_%28short_route%29.svg/960px-Adelaide_%28short_route%29.svg.png",
+        "width": 960,
+        "height": 542,
+        "credit": "Will Pittenger",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Adelaide_(short_route).svg"
+      },
+      "checkedAt": "2026-11-30T00:57:17Z",
+      "hasTrack": false
     },
     {
       "id": "adelaide-final",
@@ -3726,6 +3765,47 @@
       },
       "hasTrack": true,
       "checkedAt": "2026-11-13T04:56:42Z"
+    },
+    {
+      "id": "oscar-y-juan-galvez",
+      "name": "Autódromo Oscar y Juan Gálvez",
+      "wikidata": "Q173116",
+      "lat": -34.69427,
+      "lon": -58.45935,
+      "city": "Buenos Aires",
+      "lengthM": 4259,
+      "turns": 19,
+      "opened": 1952,
+      "capacity": 45000,
+      "lapRecord": {
+        "time": "1:27.981",
+        "driver": "Gerhard Berger",
+        "vehicle": "Benetton B197",
+        "year": 1997,
+        "series": "F1"
+      },
+      "summary": "El Autódromo Oscar y Juan Gálvez, anteriormente Autódromo 17 de Octubre, Autódromo Municipal y Autódromo Oscar Alfredo Gálvez, es un autódromo ubicado en el barrio de Villa Riachuelo, en la Comuna 8 de la Ciudad Autónoma de Buenos Aires (Argentina). Fue inaugurado en 1952, gracias a la iniciativa de varios corredores argentinos entre los que se encontraba Juan Manuel Fangio.",
+      "summaryLang": "es",
+      "website": "https://www.ciudadautodromo.com/",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Autodromo_galvez_en_2023.jpg/960px-Autodromo_galvez_en_2023.jpg",
+        "width": 960,
+        "height": 540,
+        "credit": "Autor desconocido",
+        "license": "CC BY 2.5 ar",
+        "page": "https://commons.wikimedia.org/wiki/File:Autodromo_galvez_en_2023.jpg"
+      },
+      "map": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Detalles.svg/960px-Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Detalles.svg.png",
+        "width": 960,
+        "height": 356,
+        "credit": "Gustavo Girardelli",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Detalles.svg"
+      },
+      "checkedAt": "2026-11-30T00:57:17Z",
+      "hasTrack": true
     },
     {
       "id": "parana",
