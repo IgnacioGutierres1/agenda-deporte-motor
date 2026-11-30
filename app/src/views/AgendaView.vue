@@ -196,7 +196,7 @@
           <PendingList v-if="followedPending.length" :items="followedPending" :title="pendingTitle" />
           <StarterPack variant="chips" />
           <p v-if="followedIds.length === 0" class="center">
-            <RouterLink to="/categorias" class="pill choose-pill">Elegir categorías</RouterLink>
+            <button type="button" class="pill choose-pill" data-test="choose-series" @click="openChooser('editar')">Elegir categorías</button>
           </p>
         </section>
 
@@ -280,6 +280,7 @@ import {
 } from '../lib/agenda.ts';
 import { zoneDisplayName, fixMonthAbbr } from '../lib/format.ts';
 import { centerChild, tabStrip } from '../lib/tabStrip.ts';
+import { openChooser } from '../lib/chooser.ts';
 import type { GridItem, PendingItem } from '../lib/grid.ts';
 
 /**
@@ -513,6 +514,7 @@ export default defineComponent({
   methods: {
     ...mapActions(useScheduleStore, ['setAgendaDay']),
     ...mapActions(useSettingsStore, ['setAgendaLayout', 'setAgendaOnlyFollowed']),
+    openChooser,
     ...mapActions(useStagesStore, { loadStages: 'load' }),
     isCollapsed(key: string, _other: boolean): boolean {
       return this.toggled.includes(key);
@@ -699,14 +701,14 @@ export default defineComponent({
   border-top: 1px solid var(--border);
 }
 
-a.choose-pill {
+.choose-pill {
   color: var(--accent);
   border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
   background: transparent;
   text-decoration: none;
 }
 
-a.choose-pill:hover {
+.choose-pill:hover {
   background: color-mix(in srgb, var(--accent) 12%, transparent);
   text-decoration: none;
 }

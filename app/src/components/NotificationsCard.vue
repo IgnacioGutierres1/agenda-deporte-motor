@@ -27,9 +27,20 @@
         </select>
       </label>
 
+      <!-- De qué avisar: de todo lo que se sigue o solo de algunas (con cuántos avisos serían en la semana). -->
+      <NotifyScope
+        v-if="followedSeriesIds.length > 1"
+        v-model:mode="notifyMode"
+        v-model:chosen="notifyChosen"
+        :followed="followedSeriesIds"
+        :disabled="busy"
+      />
       <p class="small dim">
         <template v-if="notifySeriesIds.length">
           Categorías: {{ seriesNames }}.
+        </template>
+        <template v-else-if="followedSeriesIds.length">
+          No elegiste ninguna categoría para los avisos.
         </template>
         <template v-else>
           Todavía no seguís ninguna categoría, piloto ni equipo: tocá ★ en uno para recibir sus avisos.
@@ -48,25 +59,27 @@
 <script lang="ts">
 import { defineComponent } from 'vue';
 import { mapState, mapWritableState } from 'pinia';
+import NotifyScope from './NotifyScope.vue';
 import { useScheduleStore } from '../stores/schedule.ts';
 import { useSettingsStore } from '../stores/settings.ts';
-import { disablePush, enablePush, pushSupport, testPush, type PushSupport } from '../lib/push.ts';
+import { disablePush, enablePush, LEAD_OPTIONS, leadLabel, pushSupport, testPush, type PushSupport } from '../lib/push.ts';
 
-/** Ajustes de avisos push (sesiones de las categorías, pilotos y equipos seguidos). */
+/** Ajustes de avisos push (sesiones de las categorías, pilotos y equipos seguidos, o solo de algunas). */
 export default defineComponent({
   name: 'NotificationsCard',
+  components: { NotifyScope },
   data() {
     return {
       support: pushSupport() as PushSupport,
       busy: false,
       message: '',
       messageError: false,
-      leads: [5, 15, 30, 60, 120],
+      leads: LEAD_OPTIONS,
     };
   },
   computed: {
-    ...mapState(useSettingsStore, ['notifySeriesIds', 'timeZone']),
-    ...mapWritableState(useSettingsStore, ['notifyEnabled', 'notifyLead']),
+    ...mapState(useSettingsStore, ['notifySeriesIds', 'followedSeriesIds', 'timeZone']),
+    ...mapWritableState(useSettingsStore, ['notifyEnabled', 'notifyLead', 'notifyMode', 'notifyChosen']),
     ...mapState(useScheduleStore, ['seriesById']),
     seriesNames(): string {
       const names = this.notifySeriesIds.map((id) => this.seriesById.get(id)?.shortName ?? id);
@@ -75,7 +88,7 @@ export default defineComponent({
   },
   methods: {
     leadLabel(m: number): string {
-      return m >= 60 ? (m === 60 ? '1 hora antes' : `${m / 60} horas antes`) : `${m} minutos antes`;
+      return leadLabel(m);
     },
     say(text: string, error = false) {
       this.message = text;

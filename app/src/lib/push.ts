@@ -8,6 +8,15 @@ export const WORKER_URL = (import.meta.env.VITE_WORKER_URL ?? '').replace(/\/+$/
 
 export type PushSupport = 'ok' | 'no-worker' | 'unsupported' | 'ios-install' | 'denied';
 
+/** Anticipaciones que acepta el Worker (worker/src/due.ts). */
+export const LEAD_OPTIONS = [5, 15, 30, 60, 120];
+
+/** "30 minutos antes", "1 hora antes", "2 horas antes". */
+export function leadLabel(minutes: number): string {
+  if (minutes >= 60) return minutes === 60 ? '1 hora antes' : `${minutes / 60} horas antes`;
+  return `${minutes} minutos antes`;
+}
+
 /** iPhone/iPad: los avisos web solo funcionan con la app instalada en la pantalla de inicio (iOS 16.4+). */
 export function isIosBrowser(): boolean {
   const ua = navigator.userAgent;

@@ -73,6 +73,32 @@ export function standingsLeader(file: StandingsFile | undefined): { id: string; 
   return id ? { id, name: displayName(row.name) } : null;
 }
 
+/**
+ * Cuántos avisos llegarían en los próximos `days` días con estas categorías (uno por sesión, como manda el Worker):
+ * para que al elegir "de todo" o "solo de algunas" se vea cuánto es.
+ */
+export function upcomingSessionCount(
+  sessions: ReadonlyArray<{ seriesId: string; startUtc: string }>,
+  seriesIds: Iterable<string>,
+  nowIso: string,
+  days = 7,
+): number {
+  const ids = new Set(seriesIds);
+  const from = Date.parse(nowIso);
+  const to = from + days * 86_400_000;
+  return sessions.filter((s) => {
+    if (!ids.has(s.seriesId)) return false;
+    const t = Date.parse(s.startUtc);
+    return t >= from && t < to;
+  }).length;
+}
+
+/** "unos 12 avisos en los próximos 7 días" (o que no corren). */
+export function estimateText(count: number, days = 7): string {
+  if (!count) return `No corren en los próximos ${days} días: vas a recibir avisos cuando vuelvan.`;
+  return count === 1 ? `1 aviso en los próximos ${days} días.` : `Unos ${count} avisos en los próximos ${days} días.`;
+}
+
 /** Cantidad de cosas seguidas (categorías, pilotos y equipos). */
 export function followCount(s: { followedSeries: unknown[]; followedDrivers: unknown[]; followedTeams: unknown[] }): number {
   return s.followedSeries.length + s.followedDrivers.length + s.followedTeams.length;
