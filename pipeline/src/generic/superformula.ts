@@ -47,6 +47,15 @@ export function superformulaSessionName(raw: string): string | null {
   return rd ? `Rd.${rd} ${name}` : name;
 }
 
+/** Tandas de un test oficial ("Session1" → "Session 1"); null si el renglón es otra cosa. */
+export function superformulaTestSessionName(raw: string): string | null {
+  const n = textOf(raw).match(/^session\s*(\d+)\b/i)?.[1];
+  return n ? `Session ${n}` : null;
+}
+
+/** Entrada del calendario que es un test oficial ("Test 3 — SUZUKA CIRCUIT"). */
+const isTestEntry = (entry: Pick<CalendarEntry, 'name'>) => /^Test \d+ — /.test(entry.name);
+
 /** Nombres únicos (el id de la sesión sale del nombre): las repeticiones llevan " (2)", " (3)"… */
 function uniqueNames(sessions: ExtractedSession[]): ExtractedSession[] {
   const seen = new Map<string, number>();
@@ -106,8 +115,9 @@ export const superformula: SiteRecipe = {
   // Calendario de cada temporada: /sf3/race_taxonomy/AAAA/ (404 si todavía no existe).
   calendarUrl: (_url, season) => `${BASE}/race_taxonomy/${season}/`,
   /**
-   * Tarjetas del calendario: "Rd.9-10" + "10月09日(金) ~ 11日(日)" + circuito en inglés. Los ensayos
-   * oficiales ("Test.1") no son fechas del campeonato y se omiten. Una tarjeta puede reunir varias
+   * Tarjetas del calendario: "Rd.9-10" + "10月09日(金) ~ 11日(日)" + circuito en inglés. Los test
+   * oficiales ("Test.1", casi siempre entre semana) van sin número de fecha; su tarjeta no enlaza a nada
+   * (href="#") hasta que se publica su página. Una tarjeta puede reunir varias
    * fechas ("Rd.11-12": dos carreras el mismo fin de semana) y es un solo evento; las sesiones llevan
    * el número de fecha en el nombre.
    */
@@ -120,7 +130,8 @@ export const superformula: SiteRecipe = {
     for (const li of list.matchAll(/<li>([\s\S]*?)<\/li>/gi)) {
       const card = li[1] ?? '';
       const label = textOf(card.match(/class="box_txt01">([\s\S]*?)<\/p>/i)?.[1] ?? ''); // "Rd.11-12"
-      if (!/^Rd\./i.test(label)) continue;
+      const testNumber = label.match(/^Test\.?\s*(\d+)/i)?.[1];
+      if (!testNumber && !/^Rd\./i.test(label)) continue;
       const dates = textOf(card.match(/class="inner01_txt01">([\s\S]*?)<\/p>/i)?.[1] ?? '');
       const d = dates.match(/(\d{1,2})月\s*(\d{1,2})日[^~〜～]*(?:[~〜～]\s*(?:(\d{1,2})月\s*)?(\d{1,2})日)?/);
       if (!d) continue;
@@ -133,12 +144,17 @@ export const superformula: SiteRecipe = {
       const dateEnd = isoDate(endMonth < month ? ctx.season + 1 : ctx.season, endMonth, endDay);
       if (!dateStart || !dateEnd) continue;
       const circuit = textOf(card.match(/<span class="en">([\s\S]*?)<\/span>/i)?.[1] ?? '');
+      const href = (attr(card.match(/<a\b([^>]*)>/i)?.[1] ?? '', 'href') ?? '').trim();
+      const url = (href && !href.startsWith('#') && absoluteUrl(href, doc.url)) || undefined;
+      if (testNumber) {
+        out.push({ name: `Test ${testNumber} — ${circuit}`, circuit, country: 'Japan', tz: TZ, dateStart, dateEnd, url, key: `test-${testNumber}` });
+        continue;
+      }
       // "Rd.3-6-7": la fecha 3 suspendida se corrió a este fin de semana; el número propio del evento es el primero
       // que no usó un evento anterior (si no, dos eventos quedarían como ronda 3).
       const rounds = [...label.matchAll(/\d+/g)].map((m) => Number(m[0]));
       const round = rounds.find((r) => !usedRounds.has(r)) ?? rounds[0];
       rounds.forEach((r) => usedRounds.add(r));
-      const href = attr(card.match(/<a\b([^>]*)>/i)?.[1] ?? '', 'href');
       out.push({
         name: `${label} ${circuit}`.trim(),
         circuit,
@@ -147,7 +163,7 @@ export const superformula: SiteRecipe = {
         dateStart,
         dateEnd,
         ...(round ? { round } : {}),
-        url: (href && absoluteUrl(href, doc.url)) || undefined,
+        url,
       });
     }
     return out;
@@ -162,6 +178,7 @@ export const superformula: SiteRecipe = {
     if (!html) return null;
     const year = Number(entry.dateStart.slice(0, 4));
     const startMonth = Number(entry.dateStart.slice(5, 7));
+    const test = isTestEntry(entry);
     const sessions: ExtractedSession[] = [];
     for (const block of stripComments(html).split(/<div class="[^"]*\btable_time_schedule\b[^"]*">/i).slice(1)) {
       const table = block.match(/<table\b[\s\S]*?<\/table>/i)?.[0] ?? '';
@@ -174,7 +191,7 @@ export const superformula: SiteRecipe = {
         const time = textOf(tr[1]!.match(/<th\b[^>]*>([\s\S]*?)<\/th>/i)?.[1] ?? '');
         const label = tr[1]!.match(/<td\b[^>]*>([\s\S]*?)<\/td>/i)?.[1] ?? '';
         const t = time.match(/^(\d{1,2}:\d{2})\s*(?:[-–~〜～]\s*(\d{1,2}:\d{2})?)?/);
-        const name = superformulaSessionName(label);
+        const name = superformulaSessionName(label) ?? (test ? superformulaTestSessionName(label) : null);
         if (!t || !name) continue;
         const from = t[1]!.padStart(5, '0');
         sessions.push({
@@ -185,7 +202,8 @@ export const superformula: SiteRecipe = {
         });
       }
     }
-    if (sessions.length === 0) return null;
+    // La página de un test sin horarios todavía no manda a buscar el cronograma con IA: se espera a que salgan.
+    if (sessions.length === 0 && !test) return null;
     return {
       sessions: uniqueNames(sessions),
       source: { url: entry.url, title: `レーススケジュール SUPER FORMULA — ${entry.name}`, kind: 'html', method: 'directo', fetchedAt: isoNow(ctx.now) },

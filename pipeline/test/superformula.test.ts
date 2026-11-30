@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { superformula, superformulaSessionName } from '../src/generic/superformula.ts';
+import { superformula, superformulaSessionName, superformulaTestSessionName } from '../src/generic/superformula.ts';
 import type { RecipeContext } from '../src/generic/types.ts';
 import { fakeHttp, fixture, genericSeries } from './fakes.ts';
 
@@ -28,8 +28,36 @@ describe('SUPER FORMULA (superformula.net)', () => {
     expect(superformula.calendarUrl!(`${BASE}/race_taxonomy/2026`, 2027)).toBe(`${BASE}/race_taxonomy/2027/`);
   });
 
-  it('calendario 2026: fechas de las tarjetas, sin ensayos, una entrada por fin de semana', async () => {
-    const entries = await superformula.calendar!(calendarDoc(), ctx({}));
+  it('test oficiales (entre semana): sin número de fecha, con su cronograma y sin enlace hasta que se publica', async () => {
+    const all = await superformula.calendar!(calendarDoc(), ctx({}));
+    const tests = all.filter((e) => e.round === undefined);
+    expect(tests.map((e) => [e.key, e.name, e.dateStart, e.dateEnd])).toEqual([
+      ['test-1', 'Test 1 — SUZUKA CIRCUIT', '2026-02-25', '2026-02-26'],
+      ['test-2', 'Test 2 — FUJI SPEEDWAY', '2026-06-30', '2026-07-01'],
+    ]);
+    // Tarjeta anunciada sin página: <a href="#"> no es un enlace (apuntaría al mismo calendario).
+    const doc = calendarDoc();
+    const raw = doc.raw.replace(tests[1]!.url!, '#');
+    expect(raw).not.toBe(doc.raw);
+    const pending = (await superformula.calendar!({ ...doc, raw }, ctx({}))).find((e) => e.key === 'test-2')!;
+    expect(pending.url).toBeUndefined();
+    expect(await superformula.sessions!(pending, ctx({}))).toBeNull();
+
+    const page = (rows: string) => `<div class="table_time_schedule"><table><caption>2.25(Wed)</caption>${rows}</table></div>`;
+    const url = `${BASE}/race/24411/`;
+    const entry = { ...tests[0]!, url };
+    const found = await superformula.sessions!(
+      entry,
+      ctx({ [url]: page('<tr><th>9:50-</th><td>ゲートオープン</td></tr><tr><th>10:00-12:00</th><td>Session1</td></tr>') }),
+    );
+    expect(found!.sessions).toEqual([{ name: 'Session 1', startUtc: '2026-02-25T01:00:00Z', endUtc: '2026-02-25T03:00:00Z', localStartText: '10:00' }]);
+    // Página publicada sin horarios: lista vacía (null mandaría a buscar el cronograma con IA).
+    expect((await superformula.sessions!(entry, ctx({ [url]: '<p>Coming soon</p>' })))!.sessions).toEqual([]);
+    expect(superformulaTestSessionName('ピットビューイング')).toBeNull();
+  });
+
+  it('calendario 2026: fechas de las tarjetas, una entrada por fin de semana', async () => {
+    const entries = (await superformula.calendar!(calendarDoc(), ctx({}))).filter((e) => e.round !== undefined);
     expect(entries.map((e) => [e.round, e.name, e.dateStart, e.dateEnd, e.country, e.tz])).toEqual([
       [1, 'Rd.1-2 MOBILITY RESORT MOTEGI', '2026-04-03', '2026-04-05', 'Japan', 'Asia/Tokyo'],
       [3, 'Rd.3 AUTOPOLIS', '2026-04-25', '2026-04-26', 'Japan', 'Asia/Tokyo'],

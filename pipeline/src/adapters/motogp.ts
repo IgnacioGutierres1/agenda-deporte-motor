@@ -10,9 +10,14 @@
  *             GET {API}/results/sessions?eventUuid=…&categoryUuid=…   (`type` + `number`, p. ej. FP+1, Q+2, RAC;
  *                 cada sesión trae `condition`: aire, asfalto, humedad, pista y cielo medidos por la organización,
  *                 los mismos que encabezan los PDF oficiales de resultados)
- *             GET {API}/results/session/{id}/classification?test=false
+ *             GET {API}/results/session/{id}/classification?test=false   (test=true en los test: con el otro valor
+ *                 la API responde "event_is_test"; ahí la mejor vuelta viene en `fastest_lap`)
  * Campeonato: GET {API}/results/standings?seasonUuid=…&categoryUuid=… (pilotos, JSON)
  *             + el XML oficial `xmlFile` que trae esa respuesta (equipos y constructores).
+ *
+ * Test:       los eventos `kind: TEST` del mismo calendario (casi siempre entre semana). Los de pretemporada figuran en
+ *             el calendario de la temporada SIGUIENTE aunque se corran este año (Valencia, el martes posterior al
+ *             último Gran Premio), así que también se leen de ahí (ver earlyTests).
  *
  * Las tres series comparten las mismas URL: ctx.http memoiza, así que se descargan una sola vez.
  */
@@ -150,6 +155,8 @@ export interface ApiClassificationRow {
   points?: number | null;
   status?: string | null;
   best_lap?: { time?: string | null } | null;
+  /** Solo en los test: mejor vuelta ("01:38.831"; vacía si no marcó tiempo). */
+  fastest_lap?: string | null;
   gap?: { first?: string | null; lap?: string | null; prev?: string | null } | null;
 }
 
@@ -176,6 +183,10 @@ interface SessionMeta {
   code: string;
   /** Sigla del evento (QAT, POR…). */
   eventShort: string;
+  /** Temporada del evento: la de un test de pretemporada es la siguiente aunque se corra este año. */
+  season: number;
+  /** Es un test: sus resultados se piden con `test=true`. */
+  test: boolean;
 }
 
 interface BuiltSchedule extends ScheduleChunk {
@@ -220,6 +231,15 @@ export function describeSession(code: string, rawName: string): { type: SessionT
   return { type: classifySession(name), name };
 }
 
+/**
+ * Nombre de una sesión de test: "Session 1", "Day 1 - Session 2" (con guion, para que se traduzca por partes). El
+ * código (FP1, FP2…) acá no sirve de nombre: numera las tandas de todo el test, no prácticas libres.
+ */
+export function testSessionName(rawName: string, code: string): string {
+  const name = rawName.replace(/\s+/g, ' ').trim();
+  return name.replace(/^(day\s+\d+)\s+(?=session\b)/i, '$1 - ') || code;
+}
+
 /** URL pública del evento en motogp.com (el slug es decorativo; el id identifica el evento). */
 export function eventWebUrl(season: number, ev: ApiCalendarEvent): string {
   const slug =
@@ -247,26 +267,48 @@ function categoryFor(series: Series): CategoryInfo {
   return cat;
 }
 
+/**
+ * Test de pretemporada de la temporada siguiente que se corren este año. Se leen desde que ese calendario se
+ * publica, sin esperar a que termine la temporada (si no, el de Valencia aparecía recién el día anterior), y siguen
+ * publicados después de correrse. El id lleva la temporada siguiente: el 1 de enero no cambia.
+ */
+async function earlyTests(ctx: AdapterContext): Promise<ApiCalendarEvent[]> {
+  if (ctx.nextSeason) return [];
+  try {
+    const { body } = await ctx.http.json<ApiCalendarEvent[]>(calendarUrl(ctx.season + 1));
+    if (!Array.isArray(body)) return [];
+    return body.filter((ev) => ev.kind === 'TEST' && ev.date_start.startsWith(String(ctx.season)));
+  } catch (err) {
+    ctx.log.info(`Test de pretemporada ${ctx.season + 1}: calendario sin leer (${err instanceof Error ? err.message : String(err)})`);
+    return [];
+  }
+}
+
 async function buildSchedule(series: Series, ctx: AdapterContext): Promise<BuiltSchedule> {
   const cat = categoryFor(series);
   const url = calendarUrl(ctx.season);
   const { body } = await ctx.http.json<ApiCalendarEvent[]>(url);
   if (!Array.isArray(body)) throw new Error(`Respuesta inesperada del calendario de MotoGP (${url})`);
+  const calendar = [
+    ...body.map((ev) => ({ ev, season: ctx.season })),
+    ...(await earlyTests(ctx)).map((ev) => ({ ev, season: ctx.season + 1 })),
+  ];
 
   const events: MotorEvent[] = [];
   const sessions: Session[] = [];
   const meta = new Map<string, SessionMeta>();
 
-  for (const ev of body) {
-    // Solo grandes premios del campeonato: se descartan pruebas (TEST) y presentaciones (MEDIA).
-    if (ev.kind !== 'GP') continue;
+  for (const { ev, season } of calendar) {
+    // Grandes premios y test; las presentaciones (MEDIA) no son actividad en pista.
+    const test = ev.kind === 'TEST';
+    if (ev.kind !== 'GP' && !test) continue;
     const hasCategory =
       (ev.categories ?? []).some((c) => c.acronym === cat.acronym) ||
       (ev.broadcasts ?? []).some((b) => b.category?.acronym === cat.acronym);
     if (!hasCategory) continue;
 
     const tz = canonicalZone(ev.time_zone);
-    const webUrl = eventWebUrl(ctx.season, ev);
+    const webUrl = eventWebUrl(season, ev);
     const name = titleCase(ev.name);
     const source = directSource(ctx, webUrl, `MotoGP.com – ${name}`);
 
@@ -280,10 +322,10 @@ async function buildSchedule(series: Series, ctx: AdapterContext): Promise<Built
 
     const event = ctx.build.event({
       series,
-      season: ctx.season,
+      season,
       key: ev.id,
       name,
-      ...(ev.sequence ? { round: ev.sequence } : {}),
+      ...(test ? { kind: 'test' as const } : ev.sequence ? { round: ev.sequence } : {}),
       circuit: ev.circuit?.name?.trim() || name,
       country: countryName(ev.circuit?.iso_code ?? ev.country, ev.circuit?.country ?? ''),
       tz,
@@ -297,7 +339,9 @@ async function buildSchedule(series: Series, ctx: AdapterContext): Promise<Built
     const seen = new Map<string, number>();
     for (const b of broadcasts) {
       const code = b.shortname.trim().toUpperCase();
-      const { type, name: sessionName } = describeSession(code, b.name);
+      const { type, name: sessionName } = test
+        ? { type: 'practica' as const, name: testSessionName(b.name, code) }
+        : describeSession(code, b.name);
       const startUtc = apiDateToUtc(b.date_start);
       const endUtc = b.date_end ? apiDateToUtc(b.date_end) : undefined;
       const n = (seen.get(code) ?? 0) + 1;
@@ -318,6 +362,8 @@ async function buildSchedule(series: Series, ctx: AdapterContext): Promise<Built
         calendarEventId: ev.id,
         code,
         eventShort: ev.shortname ?? '',
+        season,
+        test,
       });
     }
   }
@@ -363,7 +409,7 @@ function rowFromClassification(r: ApiClassificationRow, isRace: boolean): Result
   const maker = Object.hasOwn(r, 'constructor') ? r.constructor?.name : undefined;
   if (maker) row.vehicle = maker;
   if (typeof r.total_laps === 'number') row.laps = r.total_laps;
-  const bestLap = trimLapTime(r.best_lap?.time);
+  const bestLap = trimLapTime(r.best_lap?.time ?? (typeof r.fastest_lap === 'string' ? r.fastest_lap : null));
   if (bestLap) row.bestLap = bestLap;
 
   const gapLaps = Number(r.gap?.lap ?? 0);
@@ -465,10 +511,10 @@ export function mapClassification(rows: ApiClassificationRow[], code: string): R
   return rows.map((r) => rowFromClassification(r, isRace)).filter((r): r is ResultRow => r !== null);
 }
 
-async function seasonUuid(ctx: AdapterContext): Promise<string> {
+async function seasonUuid(ctx: AdapterContext, year: number): Promise<string> {
   const { body } = await ctx.http.json<ApiSeason[]>(`${MOTOGP_API}/results/seasons`);
-  const s = body.find((x) => x.year === ctx.season);
-  if (!s) throw new Error(`La API de resultados de MotoGP no tiene la temporada ${ctx.season}`);
+  const s = body.find((x) => x.year === year);
+  if (!s) throw new Error(`La API de resultados de MotoGP no tiene la temporada ${year}`);
   return s.id;
 }
 
@@ -476,7 +522,34 @@ async function resultsEvents(ctx: AdapterContext, season: string): Promise<ApiRe
   const { body } = await ctx.http.json<ApiResultsEvent[]>(
     `${MOTOGP_API}/results/events?seasonUuid=${season}&isFinished=true`,
   );
-  return body.filter((e) => !e.test);
+  return body;
+}
+
+interface FinishedEvents {
+  /** Eventos terminados (grandes premios y test) por id del calendario. */
+  byCalendarId: Map<string, ApiResultsEvent>;
+  /** Temporadas que no se pudieron consultar: sus sesiones quedan para la próxima corrida. */
+  unavailable: Set<number>;
+}
+
+/**
+ * Eventos terminados de las temporadas de las sesiones pedidas. La temporada en curso es obligatoria (si falla, no
+ * hay nada que leer); la siguiente, solo por los test de pretemporada: si falla no frena a las demás.
+ */
+async function finishedEvents(ctx: AdapterContext, seasons: Iterable<number>): Promise<FinishedEvents> {
+  const out: FinishedEvents = { byCalendarId: new Map(), unavailable: new Set() };
+  for (const year of new Set(seasons)) {
+    try {
+      for (const e of await resultsEvents(ctx, await seasonUuid(ctx, year))) {
+        if (e.toad_api_uuid) out.byCalendarId.set(e.toad_api_uuid, e);
+      }
+    } catch (err) {
+      if (year === ctx.season) throw err;
+      out.unavailable.add(year);
+      ctx.log.warn(`Resultados de los test ${year}: ${err instanceof Error ? err.message : String(err)}`);
+    }
+  }
+  return out;
 }
 
 async function categoryUuid(ctx: AdapterContext, eventUuid: string, cat: CategoryInfo): Promise<string | null> {
@@ -667,15 +740,18 @@ async function results(series: Series, ctx: AdapterContext, req: ResultsRequest)
   const pending = req.pendingSessions.filter((s) => sched.meta.has(s.id)).slice(0, MAX_SESSIONS_PER_RUN);
   if (pending.length === 0 && !req.standingsStale) return { results: [] };
 
-  const season = await seasonUuid(ctx);
-  const finished = await resultsEvents(ctx, season);
-  const byCalendarId = new Map(finished.filter((e) => e.toad_api_uuid).map((e) => [e.toad_api_uuid!, e]));
+  const { byCalendarId, unavailable } = await finishedEvents(ctx, pending.map((s) => sched.meta.get(s.id)!.season));
+  const deferred: string[] = [];
 
   const files = new Map<string, EventResultsFile>();
   const updatedAt = directSource(ctx, WEB, '').fetchedAt;
 
   for (const s of pending) {
     const meta = sched.meta.get(s.id)!;
+    if (unavailable.has(meta.season)) {
+      deferred.push(s.id);
+      continue;
+    }
     const rEvent = byCalendarId.get(meta.calendarEventId);
     if (!rEvent) continue; // todavía no figura como terminado
     try {
@@ -684,12 +760,12 @@ async function results(series: Series, ctx: AdapterContext, req: ResultsRequest)
       const rs = (await resultsSessions(ctx, rEvent.id, catUuid)).find((x) => sessionCode(x) === meta.code);
       if (!rs) continue;
       const { body } = await ctx.http.json<{ classification?: ApiClassificationRow[]; file?: string | null }>(
-        `${MOTOGP_API}/results/session/${rs.id}/classification?test=false`,
+        `${MOTOGP_API}/results/session/${rs.id}/classification?test=${meta.test}`,
       );
       let rows = mapClassification(body.classification ?? [], meta.code);
       // Las condiciones vienen en el mismo listado de sesiones que ya se pidió: no cuestan otro pedido.
       let conditions = mapConditions(rs.condition);
-      if (rows.length === 0 && body.file && !isRaceCode(meta.code)) {
+      if (rows.length === 0 && body.file && !isRaceCode(meta.code) && !meta.test) {
         // Sesión terminada con la tabla vacía en la API: el PDF oficial sí la tiene.
         const sessions = await resultsSessions(ctx, rEvent.id, catUuid);
         const read = pdfClassification(await pdfToText((await ctx.http.bytes(body.file)).body), await knownRiders(ctx, sessions, rs.id));
@@ -708,7 +784,7 @@ async function results(series: Series, ctx: AdapterContext, req: ResultsRequest)
         ...(conditions ? { conditions } : {}),
         source: directSource(
           ctx,
-          sessionResultsWebUrl(ctx.season, short, cat.slug, meta.code),
+          sessionResultsWebUrl(meta.season, short, cat.slug, meta.code),
           `MotoGP.com – Resultados ${short} ${series.shortName} ${meta.code}`,
         ),
       });
@@ -718,9 +794,11 @@ async function results(series: Series, ctx: AdapterContext, req: ResultsRequest)
     }
   }
 
-  const chunk: ResultsChunk = { results: [...files.values()] };
+  const chunk: ResultsChunk = { results: [...files.values()], ...(deferred.length ? { deferred } : {}) };
   if (req.standingsStale) {
-    const st = await standings(series, ctx, season, finished);
+    const season = await seasonUuid(ctx, ctx.season);
+    // Los test no reparten puntos: la categoría sale del último Gran Premio.
+    const st = await standings(series, ctx, season, (await resultsEvents(ctx, season)).filter((e) => !e.test));
     if (st) chunk.standings = st;
   }
   return chunk;
@@ -738,13 +816,15 @@ async function conditions(series: Series, ctx: AdapterContext, req: ConditionsRe
   const wanted = req.sessions.filter((s) => sched.meta.has(s.id));
   if (wanted.length === 0) return out;
 
-  const season = await seasonUuid(ctx);
-  const finished = await resultsEvents(ctx, season);
-  const byCalendarId = new Map(finished.filter((e) => e.toad_api_uuid).map((e) => [e.toad_api_uuid!, e]));
+  const { byCalendarId, unavailable } = await finishedEvents(ctx, wanted.map((s) => sched.meta.get(s.id)!.season));
 
   for (let i = 0; i < wanted.length; i++) {
     const s = wanted[i]!;
     const meta = sched.meta.get(s.id)!;
+    if (unavailable.has(meta.season)) {
+      out.deferred!.push(s.id);
+      continue;
+    }
     const rEvent = byCalendarId.get(meta.calendarEventId);
     if (!rEvent) continue;
     try {

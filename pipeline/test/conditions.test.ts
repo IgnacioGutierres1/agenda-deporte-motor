@@ -163,7 +163,7 @@ describe('MotoGP: condiciones medidas (API oficial)', () => {
     const http = fixtureHttp(motogpRoutes);
     const ctx = contextWith(http);
     const chunk = await motogpAdapter.schedule(motogp, ctx);
-    const qatar = chunk.sessions.filter((s) => s.eventId === chunk.events[0]!.id);
+    const qatar = chunk.sessions.filter((s) => s.eventId === chunk.events.find((e) => e.round === 20)!.id);
     http.calls.length = 0;
     const out = await motogpAdapter.conditions!(motogp, ctx, { events: chunk.events, sessions: qatar });
     expect(out.conditions.size).toBe(8);
@@ -187,7 +187,7 @@ describe('MotoGP: condiciones medidas (API oficial)', () => {
     };
     const ctx = contextWith(http);
     const chunk = await motogpAdapter.schedule(motogp, ctx);
-    const qatar = chunk.sessions.filter((s) => s.eventId === chunk.events[0]!.id);
+    const qatar = chunk.sessions.filter((s) => s.eventId === chunk.events.find((e) => e.round === 20)!.id);
     base.calls.length = 0;
     const out = await motogpAdapter.conditions!(motogp, ctx, { events: chunk.events, sessions: qatar });
     expect(out.conditions.size).toBe(0);

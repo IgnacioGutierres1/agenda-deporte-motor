@@ -62,6 +62,15 @@ describe('temporada siguiente (core/season.ts)', () => {
     expect(seasonOver([], '2026-11-12')).toBe(false);
   });
 
+  it('los test no cuentan: ni alargan la temporada ni dejan afuera fechas de la siguiente', () => {
+    const test: MotorEvent = { ...ev('t', '2026-12-01'), kind: 'test' };
+    expect(seasonOver([...current.events, test], '2026-11-12')).toBe(true);
+    expect(seasonOver([test], '2026-12-20')).toBe(false);
+    const next: ScheduleChunk = { events: [ev('n0', '2026-11-20', '2026-11-22'), ev('n1', '2027-03-05')], sessions: [] };
+    const merged = acceptNextSeason({ ...current, events: [...current.events, test] }, next, '2026-11-12');
+    expect(merged.chunk.events.map((e) => e.id)).toEqual(['n0', 'n1']);
+  });
+
   it('acepta solo eventos nuevos y futuros; descarta un calendario terminado con el año cambiado', () => {
     const next: ScheduleChunk = {
       events: [ev('a', '2026-03-06', '2026-03-08'), ev('old', '2026-10-01'), ev('n1', '2027-03-05', '2027-03-07'), ev('n2', '2027-05-14', '2027-05-16')],

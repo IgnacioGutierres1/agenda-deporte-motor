@@ -243,7 +243,8 @@ export async function aiCalendar(
         ? `Listá todas las competencias de automovilismo de ${season} y comienzos de ${season + 1} que figuran en este calendario oficial con varias categorías. ` +
           'Para cada una indicá el campeonato/categoría al que pertenece, fechas, circuito y país.'
         : `Listá TODOS los eventos (fechas/rondas) de la temporada ${season} de "${series.name}" que figuran en este calendario oficial, uno por cada fecha. ` +
-          'Incluí fechas de inicio y fin (días del fin de semana del evento). Si solo figura el día de la carrera, usá ese día en ambas fechas. ' +
+          'Incluí fechas de inicio y fin: todos los días con actividad que figuren, también los de semana (lunes a jueves), no solo el fin de semana. ' +
+          'Si solo figura el día de la carrera, usá ese día en ambas fechas. Incluí también los test o ensayos oficiales, con su nombre. ' +
           'No incluyas eventos de otras categorías. Las fechas de publicación de noticias, notas o comunicados NO son eventos: ' +
           'si el documento no trae el calendario de la temporada (p. ej. solo hay titulares de notas), devolvé la lista vacía.',
     }),
@@ -412,7 +413,8 @@ export async function aiTimetable(
       schema: timetableSchema,
       prompt:
         `Transcribí el cronograma oficial del evento "${entry.name}" (${entry.circuit}), que se disputa entre ${entry.dateStart} y ${entry.dateEnd}. ` +
-        `Incluí SOLO las sesiones en pista de la categoría ${names} (entrenamientos/prácticas, clasificación, series, sprint, carreras/finales, warm-up). ` +
+        `Incluí SOLO las sesiones en pista de la categoría ${names} (entrenamientos/prácticas, test, clasificación, series, sprint, carreras/finales, warm-up), ` +
+        'de todos los días del cronograma: también las de lunes a jueves, aunque sean anteriores a esas fechas. ' +
         'Si el documento incluye otras categorías, omitilas. No incluyas actividades administrativas (verificaciones, reuniones, entrega de neumáticos, salida a pista, pregrilla, etc.). ' +
         'Si hay una columna de hora local del circuito y otra en GMT/UTC, usá la hora local. ' +
         'Copiá la hora de inicio exactamente como figura (sin agregar ni quitar ceros) y deducí la fecha de cada sesión por el día que la encabeza, usando el año del evento.',

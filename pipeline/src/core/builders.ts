@@ -95,7 +95,7 @@ export function createBuilders(durations: DurationsConfig, broadcast: BroadcastC
     session(i) {
       const fromSource = i.broadcast && i.broadcast.length > 0;
       const endUtc = i.endUtc ?? addMinutes(i.startUtc, estimateMinutes(i.event.seriesId, i.type));
-      return normalizeSession({
+      const session: Session = {
         // El id usa el nombre tal como lo publica la fuente (el traducido puede cambiar si mejora el diccionario).
         id: stableHash(i.event.id, i.type, i.name, i.key),
         eventId: i.event.id,
@@ -110,7 +110,8 @@ export function createBuilders(durations: DurationsConfig, broadcast: BroadcastC
         broadcastIsDefault: !fromSource,
         source: i.source,
         hasResults: false,
-      });
+      };
+      return normalizeSession(session, i.event);
     },
   };
 }
@@ -137,11 +138,14 @@ export function normalizeEvent(e: MotorEvent, series: Pick<Series, 'group'> | un
 
 /**
  * Nombre de sesión en español, con el original de la fuente en originalName (solo si cambió). El id no cambia.
+ * En un test lleva "Test" adelante ("Test · Sesión 1"): en los avisos, el calendario y la agenda por hora la sesión
+ * va sin el nombre del evento y parecía una práctica más.
  * Idempotente: si ya tiene originalName, se vuelve a traducir desde ese.
  */
-export function normalizeSession(s: Session): Session {
+export function normalizeSession(s: Session, event: Pick<MotorEvent, 'kind'> | undefined): Session {
   const original = s.originalName ?? s.name;
-  const name = spanishSessionName(original);
+  const translated = spanishSessionName(original);
+  const name = event?.kind === 'test' && !/\b(?:test|ensayos?)\b/i.test(translated) ? `Test · ${translated}` : translated;
   const { originalName: _o, ...rest } = s;
   return { ...rest, name, ...(name !== original ? { originalName: original } : {}) };
 }
@@ -163,11 +167,11 @@ export function classifySession(name: string): SessionType {
 
 /**
  * Ensayos oficiales, pretemporada y prólogos ("Pre-Season Testing", "Official Test Days - Prologue",
- * "Barcelona Winter Test", "Official Tests - Barcelona", "Ensayos oficiales"…). Ojo: "Shakedown" es una sesión
+ * "Barcelona Winter Test", "Official Tests - Barcelona", "Roar Before the Rolex 24", "Ensayos oficiales"…). Ojo: "Shakedown" es una sesión
  * de práctica dentro de una fecha, no un evento de ensayos.
  */
 const TEST_EVENT =
-  /\btest(?:s|ing)?\b|\bprolog(?:ue)?\b|\bpr[oó]logo\b|\bensayos?\s+(?:oficial|colectiv|de\s+pretemporada)|\bpruebas?\s+(?:oficial|colectiv|de\s+pretemporada)|\b(?:test|einstell)fahrten\b/i;
+  /\btest(?:s|ing)?\b|\broar\s+before\b|\bprolog(?:ue)?\b|\bpr[oó]logo\b|\bensayos?\s+(?:oficial|colectiv|de\s+pretemporada)|\bpruebas?\s+(?:oficial|colectiv|de\s+pretemporada)|\b(?:test|einstell)fahrten\b/i;
 
 /** Tipo de evento según su nombre oficial: 'test' para ensayos y prólogos; undefined para una fecha normal. */
 export function eventKindOf(name: string): EventKind | undefined {

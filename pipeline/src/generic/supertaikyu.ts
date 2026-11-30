@@ -1,8 +1,8 @@
 /**
  * ENEOS Super Taikyu Series (supertaikyu.com). El sitio oficial es HTML estático y solo en japonés (no hay
  * páginas en inglés), en UTF-8:
- * - /race/index.html: tarjetas de cada fecha ("ROUND.7", "2026/11/14-15", "FUJI"); los "TEST.n" no son carreras.
- * - /race/round_NN.html: cronograma ("RACE SCHEDULE": día, "09:05 - 09:45", texto en japonés) y lista de inscriptos
+ * - /race/index.html: tarjetas de cada fecha ("ROUND.7", "2026/11/14-15", "FUJI") y de cada test oficial ("TEST.2", "2026/5/14").
+ * - /race/round_NN.html (round_tN.html en los test): cronograma ("RACE SCHEDULE": día, "09:05 - 09:45", texto en japonés) y lista de inscriptos
  *   por clase. Las páginas se reutilizan año a año, así que siempre se controla que las fechas sean de la temporada.
  * - /race/standing.html: campeonato por clase (cada auto suma para su equipo; no hay tabla de pilotos).
  */
@@ -42,22 +42,24 @@ export function supertaikyuCalendar(html: string, baseUrl: string, season: numbe
   for (const card of stripComments(html).split(/class="Race_BX_Inn"/).slice(1)) {
     const roundText = textByClass(card, 'Race_BX_Rd');
     const round = roundText.match(/^ROUND\.?\s*(\d+)/i)?.[1];
+    const test = roundText.match(/^TEST\.?\s*(\d+)/i)?.[1];
     const dates = cardDates(textByClass(card, 'Race_BX_Date'));
-    if (!round || !dates || !dates.start.startsWith(String(season))) continue; // TEST.n = ensayos oficiales
+    if ((!round && !test) || !dates || !dates.start.startsWith(String(season))) continue;
     const code = textByClass(card, 'Race_BX_Circuit').toUpperCase();
     const known = CIRCUITS[code];
     const short = known?.short ?? code.charAt(0) + code.slice(1).toLowerCase();
     // El nombre oficial está en japonés ("第3戦 富士 24時間レース"): se arma uno en inglés con la duración.
     const hours = textByClass(card, 'Race_BX_Name').normalize('NFKC').match(/(\d+)\s*時間/)?.[1];
-    const href = card.match(/href="([^"]*round_\d+\.html)"/)?.[1];
+    const href = card.match(/href="([^"]*round_t?\d+\.html)"/)?.[1];
     out.push({
-      name: hours ? `${short} ${hours} Hours` : `Super Taikyu ${short}`,
+      name: test ? `Test ${test} — ${short}` : hours ? `${short} ${hours} Hours` : `Super Taikyu ${short}`,
       circuit: known?.circuit ?? short,
       country: 'Japan',
       tz: TZ,
       dateStart: dates.start,
       dateEnd: dates.end,
-      round: Number(round),
+      // Los test no llevan número de fecha.
+      ...(round ? { round: Number(round) } : { key: `test-${test}` }),
       ...(href ? { url: absoluteUrl(href, baseUrl) ?? undefined } : {}),
     });
   }
@@ -80,6 +82,8 @@ export function supertaikyuSessionName(text: string): string | null {
     const letters = t.match(/\(\s*([A-F](?:\s*[・･,/]?\s*[A-F])*)\s*ドライバー\s*\)/)?.[1]?.match(/[A-F]/g);
     return `Qualifying${group}${letters ? ` - ${letters.join('/')} Driver` : ''}`;
   }
+  // Test oficiales: solo las tandas "公式テスト" (la víspera hay "特別スポーツ走行", que es uso libre de pista).
+  if (/公式テスト/.test(t)) return `Official Test${group}`;
   if (/決勝|耐久レース|時間レース|\d+\s*H\b|hours?\s*race|race/i.test(t)) {
     const n = t.match(/Race\s*(\d)/i)?.[1];
     return `Race${n ? ` ${n}` : ''}${group}`;
@@ -182,7 +186,8 @@ export const supertaikyu: SiteRecipe = {
     const html = await pageOrNull(ctx, entry.url);
     if (!html) return null;
     const sessions = supertaikyuSessions(html, ctx.season);
-    if (sessions.length === 0) return null;
+    // La página de un test sin horarios todavía no manda a buscar el cronograma con IA: se espera a que salgan.
+    if (sessions.length === 0 && entry.round !== undefined) return null;
     return {
       sessions,
       source: { url: entry.url, title: `Race schedule — ${entry.name}`, kind: 'html', method: 'directo', fetchedAt: isoNow(ctx.now) },
@@ -237,7 +242,7 @@ export const supertaikyu: SiteRecipe = {
     const html = await pageOrNull(ctx, url);
     if (!html) return null;
     const rounds = supertaikyuCalendar(html, url, ctx.season)
-      .filter((e) => e.url)
+      .filter((e) => e.url && e.round !== undefined)
       .sort((a, b) => b.dateStart.localeCompare(a.dateStart));
     for (const r of rounds) {
       const rows = await rosterFromRoundPage(r.url!, ctx);

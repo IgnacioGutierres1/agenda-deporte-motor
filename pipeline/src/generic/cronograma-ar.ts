@@ -12,14 +12,17 @@ import { textOf } from '../extract/html.ts';
 import { shiftDate } from './places.ts';
 import type { CalendarEntry, ExtractedSession, RecipeContext } from './types.ts';
 
-/** Días posibles del cronograma: desde dos días antes del primero del evento (verificaciones) hasta el último. */
+/**
+ * Días posibles del cronograma: desde el lunes de la semana del evento (o dos días antes del primero, si es antes)
+ * hasta el último. Con esa ventana cada día de la semana aparece una sola vez en una fecha normal.
+ */
 export interface DayWindow {
   from: string;
   to: string;
 }
 
 export const eventWindow = (entry: Pick<CalendarEntry, 'dateStart' | 'dateEnd'>): DayWindow => ({
-  from: shiftDate(entry.dateStart, -2),
+  from: [shiftDate(entry.dateStart, -2), DateTime.fromISO(entry.dateStart).startOf('week').toISODate()!].sort()[0]!,
   to: entry.dateEnd,
 });
 

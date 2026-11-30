@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { activityName, fechaNumber, headerDate } from '../src/generic/cronograma-ar.ts';
+import { activityName, eventWindow, fechaNumber, headerDate } from '../src/generic/cronograma-ar.ts';
 import { createGenericAdapter } from '../src/generic/index.ts';
 import { findRecipe } from '../src/generic/recipes.ts';
 import type { CalendarEntry } from '../src/generic/types.ts';
@@ -29,6 +29,12 @@ describe('cronogramas argentinos: partes comunes', () => {
     expect(headerDate('JUEVES 29 DE OCTUBRE DE 2026', window)).toBe('2026-10-29');
     expect(headerDate('SABADO 10/10', { from: '2026-10-07', to: '2026-10-11' })).toBe('2026-10-10');
     expect(headerDate('08.40 a 09.10 2 B 1° entrenamiento', window)).toBeUndefined();
+    // Una fecha de viernes a domingo admite actividad desde el lunes de esa semana (y cada día aparece una sola vez).
+    const week = eventWindow({ dateStart: '2026-12-04', dateEnd: '2026-12-06' });
+    expect(week).toEqual({ from: '2026-11-30', to: '2026-12-06' });
+    expect(headerDate('MARTES', week)).toBe('2026-12-01');
+    expect(headerDate('Miércoles 2-12', week)).toBe('2026-12-02');
+    expect(eventWindow({ dateStart: '2026-11-30', dateEnd: '2026-12-01' }).from).toBe('2026-11-28');
   });
 
   it('lee el número de fecha de los títulos de las notas', () => {

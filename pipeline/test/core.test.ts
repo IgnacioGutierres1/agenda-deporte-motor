@@ -4,7 +4,7 @@ import { classifySession, createBuilders } from '../src/core/builders.ts';
 import { mergeSeries } from '../src/core/config.ts';
 import { mergeRun } from '../src/core/merge.ts';
 import { pendingResultSessions, retryAfterReaderFix } from '../src/core/results.ts';
-import { appearsInDocument, validateSessions } from '../src/validate.ts';
+import { appearsInDocument, coverSessionDays, validateSessions } from '../src/validate.ts';
 
 const source: Source = {
   url: 'https://example.org/timetable',
@@ -88,6 +88,34 @@ describe('validate', () => {
     ]);
   });
 
+  it('acepta sesiones desde el lunes de la semana del evento, pero no del fin de semana anterior', () => {
+    // `event` es de viernes a domingo: el calendario oficial solo dice el fin de semana.
+    const start = new Date(`${event.dateStart}T12:00:00Z`);
+    expect(start.getUTCDay()).toBe(5);
+    const at = (days: number) => {
+      const iso = new Date(start.getTime() + days * 86_400_000).toISOString().replace('.000Z', 'Z');
+      return { ...race, id: `d${days}`, startUtc: iso, endUtc: iso.replace('T12', 'T13') };
+    };
+    const { valid, issues } = validateSessions([-5, -4, -3, -2, -1, 0, 3, 4].map(at), [event]);
+    // Lunes a jueves entran; el domingo anterior (-5) no. Después del último día, 1 de margen (lunes, +3).
+    expect(valid.map((s) => s.id)).toEqual(['d-4', 'd-3', 'd-2', 'd-1', 'd0', 'd3']);
+    expect(issues.map((i) => i.sessionId)).toEqual(['d-5', 'd4']);
+    // Un evento que empieza un lunes conserva el día de margen (husos horarios).
+    const monday = { ...event, dateStart: at(-4).startUtc.slice(0, 10) };
+    expect(validateSessions([at(-5)], [monday]).valid).toHaveLength(1);
+  });
+
+  it('las fechas del evento se amplían a los días en que tiene sesiones', () => {
+    const day = (n: number) => new Date(Date.parse(`${event.dateStart}T00:00:00Z`) + n * 86_400_000).toISOString().slice(0, 10);
+    const session = (n: number) => ({ eventId: event.id, startUtc: `${day(n)}T12:00:00Z` });
+    const [wide] = coverSessionDays([event], [session(0), session(-2)]);
+    expect(wide).toEqual({ ...event, dateStart: day(-2) });
+    expect(coverSessionDays([event], [session(0), session(3)])[0]).toEqual({ ...event, dateEnd: day(3) });
+    // Nunca se achican, y sin sesiones quedan igual.
+    expect(coverSessionDays([event], [session(1)])[0]).toBe(event);
+    expect(coverSessionDays([event], [])[0]).toBe(event);
+  });
+
   it('control literal: la hora debe figurar en el documento', () => {
     const doc = 'Sábado 28 | Clasificación 9.30 | Carrera 14:05 hs';
     expect(appearsInDocument('09:30', doc)).toBe(true);
@@ -143,6 +171,11 @@ describe('mergeRun', () => {
     const full = mergeRun([series], new Map([['f2', { kind: 'ok', chunk: { events: [event], sessions: [race] } }]]), null, new Map(), '2026-11-12T12:00:00Z');
     expect(full.statuses[0]).toMatchObject({ timetables: { found: 1, due: 1 } });
     expect(full.statuses[0]?.message).toBeUndefined();
+    // Un test sin horarios (casi nunca se publican) no cuenta como cronograma faltante.
+    const test = { ...monza, id: 'test', kind: 'test' as const };
+    const withTest = mergeRun([series], new Map([['f2', { kind: 'ok', chunk: { events: [event, test], sessions: [race] } }]]), null, new Map(), '2026-11-12T12:00:00Z');
+    expect(withTest.statuses[0]).toMatchObject({ timetables: { found: 1, due: 1 } });
+    expect(withTest.statuses[0]?.message).toBeUndefined();
   });
 
   it('ante un error conserva el último dato bueno como desactualizado', () => {
