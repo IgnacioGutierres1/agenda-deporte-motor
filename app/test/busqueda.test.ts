@@ -300,6 +300,10 @@ describe('errores de fuente y fichas inexistentes', () => {
   it('el error técnico se explica y queda en "Detalles"', () => {
     expect(friendlySourceError('HTTP 403 en https://www.imsa.com/weathertech/schedule/')).toContain('no deja leer');
     expect(friendlySourceError('La página del calendario respondió 503.')).toContain('tuvo un error');
+    // En enero, lo más probable es que falte publicar: no se culpa al sitio por el código del error.
+    expect(friendlySourceError('El calendario 2027 todavía no está publicado o no se pudo leer (HTTP 403 en https://cf.nascar.com/x)')).toBe(
+      'El calendario 2027 todavía no está publicado o no se pudo leer.',
+    );
     const status: SeriesStatus = {
       seriesId: 'imsa',
       state: 'error',

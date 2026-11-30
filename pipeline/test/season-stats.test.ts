@@ -143,6 +143,32 @@ describe('números de la temporada', () => {
     expect(statsOf(out, 'Ana Uno')).not.toHaveProperty('poles');
   });
 
+  it('una temporada que cruza el año (Asian Le Mans) se cuenta entera', () => {
+    const out = buildSeasonStats(
+      {
+        series: [series('alms')],
+        events: [
+          event('vieja', 'alms', '2026-02-14', { round: 3 }),
+          event('r1', 'alms', '2026-11-13', { round: 1 }),
+          event('r2', 'alms', '2027-01-15', { round: 2 }),
+        ],
+        sessions: [
+          session('s0', 'vieja', 'alms', 'carrera', '2026-02-14T15:00:00Z'),
+          session('s1', 'r1', 'alms', 'carrera', '2026-11-13T15:00:00Z'),
+          session('s2', 'r2', 'alms', 'carrera', '2027-01-15T15:00:00Z'),
+        ],
+        results: [
+          file('alms', 'vieja', [result('s0', rows('Beto Dos', 'Ana Uno'))]),
+          file('alms', 'r1', [result('s1', rows('Ana Uno', 'Beto Dos'))]),
+          file('alms', 'r2', [result('s2', rows('Beto Dos', 'Ana Uno'))]),
+        ],
+      },
+      everyone,
+    );
+    // Noviembre y enero son la misma temporada (2026); la anterior, que terminó en febrero, no se mezcla.
+    expect(statsOf(out, 'Ana Uno')).toMatchObject({ seriesId: 'alms', season: 2026, races: 2 });
+  });
+
   it('un piloto que solo figura como "no largó" no tiene números', () => {
     const out = buildSeasonStats(
       {

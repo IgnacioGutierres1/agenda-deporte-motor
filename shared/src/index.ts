@@ -2,6 +2,7 @@ export * from './types.ts';
 export * from './hash.ts';
 export * from './time.ts';
 export * from './period.ts';
+export * from './seasons.ts';
 export * from './ics.ts';
 export * from './broadcast.ts';
 export * from './labels.ts';

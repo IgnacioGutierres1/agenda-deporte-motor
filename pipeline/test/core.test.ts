@@ -148,6 +148,55 @@ describe('mergeRun', () => {
     expect(out.statuses[0]?.state).toBe('ok');
   });
 
+  it('cambio de año: los resultados de la temporada terminada siguen hasta que se corre la primera fecha nueva', () => {
+    const old = (id: string, dateStart: string, dateEnd: string) => ({ ...event, id, dateStart, dateEnd });
+    const ses = (eventId: string, hasResults: boolean) => ({ ...race, id: `s-${eventId}`, eventId, hasResults });
+    const before = {
+      version: 1 as const,
+      generatedAt: 'x',
+      series: [series],
+      events: [
+        old('viejisima', '2025-06-01', '2025-06-03'),
+        old('sin-resultados', '2026-11-06', '2026-11-08'),
+        old('ultima', '2026-12-04', '2026-12-06'),
+      ],
+      sessions: [ses('viejisima', true), ses('sin-resultados', false), ses('ultima', true)],
+    };
+    const test = { ...old('test', '2027-01-20', '2027-01-21'), kind: 'test' as const };
+    const fresh = [test, old('nueva-1', '2027-03-05', '2027-03-07'), old('nueva-2', '2027-04-02', '2027-04-04')];
+    const merge = (now: string, events = fresh) =>
+      mergeRun([series], new Map([['f2', { kind: 'ok' as const, chunk: { events, sessions: [] } }]]), before, new Map(), now);
+
+    const january = merge('2027-01-03T12:00:00Z');
+    expect(january.events.map((e) => e.id)).toEqual(['ultima', 'test', 'nueva-1', 'nueva-2']);
+    expect(january.sessions.map((s) => s.id)).toEqual(['s-ultima']);
+    // Un test ya corrido no es la primera fecha, y durante esa fecha todavía se ve la temporada anterior.
+    expect(merge('2027-02-10T12:00:00Z').events.map((e) => e.id)).toContain('ultima');
+    expect(merge('2027-03-06T12:00:00Z').events.map((e) => e.id)).toContain('ultima');
+    // Terminada la primera fecha, queda solo la temporada nueva.
+    expect(merge('2027-03-08T12:00:00Z').events.map((e) => e.id)).toEqual(['test', 'nueva-1', 'nueva-2']);
+    // En plena temporada, un evento que el calendario deja de mostrar no se conserva.
+    expect(merge('2026-12-20T12:00:00Z', [old('otra', '2026-03-06', '2026-03-08')]).events.map((e) => e.id)).toEqual(['otra']);
+  });
+
+  it('año nuevo sin calendario: el mensaje dice que todavía no está publicado o no se pudo leer', () => {
+    const failed = (now: string, events = [event]) =>
+      mergeRun(
+        [series],
+        new Map([['f2', { kind: 'error' as const, error: new Error('HTTP 404') }]]),
+        { version: 1, generatedAt: 'x', series: [series], events, sessions: [] },
+        new Map(),
+        now,
+      ).statuses[0];
+    expect(failed('2027-01-03T12:00:00Z')).toMatchObject({
+      state: 'stale',
+      message: 'El calendario 2027 todavía no está publicado o no se pudo leer (HTTP 404)',
+    });
+    // El mismo año, o con fechas del año nuevo ya leídas, es un error de la fuente.
+    expect(failed('2026-12-20T12:00:00Z')!.message).toBe('HTTP 404');
+    expect(failed('2027-01-03T12:00:00Z', [event, { ...event, id: 'n', dateStart: '2027-03-05', dateEnd: '2027-03-07' }])!.message).toBe('HTTP 404');
+  });
+
   it('cobertura de cronogramas: fechas del horizonte con horarios y motivo legible de las que faltan', () => {
     const other = (key: number, name: string, dateStart: string, dateEnd: string) =>
       build.event({ series, season: 2026, key, name, circuit: name, country: 'Italy', tz: 'Europe/Rome', dateStart, dateEnd, sessionsStatus: 'pending', source: event.source });

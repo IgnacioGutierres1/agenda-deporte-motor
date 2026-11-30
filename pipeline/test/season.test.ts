@@ -2,10 +2,10 @@ import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { scheduleFileSchema, stableHash, type MotorEvent, type Source } from '@dm/shared';
+import { scheduleFileSchema, stableHash, type MotorEvent, type Session, type Source } from '@dm/shared';
 import { loadConfig } from '../src/core/config.ts';
 import { CONFIG_DIR } from '../src/core/paths.ts';
-import { acceptNextSeason, scheduleWithNextSeason, seasonOver, seasonUrl, seriesForSeason } from '../src/core/season.ts';
+import { acceptNextSeason, repeatsLastSeason, scheduleWithNextSeason, seasonOver, seasonUrl, seriesForSeason } from '../src/core/season.ts';
 import { eventKindOf, isNonRaceEvent } from '../src/core/builders.ts';
 import { seasonStarted } from '../src/core/results.ts';
 import { createGenericAdapter } from '../src/generic/index.ts';
@@ -106,6 +106,63 @@ describe('temporada siguiente (core/season.ts)', () => {
     const running = await scheduleWithNextSeason(fake(() => current), series, testContext(fakeHttp({}), '2026-06-01T00:00:00Z'));
     expect(calls).toHaveLength(1);
     expect(running).toEqual(current);
+  });
+});
+
+describe('el sitio cambia de temporada antes que el año (IGTC) o después', () => {
+  const series = genericSeries('s', 'S', ['https://x.org']);
+  const session = { id: 'ses-a', eventId: 'a', seriesId: 's' } as Session;
+  const ctxWith = (events: MotorEvent[], now: string): AdapterContext => ({
+    ...testContext(fakeHttp({}), now),
+    previous: { version: 1, generatedAt: now, series: [], events, sessions: [session] },
+  });
+  const finished = [ev('a', '2026-02-13', '2026-02-15'), ev('b', '2026-10-08', '2026-10-10')];
+  /** Lector de un sitio que ya solo muestra la temporada siguiente. */
+  const moved = (next: () => ScheduleChunk): Adapter => ({
+    name: 'fake',
+    async schedule(_s, ctx) {
+      if (ctx.nextSeason) return next();
+      throw new Error(`No se encontraron eventos ${ctx.season}`);
+    },
+  });
+  const next2027 = () => ({ events: [ev('n1', '2027-02-12', '2027-02-14')], sessions: [] });
+
+  it('con la temporada guardada ya terminada, la conserva (con sus sesiones) y suma la siguiente', async () => {
+    const out = await scheduleWithNextSeason(moved(next2027), series, ctxWith(finished, NOW));
+    expect(out.events.map((e) => e.id)).toEqual(['a', 'b', 'n1']);
+    expect(out.sessions).toEqual([session]);
+  });
+
+  it('si todavía faltan fechas, o no hay nada guardado, es un error de la fuente', async () => {
+    const pending = [...finished, ev('c', '2026-11-27', '2026-11-29')];
+    await expect(scheduleWithNextSeason(moved(next2027), series, ctxWith(pending, NOW))).rejects.toThrow('No se encontraron eventos 2026');
+    await expect(scheduleWithNextSeason(moved(next2027), series, ctxWith([], NOW))).rejects.toThrow('No se encontraron eventos 2026');
+  });
+
+  it('si la siguiente tampoco se puede leer (o viene vacía), informa el error original', async () => {
+    const down = moved(() => {
+      throw new Error('HTTP 403');
+    });
+    await expect(scheduleWithNextSeason(down, series, ctxWith(finished, NOW))).rejects.toThrow('No se encontraron eventos 2026');
+    const empty = moved(() => ({ events: [], sessions: [] }));
+    await expect(scheduleWithNextSeason(empty, series, ctxWith(finished, NOW))).rejects.toThrow('No se encontraron eventos 2026');
+  });
+
+  it('el 1 de enero rechaza el calendario viejo leído con el año nuevo', async () => {
+    const copy = [ev('x1', '2027-02-13', '2027-02-15'), ev('x2', '2027-10-08', '2027-10-10')];
+    expect(repeatsLastSeason(copy, finished, 2027)).toMatch(/2 de 2 fechas repiten día y mes de 2026/);
+    // Un calendario de verdad corre los días (otro fin de semana), aunque alguna fecha coincida.
+    const real = [ev('r1', '2027-02-12', '2027-02-14'), ev('r2', '2027-10-08', '2027-10-10'), ev('r3', '2027-11-05', '2027-11-07')];
+    expect(repeatsLastSeason(real, finished, 2027)).toBeNull();
+    // Una sola prueba por año (el Dakar) puede caer los mismos días: no alcanza para sospechar.
+    expect(repeatsLastSeason([copy[0]!], finished, 2027)).toBeNull();
+    // Sin datos del año anterior, o en plena temporada, no hay con qué comparar.
+    expect(repeatsLastSeason(copy, [], 2027)).toBeNull();
+    expect(repeatsLastSeason(finished, finished, 2026)).toBeNull();
+
+    const january = ctxWith(finished, '2027-01-03T12:00:00Z');
+    const adapter: Adapter = { name: 'fake', schedule: async () => ({ events: copy, sessions: [] }) };
+    await expect(scheduleWithNextSeason(adapter, series, january)).rejects.toThrow('Calendario 2027 descartado');
   });
 });
 
