@@ -173,6 +173,11 @@ describe('Exportar: avance de la carga a la vista', () => {
     return wrapper;
   };
   const button = (w: VueWrapper, text: string) => w.findAll('button').find((b) => b.text().includes(text))!;
+  /** El botón fijo "Exportar N sesiones" abre la hoja; ahí, "Cargar en Google Calendar". */
+  const loadToGoogle = async (w: VueWrapper) => {
+    await w.get('[data-test="export-open"]').trigger('click');
+    await button(w, 'Cargar en Google Calendar').trigger('click');
+  };
 
   beforeEach(() => {
     pinia = createPinia();
@@ -217,14 +222,16 @@ describe('Exportar: avance de la carga a la vista', () => {
     const w = await mountExport();
     expect(w.find('[data-test="gcal-progress"]').exists()).toBe(false);
 
-    await button(w, 'Cargar en Google Calendar').trigger('click');
+    await loadToGoogle(w);
     await flushPromises();
-    // La carga está en curso (los pedidos todavía no volvieron): el avance tiene que estar a la vista.
-    const progress = w.get('[data-test="gcal-progress"]');
+    // La carga está en curso (los pedidos todavía no volvieron): el avance tiene que estar a la vista, en la barra
+    // fija con el botón que se tocó (la hoja de opciones ya se cerró).
+    expect(w.find('[data-test="export-options"]').exists()).toBe(false);
+    const progress = w.get('[data-test="export-bar"] [data-test="gcal-progress"]');
     expect(progress.text()).toContain(`Cargando 0 de ${total}…`);
     expect(progress.text()).toContain('Dejá la app abierta hasta que termine');
     expect(pendingInserts).toBe(Math.min(UPLOAD_CONCURRENCY, total));
-    expect(button(w, 'Cargar en Google Calendar').attributes('disabled')).toBeDefined();
+    expect(w.get('[data-test="export-open"]').attributes('disabled')).toBeDefined();
 
     release();
     await flushPromises();
@@ -234,15 +241,25 @@ describe('Exportar: avance de la carga a la vista', () => {
     expect(pendingInserts).toBe(total);
   });
 
-  it('el resultado queda enseguida debajo de los botones, antes de las tarjetas de suscripción', async () => {
+  it('al terminar, la barra fija muestra el resumen y el detalle queda debajo de la lista', async () => {
+    const total = useScheduleStore().exportItems.length;
     const w = await mountExport();
-    await button(w, 'Cargar en Google Calendar').trigger('click');
+    await loadToGoogle(w);
     release();
     await flushPromises();
     await flushPromises();
-    const result = w.get('.gcal-section').element;
-    const subscribe = w.get('.subscribe-card').element;
-    expect(result.compareDocumentPosition(subscribe) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    const note = w.get('[data-test="export-bar"] [data-test="export-note"]');
+    expect(note.text()).toContain(`Cargados: ${total} nuevos, 0 actualizados.`);
+    expect(note.text()).toContain(`Auditoría: 0 de ${total} OK.`);
+    expect(note.classes()).not.toContain('err-text');
+    // "Ver detalle" lleva a la sección con el registro y la auditoría, después de la lista.
+    const scrolled = vi.fn();
+    const section = w.get('[data-test="gcal-section"]').element as HTMLElement;
+    section.scrollIntoView = scrolled;
+    await button(w, 'Ver detalle').trigger('click');
+    expect(scrolled).toHaveBeenCalled();
+    const list = w.get('.export-day').element;
+    expect(list.compareDocumentPosition(section) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
   });
 
   it('mantiene la pantalla encendida mientras escribe en el calendario y la suelta al terminar', async () => {
@@ -250,7 +267,7 @@ describe('Exportar: avance de la carga a la vista', () => {
     const request = vi.fn(async () => lock);
     Object.defineProperty(navigator, 'wakeLock', { configurable: true, value: { request } });
     const w = await mountExport();
-    await button(w, 'Cargar en Google Calendar').trigger('click');
+    await loadToGoogle(w);
     await flushPromises();
     expect(request).toHaveBeenCalledWith('screen');
     expect(lock.release).not.toHaveBeenCalled();
@@ -264,7 +281,7 @@ describe('Exportar: avance de la carga a la vista', () => {
     Object.defineProperty(navigator, 'wakeLock', { configurable: true, value: { request: vi.fn(async () => Promise.reject(new Error('NotAllowedError'))) } });
     const total = useScheduleStore().exportItems.length;
     const w = await mountExport();
-    await button(w, 'Cargar en Google Calendar').trigger('click');
+    await loadToGoogle(w);
     release();
     await flushPromises();
     await flushPromises();
@@ -274,12 +291,12 @@ describe('Exportar: avance de la carga a la vista', () => {
   it('si hubo eventos que no entraron, dice cómo reintentar', async () => {
     failInserts = true;
     const w = await mountExport();
-    await button(w, 'Cargar en Google Calendar').trigger('click');
+    await loadToGoogle(w);
     release();
     await flushPromises();
     await flushPromises();
     const log = w.get('[data-test="gcal-log"]').text();
     expect(log).toContain('No se pudo cargar');
-    expect(log).toContain('Volvé a tocar «Cargar en Google Calendar» para reintentar');
+    expect(log).toContain('Para reintentar, volvé a tocar «Exportar» → «Cargar en Google Calendar»');
   });
 });

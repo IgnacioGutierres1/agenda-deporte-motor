@@ -104,14 +104,25 @@ describe('store de la grilla', () => {
     expect(store.period.startUtc).toBe('2026-11-12T03:00:00Z');
   });
 
+  it('se exporta solo lo que todavía no terminó (lo que está en vivo, sí)', () => {
+    const store = setup();
+    const ids = store.exportableItems.map((i) => i.session.id);
+    expect(ids).not.toContain('a1b2c3d4e5f60001'); // terminada
+    expect(ids).toContain('a1b2c3d4e5f60002'); // en vivo
+    expect(ids).toContain('a1b2c3d4e5f60003');
+    expect(store.exportableItems).toHaveLength(store.items.filter((i) => !i.finished).length);
+    expect(store.exportItems).toEqual(store.exportableItems);
+  });
+
   it('las exclusiones de exportación sacan sesiones', () => {
     const store = setup();
-    store.setExcluded('a1b2c3d4e5f60001', true);
-    expect(store.exportItems).toHaveLength(store.items.length - 1);
+    const total = store.exportableItems.length;
+    store.setExcluded('a1b2c3d4e5f60003', true);
+    expect(store.exportItems).toHaveLength(total - 1);
     store.setAllExcluded(true);
     expect(store.exportItems).toHaveLength(0);
     store.setAllExcluded(false);
-    expect(store.exportItems).toHaveLength(store.items.length);
+    expect(store.exportItems).toHaveLength(total);
   });
 
   it('auditoría: estados por serie', () => {
