@@ -59,6 +59,15 @@ export function seasonEvents(events: MotorEvent[], event: MotorEvent): MotorEven
   return seasons.find((s) => s.some((e) => e.id === event.id)) ?? [];
 }
 
+/**
+ * Temporada de un evento: el año de la primera fecha de su campeonato (la Asian Le Mans 2026 sigue en febrero de
+ * 2027: son la misma temporada). Es el mismo año que llevan la tabla (StandingsFile.season) y el plantel
+ * (RosterFile.season): si no coincide, son de otra temporada.
+ */
+export function eventSeason(events: MotorEvent[], event: MotorEvent): number {
+  return Number((seasonEvents(events, event)[0] ?? event).dateStart.slice(0, 4));
+}
+
 export interface RoundInfo {
   /** Número de fecha (el oficial o, si la categoría no numera, el orden en el calendario del año). */
   n: number;

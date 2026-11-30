@@ -8,6 +8,7 @@ import { routes } from '../src/router.ts';
 import {
   eventMaxPoints,
   eventNeedles,
+  eventSeason,
   gapTable,
   highlights,
   marginText,
@@ -90,6 +91,16 @@ describe('temporada', () => {
     expect(seasonEvents(events, events[0]!)).toEqual([]);
     // La Asian Le Mans cruza el año.
     expect(roundInfo(events, events[5]!)).toMatchObject({ n: 1, of: 3, byCalendar: false });
+  });
+
+  it('temporada de un evento: el año de la primera fecha de su campeonato', () => {
+    const of = (id: string) => eventSeason(events, events.find((e) => e.id === id)!);
+    expect(of('a3')).toBe(2026);
+    expect(of('b1')).toBe(2027);
+    // La Asian Le Mans 2026 termina en febrero de 2027: es la misma temporada (y la misma tabla).
+    expect([of('x1'), of('x2'), of('x3')]).toEqual([2026, 2026, 2026]);
+    // Sin número de fecha (exhibición, o categoría que no numera): el año del evento.
+    expect([of('t1'), of('tn0'), of('tn2')]).toEqual([2026, 2025, 2026]);
   });
 
   it('los test no cuentan como fecha, tampoco en una categoría que no numera las suyas', () => {
@@ -395,6 +406,39 @@ describe('pestaña Contexto', () => {
     expect(text).toContain('Fuentes');
     // TC no tiene cuentas del título (Copa de Oro): solo diferencias.
     expect(wrapper.find('.ctx-math').exists()).toBe(false);
+  });
+
+  /** Contexto de San Nicolás con la tabla de otra temporada (la del evento es 2026). */
+  async function mountWithTableOf(season: number) {
+    const standings = { ...fixture<StandingsFile>('standings/tc.json'), season };
+    useResultsStore().$patch({ standings: { tc: { status: 'ok', data: standings } } });
+    const router = createRouter({ history: createMemoryHistory(), routes });
+    await router.push('/evento/ev-tc-sannicolas?tab=contexto');
+    const wrapper = mount(EventView, { global: { plugins: [pinia, router] } });
+    await flushPromises();
+    return wrapper.get('.context-panel');
+  }
+
+  it('con la tabla de la temporada anterior: solo de referencia, sin líder, cuentas ni pilotos del año pasado', async () => {
+    useSettingsStore().$patch({ followedDrivers: [{ id: 'julian-santero', name: 'Julián Santero', seriesIds: ['tc'] }] });
+    const panel = await mountWithTableOf(2025);
+    expect(panel.get('[data-test="ctx-previous-table"]').text()).toBe(
+      'La temporada 2026 todavía no tiene tabla: esta es la de 2025, como referencia.',
+    );
+    expect(panel.get('.ctx-gaps li').text()).toContain('1.º en 2025');
+    expect(panel.text()).not.toMatch(/Tabla (antes|actualizada|leída)/);
+    expect(panel.find('.ctx-math').exists()).toBe(false);
+    // Puede haber cambiado de equipo o haberse retirado: no se sugiere a nadie por la tabla vieja, ni al que seguís.
+    expect(panel.text()).not.toContain('Líder');
+    expect(panel.text()).not.toContain('Lo seguís');
+  });
+
+  it('con la tabla de una temporada posterior a la del evento no muestra ninguna', async () => {
+    const panel = await mountWithTableOf(2027);
+    expect(panel.find('.ctx-gaps').exists()).toBe(false);
+    expect(panel.find('[data-test="ctx-previous-table"]').exists()).toBe(false);
+    expect(panel.text()).not.toContain('Líder del campeonato');
+    expect(panel.text()).not.toMatch(/Tabla (antes|actualizada|leída)/);
   });
 
   it('en un test no habla de puntos ni de "la carrera" o el fin de semana', async () => {

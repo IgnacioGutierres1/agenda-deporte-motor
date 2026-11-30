@@ -33,7 +33,10 @@
         <p v-if="round" class="ctx-strong" :class="{ 'accent-text': round.after.length <= 1 }">
           {{ racesAfterText ? `${remaining} ${racesAfterText}` : remaining }}
         </p>
-        <p v-if="standings" class="small dim">
+        <p v-if="standings && previousTable" class="small dim" data-test="ctx-previous-table">
+          La temporada {{ season }} todavía no tiene tabla: esta es la de {{ standings.season }}, como referencia.
+        </p>
+        <p v-else-if="standings && mainTable" class="small dim">
           {{ timingLabel }} · leída {{ ago(standings.updatedAt) }}
         </p>
       </div>
@@ -50,7 +53,7 @@
               </span>
               <span class="ctx-points">
                 <strong>{{ num(r.points) }}</strong>
-                <span class="block small dim">{{ r.gap ? `−${num(r.gap)}` : 'Líder' }}</span>
+                <span class="block small dim">{{ r.gap ? `−${num(r.gap)}` : previousTable ? `1.º en ${standings?.season}` : 'Líder' }}</span>
               </span>
             </component>
           </li>
@@ -264,6 +267,7 @@ import {
   durationMinutes,
   durationText,
   eventFormatText,
+  eventSeason,
   eventNeedles,
   gapTable,
   highlights,
@@ -400,6 +404,21 @@ export default defineComponent({
     standings(): StandingsFile | undefined {
       return this.standingsMap[this.series.id]?.data;
     },
+    /** Temporada del evento (ver eventSeason). */
+    season(): number {
+      return eventSeason(this.schedule?.events ?? [], this.event);
+    },
+    /**
+     * Hasta que el organizador publica la tabla nueva, la que hay es de una temporada anterior. Sirve de referencia,
+     * pero no para las cuentas del título ni para "A quién mirar": los pilotos cambian de equipo o se retiran.
+     */
+    previousTable(): boolean {
+      return !!this.standings && this.standings.season < this.season;
+    },
+    /** La tabla es la de la temporada del evento. */
+    currentTable(): boolean {
+      return this.standings?.season === this.season;
+    },
     timing(): StandingsTiming {
       return this.standings ? standingsTiming(this.standings.updatedAt, this.event, this.eventSessions) : 'before';
     },
@@ -413,8 +432,9 @@ export default defineComponent({
     timingLabel(): string {
       return timingLabel(this.timing, this.rally);
     },
+    /** Tablas de pilotos para mostrar: las de la temporada del evento o, de referencia, las de una anterior. */
     driverTablesList(): StandingsTable[] {
-      return this.standings ? driverTables(this.standings) : [];
+      return this.standings && (this.currentTable || this.previousTable) ? driverTables(this.standings) : [];
     },
     mainTable(): ChampionshipTable | null {
       const t = this.driverTablesList[0];
@@ -422,11 +442,12 @@ export default defineComponent({
     },
     /** Las demás tablas de pilotos (clases, copas), compactas. */
     otherTables(): ChampionshipTable[] {
+      if (!this.currentTable) return [];
       return this.driverTablesList.slice(1, 6).map((t) => gapTable(t, 3, this.followed));
     },
     math(): TitleMath | null {
       const t = this.driverTablesList[0];
-      if (!t || !this.standings || !this.round || this.timing === 'unknown') return null;
+      if (!t || !this.standings || !this.currentTable || !this.round || this.timing === 'unknown') return null;
       return titleMath(this.series.id, t, this.event, this.round.after, this.allSessions, this.standings.updatedAt);
     },
 
@@ -453,8 +474,10 @@ export default defineComponent({
         };
       });
     },
+    /** Inscriptos de la temporada del evento (el plantel publicado puede ser todavía el de la anterior). */
     rosterFile(): RosterFile | undefined {
-      return this.rostersMap[this.series.id]?.data;
+      const file = this.rostersMap[this.series.id]?.data;
+      return file?.season === this.season ? file : undefined;
     },
     roster(): RosterSummary | null {
       const rows = this.rosterFile?.rows ?? [];
@@ -490,8 +513,8 @@ export default defineComponent({
       return whoToWatch({
         followed: this.followed,
         followedNames: names,
-        tables: this.driverTablesList,
-        teamTables: (this.standings?.tables ?? []).filter((t) => !isDriverTable(t.title)),
+        tables: this.currentTable ? this.driverTablesList : [],
+        teamTables: this.currentTable ? (this.standings?.tables ?? []).filter((t) => !isDriverTable(t.title)) : [],
         roster: this.rosterFile?.rows ?? [],
         winnersHere: this.doneHere.filter((h) => h.label === 'Ganador'),
         winnersBefore: this.winnersBefore,
@@ -514,7 +537,7 @@ export default defineComponent({
       const out: Array<{ label: string; source: Source }> = [{ label: 'Calendario', source: this.event.source }];
       const timetable = this.eventSessions[0]?.source;
       if (timetable && timetable.url !== this.event.source.url) out.push({ label: 'Cronograma', source: timetable });
-      if (this.standings) out.push({ label: 'Campeonato', source: this.standings.source });
+      if (this.standings && this.mainTable) out.push({ label: 'Campeonato', source: this.standings.source });
       if (this.rosterFile && this.roster) out.push({ label: 'Inscriptos', source: this.rosterFile.source });
       const res = this.resultsHere?.sessions[0]?.source;
       if (res && this.doneHere.length) out.push({ label: 'Resultados', source: res });
