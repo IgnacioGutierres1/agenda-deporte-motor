@@ -2,11 +2,11 @@ import { mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { seriesHistoryFileSchema, teamBiosFileSchema } from '@dm/shared';
+import { seriesHistoryFileSchema, teamBiosFileSchema, type SeriesHistory } from '@dm/shared';
 import { classNote, parseSeason, pickTable, readChampions, type ChampionsSource } from '../src/bios/champions.ts';
 import { computeRecords, linkTeam, type AppIndex } from '../src/bios/series.ts';
 import { chooseItem, findCandidates, indexCandidates, teamKind, titlesFor, type Candidate } from '../src/bios/teams.ts';
-import { runTeamBios } from '../src/bios/teams-run.ts';
+import { relinkChampions, runTeamBios } from '../src/bios/teams-run.ts';
 import { parseItem, summaryText, type WdItem } from '../src/bios/wd.ts';
 import { parseWikiTables } from '../src/bios/wikitable.ts';
 import { createLogger } from '../src/core/log.ts';
@@ -351,5 +351,39 @@ describe('runTeamBios', () => {
     const again = await runTeamBios({ log: createLogger('', true), http, now: new Date('2026-11-15T12:00:00Z'), dataDir, configDir, pauseMs: 0, sleep: async () => {} });
     expect(again?.requests).toBe(0);
     expect(http.calls.length).toBe(before);
+  });
+});
+
+describe('vínculos del historial con la app', () => {
+  const history = (): SeriesHistory[] => [
+    {
+      seriesId: 'super-taikyu',
+      updatedAt: '2026-11-30T00:00:00Z',
+      champions: [
+        { season: 2025, driver: 'Ana Uno', driverId: 'ana-uno', team: "D'station Racing", teamId: 'd-station-ferrari-296-gt3' },
+        { season: 2024, driver: 'Beto Dos', driverId: 'beto-dos', team: 'Sin Equipo En La App', teamId: 'desaparecido' },
+      ],
+    },
+  ];
+
+  it('quita los de equipos y pilotos que ya no están y vincula con los actuales', () => {
+    const series = history();
+    const index: AppIndex = {
+      drivers: new Set(['ana-uno']),
+      teams: [{ id: 'd-station-racing', name: "D'station Racing", series: ['super-taikyu'] }],
+      teamArticles: new Map(),
+    };
+    expect(relinkChampions(series, index)).toBeGreaterThan(0);
+    expect(series[0]!.champions[0]).toMatchObject({ driverId: 'ana-uno', teamId: 'd-station-racing' });
+    expect(series[0]!.champions[1]).not.toHaveProperty('teamId');
+    expect(series[0]!.champions[1]).not.toHaveProperty('driverId');
+    // Ya está al día: la corrida siguiente no reescribe el archivo.
+    expect(relinkChampions(series, index)).toBe(0);
+  });
+
+  it('sin índices publicados no desvincula nada', () => {
+    const series = history();
+    expect(relinkChampions(series, { drivers: new Set(), teams: [], teamArticles: new Map() })).toBe(0);
+    expect(series).toEqual(history());
   });
 });

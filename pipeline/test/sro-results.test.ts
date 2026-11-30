@@ -162,6 +162,56 @@ describe('SRO: calendario de la temporada pedida', () => {
   });
 });
 
+describe('SRO: la copa que figura en cada fecha no es otro campeonato', () => {
+  const CAL = `${EU}/calendar`;
+  const FILTER = `${CAL}?filter_season_id=26`;
+  /** /calendar ya muestra 2027 (sin fechas de 2026) y ofrece la 2026 en el selector. */
+  const moved =
+    '<select name="filter_season_id"><option value="27" selected>2027</option><option value="26">2026</option></select>';
+
+  it('Europa pasó a 2027: las fechas de 2026 salen directo, con su huso, y la IA no interviene', async () => {
+    const gemini = fakeGemini();
+    const series = genericSeries('gtwc-europe', 'GT World Challenge Europe', [CAL, `${EU}/standings`]);
+    const http = fakeHttp({ [CAL]: moved, [FILTER]: fixture('sro-europe-calendar-filter-2026.html') });
+    const chunk = await createGenericAdapter({ gemini: () => gemini }).schedule(series, testContext(http, '2026-11-30T12:00:00Z'));
+    expect(chunk.events.map((e) => [e.dateStart, e.country, e.tz, e.source.method])).toEqual([
+      ['2026-04-08', 'Francia', 'Europe/Paris', 'directo'],
+      ['2026-04-10', 'Francia', 'Europe/Paris', 'directo'],
+      ['2026-05-02', 'Reino Unido', 'Europe/London', 'directo'],
+      ['2026-05-19', 'Bélgica', 'Europe/Brussels', 'directo'],
+    ]);
+    expect(gemini.requests).toHaveLength(0);
+  });
+
+  it('el calendario general de SRO sí separa por campeonato', async () => {
+    const ctx = { season: 2026, series: genericSeries('x', 'X', []), http: fakeHttp({}), now: new Date('2026-11-30T12:00:00Z') };
+    const page = fixture('sro-europe-calendar-filter-2026.html');
+    const general = await sroCalendarPage(page, 'https://www.sro-motorsports.com/calendar', ctx);
+    expect(general.some((e) => /Sprint Cup/.test(e.championship ?? ''))).toBe(true);
+    const own = await sroCalendarPage(page, CAL, ctx);
+    expect(own.every((e) => e.championship === undefined)).toBe(true);
+  });
+});
+
+describe('IA: calendario de otra temporada', () => {
+  it('descarta las fechas que no son de la temporada pedida', async () => {
+    const url = 'https://example.org/calendario';
+    const series = genericSeries('ejemplo', 'Ejemplo', [url]);
+    const page = '<html><body><h1>Calendario 2027</h1><p>Misano 16/07/2027</p><p>Zandvoort 17/09/2027</p><p>Monza 28/05/2026</p></body></html>';
+    const gemini = fakeGemini({
+      calendario: () => ({
+        events: [
+          { name: 'Misano', dateStart: '2027-07-16', dateEnd: '2027-07-18' },
+          { name: 'Zandvoort', dateStart: '2027-09-17', dateEnd: '2027-09-19' },
+          { name: 'Monza', dateStart: '2026-05-28', dateEnd: '2026-05-31' },
+        ],
+      }),
+    });
+    const chunk = await createGenericAdapter({ gemini: () => gemini }).schedule(series, testContext(fakeHttp({ [url]: page }), '2026-11-30T12:00:00Z'));
+    expect(chunk.events.map((e) => e.name)).toEqual(['Monza']);
+  });
+});
+
 describe('SRO: fecha ya corrida, de punta a punta (sesiones reconstruidas y resultados sin IA)', () => {
   const series = genericSeries('gtwc-europe', 'GT World Challenge Europe', [`${EU}/calendar`, `${EU}/standings`]);
   const routes = {

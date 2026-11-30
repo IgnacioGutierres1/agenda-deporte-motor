@@ -33,6 +33,9 @@ export function hostOf(url: string): string {
  */
 export function friendlySourceError(message: string | undefined): string {
   const m = message ?? '';
+  // "El calendario 2027 todavía no está publicado o no se pudo leer (HTTP 404…)": el motivo técnico va en Detalles.
+  const waiting = m.match(/^El calendario \d{4} todavía no está publicado o no se pudo leer/);
+  if (waiting) return `${waiting[0]}.`;
   if (/\b(401|403)\b|forbidden|denied|cloudflare|captcha/i.test(m)) return 'El sitio oficial no deja leer el calendario automáticamente.';
   if (/\b404\b|not found|no encontrad/i.test(m)) return 'La página del calendario cambió de lugar.';
   if (/\b429\b|too many|rate/i.test(m)) return 'El sitio oficial pidió esperar antes de volver a leerlo.';

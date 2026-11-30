@@ -11,6 +11,7 @@
       <a v-if="featured && hero" :href="hero.url" target="_blank" rel="noopener noreferrer" class="news-hero">
         <img
           v-if="hero.image && !broken.includes(hero.id)"
+          :key="hero.id"
           :src="hero.image"
           alt=""
           width="640"
@@ -18,7 +19,7 @@
           decoding="async"
           fetchpriority="high"
           referrerpolicy="no-referrer"
-          @error="broken.push(hero.id)"
+          @error="imageFailed(hero)"
         />
         <span class="news-hero-title">{{ hero.title }}</span>
         <span class="news-meta">
@@ -44,7 +45,7 @@
                 loading="lazy"
                 decoding="async"
                 referrerpolicy="no-referrer"
-                @error="broken.push(n.id)"
+                @error="imageFailed(n)"
               />
               <SeriesCrest v-else-if="crestFor(n)" :series="crestFor(n)!" :size="40" />
               <AppIcon v-else name="flag" :size="26" class="dim" />
@@ -127,6 +128,13 @@ export default defineComponent({
     void this.load();
   },
   methods: {
+    /**
+     * La nota se queda sin foto. El aviso puede llegar cuando la destacada ya cambió o no queda ninguna con foto
+     * (sin conexión, o con un bloqueador): ahí no hay nada que marcar.
+     */
+    imageFailed(note: NewsItem | undefined) {
+      if (note && !this.broken.includes(note.id)) this.broken.push(note.id);
+    },
     ...mapActions(useNewsStore, ['load']),
     ago(iso: string): string {
       return timeAgo(iso, this.now);

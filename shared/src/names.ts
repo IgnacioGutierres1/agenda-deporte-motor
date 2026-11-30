@@ -213,6 +213,8 @@ export function normalizeEventName(name: string, opts: PlaceNameOptions & { roun
 const SESSION_HEADS: Array<[RegExp, string | ((m: RegExpMatchArray) => string)]> = [
   [/^free\s+practi[cs]e/i, 'Práctica libre'],
   [/^fp\s*(\d+)/i, (m) => `Práctica libre ${m[1]}`],
+  [/^official\s+practi[cs]e/i, 'Práctica oficial'],
+  [/^(?:qualifying\s+combined|combined\s+qualifying)/i, 'Clasificación combinada'],
   [/^night\s+practi[cs]e/i, 'Práctica nocturna'],
   [/^pr[aá]ctica\s+libre/i, 'Práctica libre'],
   [/^practi[cs]e/i, 'Práctica'],
@@ -291,7 +293,13 @@ function translateSegment(seg: string): string {
  * se reconoce entero ("FIA GT World Cup", "Hypercar & LMP2", "Top 10 Shootout") queda como está.
  */
 export function spanishSessionName(name: string): string {
-  const t = name.replace(/\s+/g, ' ').trim();
+  const t = name
+    // Marcas de dirección y espacios de ancho cero: Supercars los pone en medio de "Test Day - Session 2".
+    .replace(/[\u200B-\u200F\u2060\uFEFF]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    // "C/D Driver": ahí la barra separa pilotos, no partes del nombre.
+    .replace(/\b([A-F])\/([A-F]) Drivers?\b/g, 'Pilotos $1 y $2');
   return t
     .split(/(\s+[-–—]\s+|\s*·\s*|\s*\/\s*|\s*\(\s*|\s*\)\s*|:\s+)/)
     .map((part, i) => (i % 2 === 1 ? part : translateSegment(part)))

@@ -7,6 +7,7 @@ import {
   driverDisplayName,
   driverId,
   isDriverTable,
+  seasonEvents,
   splitDriverNames,
   teamId,
   type EventResultsFile,
@@ -30,34 +31,11 @@ const RACE_TYPES: SessionType[] = ['carrera', 'sprint'];
 export const isRace = (s: Pick<Session, 'type'>): boolean => RACE_TYPES.includes(s.type);
 
 const byStart = (a: Pick<Session, 'startUtc'>, b: Pick<Session, 'startUtc'>) => a.startUtc.localeCompare(b.startUtc);
-const byDate = (a: MotorEvent, b: MotorEvent) => a.dateStart.localeCompare(b.dateStart) || (a.round ?? 0) - (b.round ?? 0);
 
 // ── Temporada: número de fecha, fechas que quedan y fecha anterior ──
 
-/**
- * Eventos de la misma temporada que `event`, ordenados por fecha. Si la categoría numera sus fechas, la
- * temporada es la tira de eventos numerados en la que la numeración no vuelve a empezar (sirve para
- * campeonatos que cruzan el año, como la Asian Le Mans); los eventos sin número quedan afuera.
- * Si la categoría no numera ninguna fecha, la temporada es el año calendario. Los test nunca son una fecha.
- */
-export function seasonEvents(events: MotorEvent[], event: MotorEvent): MotorEvent[] {
-  const own = events.filter((e) => e.seriesId === event.seriesId && e.kind !== 'test').sort(byDate);
-  const numbered = own.filter((e) => e.round !== undefined);
-  if (!numbered.length) return own.filter((e) => e.dateStart.slice(0, 4) === event.dateStart.slice(0, 4));
-  if (event.round === undefined) return [];
-  const seasons: MotorEvent[][] = [];
-  let current: MotorEvent[] = [];
-  for (const e of numbered) {
-    const last = current[current.length - 1];
-    if (last && e.round! <= last.round!) {
-      seasons.push(current);
-      current = [];
-    }
-    current.push(e);
-  }
-  if (current.length) seasons.push(current);
-  return seasons.find((s) => s.some((e) => e.id === event.id)) ?? [];
-}
+// La separación por temporadas es la misma que usa el pipeline para las estadísticas (shared/src/seasons.ts).
+export { eventSeason, seasonEvents } from '@dm/shared';
 
 export interface RoundInfo {
   /** Número de fecha (el oficial o, si la categoría no numera, el orden en el calendario del año). */

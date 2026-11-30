@@ -33,7 +33,10 @@
         <p v-if="round" class="ctx-strong" :class="{ 'accent-text': round.after.length <= 1 }">
           {{ racesAfterText ? `${remaining} ${racesAfterText}` : remaining }}
         </p>
-        <p v-if="standings" class="small dim">
+        <p v-if="standings && previousTable" class="small dim" data-test="ctx-previous-table">
+          La temporada {{ season }} todavía no tiene tabla: esta es la de {{ standings.season }}, como referencia.
+        </p>
+        <p v-else-if="standings && mainTable" class="small dim">
           {{ timingLabel }} · leída {{ ago(standings.updatedAt) }}
         </p>
       </div>
@@ -50,7 +53,7 @@
               </span>
               <span class="ctx-points">
                 <strong>{{ num(r.points) }}</strong>
-                <span class="block small dim">{{ r.gap ? `−${num(r.gap)}` : 'Líder' }}</span>
+                <span class="block small dim">{{ r.gap ? `−${num(r.gap)}` : previousTable ? `1.º en ${standings?.season}` : 'Líder' }}</span>
               </span>
             </component>
           </li>
@@ -154,15 +157,15 @@
       <h3 class="card-title">A quién mirar</h3>
       <ul class="list-card inset">
         <li v-for="w in watch" :key="`${w.kind}-${w.id}`">
-          <RouterLink :to="`/${w.kind}/${w.id}`" class="list-row">
+          <component :is="watchLink(w) ? 'RouterLink' : 'div'" :to="watchLink(w) || undefined" class="list-row">
             <DriverAvatar :name="w.name" :color="color" :size="34" />
             <span class="grow">
               {{ w.name }}
               <AppIcon v-if="w.followed" name="star" :size="13" filled class="accent-text ctx-star" />
               <span class="block small dim">{{ w.reason }}<template v-if="w.detail"> · {{ w.detail }}</template></span>
             </span>
-            <AppIcon name="chevron" :size="16" class="dim" />
-          </RouterLink>
+            <AppIcon v-if="watchLink(w)" name="chevron" :size="16" class="dim" />
+          </component>
         </li>
       </ul>
     </section>
@@ -230,7 +233,9 @@ import { mapActions, mapState } from 'pinia';
 import { DateTime } from 'luxon';
 import {
   AR_TZ,
+  driverId,
   isDriverTable,
+  splitDriverNames,
   type CircuitInfo,
   type EventResultsFile,
   type MotorEvent,
@@ -249,6 +254,7 @@ import NewsList from './NewsList.vue';
 import SeriesCrest from './SeriesCrest.vue';
 import SourceLink from './SourceLink.vue';
 import { useCircuitInfoStore } from '../stores/circuitInfo.ts';
+import { useDriversStore } from '../stores/drivers.ts';
 import { useNewsStore } from '../stores/news.ts';
 import { useResultsStore } from '../stores/results.ts';
 import { useRostersStore } from '../stores/rosters.ts';
@@ -264,6 +270,7 @@ import {
   durationMinutes,
   durationText,
   eventFormatText,
+  eventSeason,
   eventNeedles,
   gapTable,
   highlights,
@@ -327,6 +334,7 @@ export default defineComponent({
     ...mapState(useResultsStore, { standingsMap: 'standings', resultsMap: 'results' }),
     ...mapState(useRostersStore, { rostersMap: 'rosters' }),
     ...mapState(useNewsStore, { newsItems: 'items', newsStatus: 'status' }),
+    ...mapState(useDriversStore, { driversById: 'byId', driversStatus: 'status' }),
     ...mapState(useCircuitInfoStore, { circuitInfoById: 'byId', circuitTracks: 'tracks' }),
     color(): string {
       return seriesColor(this.series);
@@ -400,6 +408,21 @@ export default defineComponent({
     standings(): StandingsFile | undefined {
       return this.standingsMap[this.series.id]?.data;
     },
+    /** Temporada del evento (ver eventSeason). */
+    season(): number {
+      return eventSeason(this.schedule?.events ?? [], this.event);
+    },
+    /**
+     * Hasta que el organizador publica la tabla nueva, la que hay es de una temporada anterior. Sirve de referencia,
+     * pero no para las cuentas del título ni para "A quién mirar": los pilotos cambian de equipo o se retiran.
+     */
+    previousTable(): boolean {
+      return !!this.standings && this.standings.season < this.season;
+    },
+    /** La tabla es la de la temporada del evento. */
+    currentTable(): boolean {
+      return this.standings?.season === this.season;
+    },
     timing(): StandingsTiming {
       return this.standings ? standingsTiming(this.standings.updatedAt, this.event, this.eventSessions) : 'before';
     },
@@ -413,8 +436,9 @@ export default defineComponent({
     timingLabel(): string {
       return timingLabel(this.timing, this.rally);
     },
+    /** Tablas de pilotos para mostrar: las de la temporada del evento o, de referencia, las de una anterior. */
     driverTablesList(): StandingsTable[] {
-      return this.standings ? driverTables(this.standings) : [];
+      return this.standings && (this.currentTable || this.previousTable) ? driverTables(this.standings) : [];
     },
     mainTable(): ChampionshipTable | null {
       const t = this.driverTablesList[0];
@@ -422,11 +446,12 @@ export default defineComponent({
     },
     /** Las demás tablas de pilotos (clases, copas), compactas. */
     otherTables(): ChampionshipTable[] {
+      if (!this.currentTable) return [];
       return this.driverTablesList.slice(1, 6).map((t) => gapTable(t, 3, this.followed));
     },
     math(): TitleMath | null {
       const t = this.driverTablesList[0];
-      if (!t || !this.standings || !this.round || this.timing === 'unknown') return null;
+      if (!t || !this.standings || !this.currentTable || !this.round || this.timing === 'unknown') return null;
       return titleMath(this.series.id, t, this.event, this.round.after, this.allSessions, this.standings.updatedAt);
     },
 
@@ -453,8 +478,10 @@ export default defineComponent({
         };
       });
     },
+    /** Inscriptos de la temporada del evento (el plantel publicado puede ser todavía el de la anterior). */
     rosterFile(): RosterFile | undefined {
-      return this.rostersMap[this.series.id]?.data;
+      const file = this.rostersMap[this.series.id]?.data;
+      return file?.season === this.season ? file : undefined;
     },
     roster(): RosterSummary | null {
       const rows = this.rosterFile?.rows ?? [];
@@ -490,14 +517,30 @@ export default defineComponent({
       return whoToWatch({
         followed: this.followed,
         followedNames: names,
-        tables: this.driverTablesList,
-        teamTables: (this.standings?.tables ?? []).filter((t) => !isDriverTable(t.title)),
+        tables: this.currentTable ? this.driverTablesList : [],
+        teamTables: this.currentTable ? (this.standings?.tables ?? []).filter((t) => !isDriverTable(t.title)) : [],
         roster: this.rosterFile?.rows ?? [],
         winnersHere: this.doneHere.filter((h) => h.label === 'Ganador'),
         winnersBefore: this.winnersBefore,
         ...(this.previous ? { previousName: this.previous.name } : {}),
         rally: this.rally,
       });
+    },
+
+    /** Pilotos que seguro tienen ficha: los que seguís y los de la tabla o los inscriptos que se muestran. */
+    listedDrivers(): Set<string> {
+      const names = [
+        ...(this.currentTable ? this.driverTablesList : []).flatMap((t) => t.rows.map((r) => r.name)),
+        ...(this.rosterFile?.rows ?? []).map((r) => r.driver),
+      ];
+      return new Set([...this.followed.driverIds, ...names.flatMap((n) => splitDriverNames(n)).map((n) => driverId(n, this.series.id))]);
+    },
+    /**
+     * Hay ganadores que no figuran en la tabla ni entre los inscriptos (SCORE no publica ninguna de las dos): hace
+     * falta el índice de pilotos para saber si tienen ficha.
+     */
+    needsDriversIndex(): boolean {
+      return this.watch.some((w) => w.kind === 'piloto' && !this.listedDrivers.has(w.id));
     },
 
     // ── Notas ──
@@ -514,7 +557,7 @@ export default defineComponent({
       const out: Array<{ label: string; source: Source }> = [{ label: 'Calendario', source: this.event.source }];
       const timetable = this.eventSessions[0]?.source;
       if (timetable && timetable.url !== this.event.source.url) out.push({ label: 'Cronograma', source: timetable });
-      if (this.standings) out.push({ label: 'Campeonato', source: this.standings.source });
+      if (this.standings && this.mainTable) out.push({ label: 'Campeonato', source: this.standings.source });
       if (this.rosterFile && this.roster) out.push({ label: 'Inscriptos', source: this.rosterFile.source });
       const res = this.resultsHere?.sessions[0]?.source;
       if (res && this.doneHere.length) out.push({ label: 'Resultados', source: res });
@@ -529,6 +572,7 @@ export default defineComponent({
   },
   watch: {
     'event.id': { immediate: true, handler() { void this.loadAll(); } },
+    needsDriversIndex: { immediate: true, handler(needed: boolean) { if (needed) void this.loadDrivers(); } },
     /** La fecha anterior se conoce recién con el calendario cargado. */
     'previous.id'() {
       void this.loadPrevious();
@@ -541,6 +585,12 @@ export default defineComponent({
       return parts.length ? `${parts.join(' · ')}: ` : '';
     },
     ...mapActions(useResultsStore, ['loadStandings', 'loadResults']),
+    /** Ficha de "A quién mirar"; vacío si el piloto no tiene (o todavía no se sabe). */
+    watchLink(w: WatchItem): string {
+      const known = w.kind !== 'piloto' || this.listedDrivers.has(w.id) || (this.driversStatus === 'ok' && this.driversById.has(w.id));
+      return known ? `/${w.kind}/${w.id}` : '';
+    },
+    ...mapActions(useDriversStore, { loadDrivers: 'load' }),
     ...mapActions(useRostersStore, ['loadRoster']),
     ...mapActions(useNewsStore, { loadNews: 'load' }),
     ...mapActions(useCircuitInfoStore, { loadCircuitInfo: 'load' }),

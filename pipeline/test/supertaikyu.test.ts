@@ -99,6 +99,29 @@ describe('Super Taikyu (supertaikyu.com)', () => {
     expect(supertaikyuSessionName('S耐スタート進行 ・カウントダウンセレモニー ・グリッドウォーク')).toBeNull();
   });
 
+  it('campeonato: un auto con puntos al que el sitio no le puso posición va a continuación (ST-X 2026)', async () => {
+    const table = (seventh: string, eighth: string) =>
+      `<div>>2026 STANDING<</div><div class="Standing_Class">ST-X</div><table>
+        <tr><th>Rank</th><th>No</th><th>Team</th><th>Total</th></tr>
+        <tr><td>1</td><td>23</td><td>TKRI</td><td>150.50</td></tr>
+        <tr><td>2</td><td>182</td><td>R ZERO Racing</td><td>68.50</td></tr>
+        <tr><td>${seventh}</td><td>44</td><td>TEAM POP RACE</td><td>4.50</td></tr>
+        <tr><td>${eighth}</td><td>666</td><td>bankcy x racing</td><td>3.00</td></tr>
+        <tr><td></td><td>99</td><td>Sin Puntos Racing</td><td></td></tr>
+      </table>`;
+    const read = (html: string) => supertaikyu.standings!(STANDING, { ...ctx(), http: fakeHttp({ [STANDING]: html }) });
+    const found = await read(table('', '4'));
+    expect(found!.tables[0]!.title).toBe('Equipos Clase ST-X');
+    expect(found!.tables[0]!.rows.map((r) => [r.pos, r.name])).toEqual([
+      [1, 'TKRI'],
+      [2, 'R ZERO Racing'],
+      [3, 'TEAM POP RACE'],
+      [4, 'bankcy x racing'],
+    ]);
+    // Si no encaja con el siguiente, no se inventa nada.
+    await expect(read(table('', '6'))).rejects.toThrow('Fila inesperada');
+  });
+
   it('campeonato: una tabla de equipos por clase, sin los autos que todavía no sumaron', async () => {
     const found = await supertaikyu.standings!(STANDING, ctx());
     expect(found!.tables.map((t) => [t.title, t.rows.length])).toEqual([

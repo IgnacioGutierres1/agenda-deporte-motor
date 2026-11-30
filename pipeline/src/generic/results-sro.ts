@@ -10,7 +10,7 @@ import { localToUtc, type ResultRow, type Session, type Source } from '@dm/share
 import { HttpError } from '../core/http.ts';
 import { absoluteUrl, attr, blocksByClass, textByClass, textOf } from '../extract/html.ts';
 import { lapsLabel, trimLapTime } from '../adapters/util.ts';
-import { column, dedupe, isoNow, parseHtmlTable, roundOf, stripComments, tzFor } from './kit.ts';
+import { column, dedupe, host, isoNow, parseHtmlTable, roundOf, stripComments, tzFor } from './kit.ts';
 import { countryName, isoDate, monthNumber, parseDateRangeText, shiftDate } from './places.ts';
 import { addClassPositions, sroPdfRows, timeSeconds } from './results-sro-pdf.ts';
 import type { CalendarEntry, ExtractedSession, RecipeContext, ResultsFound, SessionResultFound, SessionsFound } from './types.ts';
@@ -124,6 +124,9 @@ function gmtStart(date: string, local: string, gmt: string): string {
 export function sroCalendar(raw: string, pageUrl: string, ctx: RecipeContext): CalendarEntry[] {
   const html = stripComments(raw);
   const out: CalendarEntry[] = [];
+  // Solo el calendario general de SRO reúne varios campeonatos. En el sitio de cada uno ese texto es la copa ("… Sprint
+  // Cup", "Test Day"): tomarlo por otro campeonato descartaba todas las fechas y el calendario terminaba en la IA.
+  const severalSeries = host(pageUrl) === 'sro-motorsports.com';
   for (const b of blocksByClass(html, 'calendar__list-item')) {
     const part = (cls: string) => {
       const block = b.match(new RegExp(`class="${cls}"[\\s\\S]*?</div>`))?.[0] ?? '';
@@ -143,7 +146,7 @@ export function sroCalendar(raw: string, pageUrl: string, ctx: RecipeContext): C
     const country = textByClass(b, 'calendar__race-subheading-text');
     const texts = [...b.matchAll(/class="calendar__race-text"[^>]*>([\s\S]*?)<\/span>/g)].map((m) => textOf(m[1] ?? '')).filter(Boolean);
     const roundText = texts.find((t) => /round/i.test(t)) ?? '';
-    const championship = texts.find((t) => !/round/i.test(t));
+    const championship = severalSeries ? texts.find((t) => !/round/i.test(t)) : undefined;
     const href = [...b.matchAll(/href="([^"]*\/event\/\d+[^"]*)"/g)][0]?.[1];
     const url = href ? (absoluteUrl(href, pageUrl) ?? undefined) : undefined;
     out.push({

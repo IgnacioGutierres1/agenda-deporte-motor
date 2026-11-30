@@ -78,6 +78,20 @@ describe('pilotos', () => {
     expect(links.length).toBe(3); // solo la tabla de pilotos
   });
 
+  it('"Constructores" lleva a los equipos (F1), salvo que haya además una tabla de equipos: ahí son marcas (MotoGP)', async () => {
+    const links = async (titles: string[]) => {
+      const base = fixture<StandingsFile>('standings/tc.json');
+      const tables = titles.map((title) => ({ title, rows: [{ pos: 1, name: `Ducati ${title}`, points: 10 }] }));
+      useResultsStore().$patch({ standings: { tc: { status: 'ok', data: { ...base, tables } } } });
+      const series = useScheduleStore().seriesById.get('tc')!;
+      const wrapper = mount(StandingsPanel, { props: { series }, global: { plugins: [pinia, makeRouter()] } });
+      await flushPromises();
+      return wrapper.findAll('a.row-link').map((a) => a.attributes('href'));
+    };
+    expect(await links(['Constructores'])).toEqual(['/equipo/ducati-constructores']);
+    expect(await links(['Equipos', 'Constructores'])).toEqual(['/equipo/ducati-equipos']);
+  });
+
   it('tocar cualquier parte de la fila (posición, puntos) lleva a la ficha del piloto', async () => {
     useResultsStore().$patch({ standings: { tc: { status: 'ok', data: fixture<StandingsFile>('standings/tc.json') } } });
     const router = makeRouter();

@@ -262,6 +262,12 @@ export async function aiCalendar(
       opts.onDropped?.(e.name, 'parece el titular de una nota, no un evento');
       continue;
     }
+    // La página ya muestra otra temporada: sus fechas no son de la pedida (en noviembre de 2026, las de 2027 de
+    // GT World Challenge Europe reemplazaron a las 12 ya corridas).
+    if (!opts.multiSeries && !e.dateStart.startsWith(String(season))) {
+      opts.onDropped?.(e.name, `${e.dateStart}: no es de la temporada ${season}`);
+      continue;
+    }
     const implausible = implausibleDateRange(e.dateStart, dateEnd);
     if (implausible) {
       opts.onDropped?.(e.name, `${e.dateStart} a ${dateEnd}: ${implausible}`);

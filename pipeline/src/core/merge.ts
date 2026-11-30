@@ -1,4 +1,5 @@
 import type { MotorEvent, ScheduleFile, Series, SeriesStatus, Session, TimetableCoverage } from '@dm/shared';
+import { seasonOver } from './season.ts';
 import type { ScheduleChunk } from './types.ts';
 
 export type SeriesOutcome =
@@ -15,7 +16,8 @@ export interface MergeResult {
 /**
  * Fusiona lo leído en esta corrida con la corrida anterior:
  * - Serie OK: se reemplazan sus eventos/sesiones; si un horario cambió se marca changedAt/previousStartUtc;
- *   se conserva hasResults de las sesiones ya existentes.
+ *   se conserva hasResults de las sesiones ya existentes. Si la lectura trae solo la temporada que viene, se
+ *   conservan además las fechas con resultados de la que terminó (ver keepFinishedSeason).
  * - Serie con error: se conservan sus datos anteriores y queda en estado "stale" (o "error" si no había nada).
  * - Serie desactivada: no se publica.
  */
@@ -40,6 +42,33 @@ export function backupShrink(seriesId: string, chunk: ScheduleChunk, previous: S
 }
 
 const shiftDay = (date: string, days: number) => new Date(Date.parse(`${date}T00:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10);
+
+/** Las fechas de una temporada terminada no se conservan más que esto (por si la siguiente nunca empieza). */
+const KEEP_FINISHED_DAYS = 400;
+
+/**
+ * Fechas ya corridas con resultados que la lectura nueva ya no trae porque pasó a la temporada siguiente (el 1 de
+ * enero, o cuando el sitio cambia de calendario). Se conservan hasta que termina la primera fecha de la nueva: si no,
+ * los resultados, "Últimas carreras" y las estadísticas desaparecían durante toda la pretemporada. En plena
+ * temporada no se conserva nada: un evento que el calendario deja de mostrar se cambió o se canceló.
+ */
+export function keepFinishedSeason(
+  seriesId: string,
+  chunk: ScheduleChunk,
+  previous: ScheduleFile | null,
+  today: string,
+): { events: MotorEvent[]; sessions: Session[] } {
+  const started = chunk.events.some((e) => e.kind !== 'test' && e.dateEnd < today);
+  if (started || !previous) return { events: [], sessions: [] };
+  const fresh = new Set(chunk.events.map((e) => e.id));
+  const oldest = shiftDay(today, -KEEP_FINISHED_DAYS);
+  const withResults = new Set(previous.sessions.filter((s) => s.seriesId === seriesId && s.hasResults).map((s) => s.eventId));
+  const events = previous.events.filter(
+    (e) => e.seriesId === seriesId && !fresh.has(e.id) && withResults.has(e.id) && e.dateEnd < today && e.dateEnd >= oldest,
+  );
+  const kept = new Set(events.map((e) => e.id));
+  return { events, sessions: previous.sessions.filter((s) => kept.has(s.eventId)) };
+}
 
 /** "A", "A y B", "A, B y C". */
 const listNames = (names: string[]) => (names.length <= 1 ? (names[0] ?? '') : `${names.slice(0, -1).join(', ')} y ${names.at(-1)}`);
@@ -104,6 +133,9 @@ export function mergeRun(
     if (outcome.kind === 'error' || shrunk) {
       const reason = outcome.kind === 'error' ? outcome.error.message : shrunk!;
       const oldEvents = (previous?.events ?? []).filter((e) => e.seriesId === s.id);
+      // Año nuevo con la temporada anterior terminada: lo más probable es que todavía no haya calendario.
+      const year = nowIso.slice(0, 4);
+      const waiting = seasonOver(oldEvents, nowIso.slice(0, 10)) && oldEvents.every((e) => e.dateStart.slice(0, 4) < year);
       const oldSessions = (previous?.sessions ?? []).filter((x) => x.seriesId === s.id);
       events.push(...oldEvents);
       sessions.push(...oldSessions);
@@ -112,14 +144,16 @@ export function mergeRun(
         state: oldEvents.length > 0 ? 'stale' : 'error',
         lastAttempt: nowIso,
         ...(prevStatus?.lastSuccess ? { lastSuccess: prevStatus.lastSuccess } : {}),
-        message: reason,
+        message: waiting ? `El calendario ${year} todavía no está publicado o no se pudo leer (${reason})` : reason,
         sourceUrl,
         standingsAvailable,
       });
       continue;
     }
 
-    events.push(...outcome.chunk.events);
+    const kept = keepFinishedSeason(s.id, outcome.chunk, previous, nowIso.slice(0, 10));
+    events.push(...outcome.chunk.events, ...kept.events);
+    sessions.push(...kept.sessions);
     for (const fresh of outcome.chunk.sessions) {
       const old = prevSessions.get(fresh.id);
       const merged: Session = { ...fresh, hasResults: fresh.hasResults || (old?.hasResults ?? false) };

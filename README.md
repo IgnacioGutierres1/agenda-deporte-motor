@@ -37,6 +37,18 @@ App web instalable (PWA) en Android e iOS, con costo $0.
 - **Sin cubrir:** los test que solo se anuncian en notas (p. ej. los Open Test de IndyCar o el de F1 después de Abu
   Dhabi) no están en los calendarios que lee la app.
 
+### Cambio de temporada
+
+- **Calendario nuevo:** cuando termina una temporada se suma la siguiente, si el sitio ya la publica. Si el sitio ya
+  reemplazó la anterior (GT World Challenge, IGTC), se lee del selector de temporadas o se conserva la guardada.
+- **Resultados:** los de la temporada terminada siguen publicados (con "Últimas carreras" y las estadísticas) hasta que
+  se corre la primera fecha de la nueva.
+- **Calendarios viejos:** un calendario que repite las fechas del año anterior se rechaza, y la IA no puede sumar fechas
+  de otra temporada.
+- **Contexto:** con la tabla de la temporada anterior no hay cuentas del título ni pilotos sugeridos; es una referencia.
+- **A qué temporada pertenece cada fecha:** lo decide `shared/src/seasons.ts`, para la app y las estadísticas. Tiene en
+  cuenta las temporadas que cruzan el año (Asian Le Mans) y las fechas postergadas.
+
 Datos que publica el pipeline en `data/`: `schedule.json`, `status.json`, `standings/*.json`, `results/**`,
 `rosters/*.json` (listas oficiales de inscriptos), `drivers.json` (índice de pilotos armado desde tablas, resultados e inscriptos), `teams.json` (índice de equipos), `circuits.json` (ficha de cada circuito: coordenadas, datos del trazado, foto y plano, de Wikidata, Wikipedia y Wikimedia Commons), `bios/teams.json` y `bios/series.json` (historial de equipos y de cada categoría con su lista de campeones, de Wikidata, Wikipedia y Commons), `news.json` y `feeds/deporte-motor.ics`.
 

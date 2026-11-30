@@ -23,6 +23,7 @@
  *  - Victorias: si la tabla oficial las publica y difieren de las calculadas, manda la tabla (ver applyOfficialWins).
  */
 import {
+  seasonEvents,
   splitDriverNames,
   teamId,
   type DriverEntry,
@@ -263,18 +264,21 @@ function countedEvents(input: SeasonStatsInput): CountedEvent[] {
     else qualifyingByEvent.set(s.eventId, [s]);
   }
 
-  const out: CountedEvent[] = [];
-  const lastSeason = new Map<string, number>();
+  const out: Array<CountedEvent & { start: string }> = [];
+  /** Comienzo de la última temporada con resultados de cada categoría. */
+  const lastStart = new Map<string, string>();
   for (const file of input.results) {
     const seriesId = file.seriesId;
     const event = events.get(file.eventId);
     if (event?.kind === 'test') continue;
     if (event && event.round === undefined && numbersRounds.has(seriesId)) continue;
-    // La temporada sale de la fecha del evento; cuentan las fechas con carreras, sprints o clasificaciones con resultado.
+    // La temporada es la del campeonato (la Asian Le Mans 2026 sigue en 2027: son los mismos números); cuentan las fechas con carreras, sprints o clasificaciones con resultado.
     const first = [...distinctSessions(file, sessions, RACE_AND_SPRINT), ...distinctSessions(file, sessions, QUALIFYING)][0];
     if (!first) continue;
-    const season = Number((event?.dateStart ?? first.session.startUtc).slice(0, 4));
-    if (season > (lastSeason.get(seriesId) ?? 0)) lastSeason.set(seriesId, season);
+    // Se agrupa por el comienzo de la temporada y no por el año: en 2026 termina una Asian Le Mans y empieza otra.
+    const start = event ? (seasonEvents(input.events ?? [], event)[0] ?? event).dateStart : first.session.startUtc.slice(0, 4);
+    const season = Number(start.slice(0, 4));
+    if (start > (lastStart.get(seriesId) ?? '')) lastStart.set(seriesId, start);
 
     const sprintApart = SPRINT_APART_SERIES.has(seriesId);
     const overall = isMultiClass(seriesId, rosters.get(seriesId));
@@ -282,13 +286,14 @@ function countedEvents(input: SeasonStatsInput): CountedEvent[] {
     out.push({
       seriesId,
       season,
+      start,
       overall,
       races: distinctSessions(file, sessions, sprintApart ? RACE : RACE_AND_SPRINT).map((x) => x.result),
       sprints: sprintApart ? distinctSessions(file, sessions, SPRINT).map((x) => x.result) : [],
       poles: overall ? [] : poleRows(qualifyingByEvent.get(file.eventId) ?? [], results),
     });
   }
-  return out.filter((e) => e.season === lastSeason.get(e.seriesId));
+  return out.filter((e) => e.start === lastStart.get(e.seriesId));
 }
 
 interface Tally {
