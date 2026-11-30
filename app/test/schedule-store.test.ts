@@ -6,7 +6,7 @@ import {
   standingsFileSchema,
   statusFileSchema,
 } from '@dm/shared';
-import { useScheduleStore } from '../src/stores/schedule.ts';
+import { PERSISTED_SCHEDULE, migrateSchedule, useScheduleStore } from '../src/stores/schedule.ts';
 import { useSettingsStore } from '../src/stores/settings.ts';
 import { NOW, fixture, scheduleFixture, statusFixture } from './helpers.ts';
 
@@ -28,9 +28,10 @@ describe('fixtures', () => {
 describe('store de la grilla', () => {
   beforeEach(() => setActivePinia(createPinia()));
 
-  it('"Este finde" toma viernes 00:00 a lunes 00:00 en Argentina', () => {
+  it('"Esta semana" (lo predeterminado) toma lunes 00:00 a lunes 00:00 en Argentina', () => {
     const store = setup();
-    expect(store.period).toEqual({ startUtc: '2026-11-13T03:00:00Z', endUtc: '2026-11-16T03:00:00Z' });
+    expect(store.preset).toBe('esta-semana');
+    expect(store.period).toEqual({ startUtc: '2026-11-09T03:00:00Z', endUtc: '2026-11-16T03:00:00Z' });
     const ids = store.items.map((i) => i.session.id);
     // TC (3), MotoGP (2) y Copa Truck (1); F1/F2 de Qatar quedan afuera.
     expect(ids).toEqual([
@@ -82,9 +83,9 @@ describe('store de la grilla', () => {
     expect(store.items.map((i) => i.series.id)).toEqual(['copa-truck']);
   });
 
-  it('"Próximos 4 findes" incluye Qatar', () => {
+  it('"Próximo mes" incluye Qatar', () => {
     const store = setup();
-    store.setPreset('proximos-4-findes');
+    store.setPreset('proximo-mes');
     expect(store.items.filter((i) => i.event?.id === 'ev-f1-qatar')).toHaveLength(2);
     expect(store.items.some((i) => i.session.id === 'e1b2c3d4e5f60001')).toBe(true);
   });
@@ -98,10 +99,26 @@ describe('store de la grilla', () => {
     expect(store.periodError).toMatch(/posterior/);
   });
 
-  it('incluir jueves adelanta el inicio del finde', () => {
+  it('una sesión de un martes (test) entra en la semana y en lo exportable', () => {
     const store = setup();
-    store.includeThursday = true;
-    expect(store.period.startUtc).toBe('2026-11-12T03:00:00Z');
+    const tc = store.schedule!.sessions.find((s) => s.id === 'a1b2c3d4e5f60003')!;
+    const tuesday = { ...tc, id: 'test-martes', startUtc: '2026-11-10T09:00:00Z', endUtc: '2026-11-10T12:00:00Z' };
+    store.$patch({ schedule: { ...store.schedule!, sessions: [...store.schedule!.sessions, tuesday] }, now: '2026-11-09T15:00:00Z' });
+    expect(store.items[0]!.session.id).toBe('test-martes');
+    expect(store.exportableItems[0]!.session.id).toBe('test-martes');
+  });
+
+  it('el período guardado por una versión anterior (por fin de semana) pasa a su equivalente por semana', () => {
+    const preset = (saved: unknown) => migrateSchedule({ preset: saved, includeThursday: true, customFrom: 'x', excludedIds: ['a'] });
+    expect(preset('este-finde')).toMatchObject({ preset: 'esta-semana', customFrom: 'x', excludedIds: ['a'] });
+    expect(preset('proximos-2-findes').preset).toBe('esta-y-la-proxima');
+    expect(preset('proximos-4-findes').preset).toBe('proximo-mes');
+    expect(preset('personalizado').preset).toBe('personalizado');
+    expect(preset('esta-semana').preset).toBe('esta-semana');
+    // Uno desconocido no se restaura: si no, la app no sabría qué fechas mostrar.
+    expect('preset' in preset('cualquiera')).toBe(false);
+    expect('preset' in preset(undefined)).toBe(false);
+    expect(PERSISTED_SCHEDULE).not.toContain('includeThursday');
   });
 
   it('se exporta solo lo que todavía no terminó (lo que está en vivo, sí)', () => {

@@ -63,9 +63,9 @@ async function mountAt(component: object, path: string) {
 }
 
 describe('cuenta regresiva', () => {
-  it('Agenda (Finde): destaca la próxima sesión del período con su cuenta regresiva', async () => {
+  it('Agenda (Semana): destaca la próxima sesión del período con su cuenta regresiva', async () => {
     const wrapper = await mountAt(AgendaView, '/');
-    await wrapper.get('.weekend-tab').trigger('click');
+    await wrapper.get('.week-tab').trigger('click');
     await flushPromises();
     const next = wrapper.findAll('.session-line.next');
     expect(next).toHaveLength(1);

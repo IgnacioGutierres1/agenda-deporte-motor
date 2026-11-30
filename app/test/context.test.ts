@@ -92,6 +92,19 @@ describe('temporada', () => {
     expect(roundInfo(events, events[5]!)).toMatchObject({ n: 1, of: 3, byCalendar: false });
   });
 
+  it('los test no cuentan como fecha, tampoco en una categoría que no numera las suyas', () => {
+    const own = [
+      { ...ev('prueba', 'x', '2026-03-10'), kind: 'test' as const },
+      ev('x1', 'x', '2026-04-01'),
+      { ...ev('prueba2', 'x', '2026-04-14'), kind: 'test' as const },
+      ev('x2', 'x', '2026-05-01'),
+    ];
+    const last = roundInfo(own, own[3]!)!;
+    expect(last).toMatchObject({ n: 2, of: 2, byCalendar: true });
+    expect(last.previous?.id).toBe('x1');
+    expect(roundInfo(own, own[0]!)).toBeNull();
+  });
+
   it('calcula fecha N de M, las que quedan y la anterior', () => {
     const info = roundInfo(events, events[2]!)!;
     expect(info).toMatchObject({ n: 2, of: 3 });
@@ -382,5 +395,23 @@ describe('pestaña Contexto', () => {
     expect(text).toContain('Fuentes');
     // TC no tiene cuentas del título (Copa de Oro): solo diferencias.
     expect(wrapper.find('.ctx-math').exists()).toBe(false);
+  });
+
+  it('en un test no habla de puntos ni de "la carrera" o el fin de semana', async () => {
+    const schedule = scheduleFixture();
+    const tc = schedule.events.find((e) => e.id === 'ev-tc-sannicolas')!;
+    tc.kind = 'test';
+    delete tc.round;
+    useScheduleStore().$patch({ schedule });
+    const router = createRouter({ history: createMemoryHistory(), routes });
+    await router.push('/evento/ev-tc-sannicolas?tab=contexto');
+    const wrapper = mount(EventView, { global: { plugins: [pinia, router] } });
+    await flushPromises();
+    expect(wrapper.get('[data-test="ctx-no-points"]').text()).toBe('Es un test: no da puntos para el campeonato.');
+    const text = wrapper.get('.context-panel').text();
+    expect(text).not.toContain('Qué se juega');
+    expect(text).not.toMatch(/Tabla (antes|actualizada|leída)/);
+    expect(text).not.toContain('fin de semana');
+    expect(wrapper.find('.ctx-gaps').exists()).toBe(false);
   });
 });

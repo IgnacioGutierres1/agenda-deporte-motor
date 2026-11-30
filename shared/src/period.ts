@@ -1,17 +1,15 @@
 import { DateTime } from 'luxon';
 import { AR_TZ } from './time.ts';
 
-export type PeriodPreset =
-  | 'este-finde'
-  | 'proximos-2-findes'
-  | 'proximos-4-findes'
-  | 'proximo-mes'
-  | 'personalizado';
+/**
+ * Las semanas van de lunes a domingo, no solo el fin de semana: hay test, prácticas, clasificaciones y carreras de
+ * lunes a jueves (test de MotoGP, Indy 500, Le Mans, Baja 1000…).
+ */
+export type PeriodPreset = 'esta-semana' | 'esta-y-la-proxima' | 'proximo-mes' | 'personalizado';
 
 export const PERIOD_LABELS: Record<PeriodPreset, string> = {
-  'este-finde': 'Este finde',
-  'proximos-2-findes': 'Próximos 2 findes',
-  'proximos-4-findes': 'Próximos 4 findes',
+  'esta-semana': 'Esta semana',
+  'esta-y-la-proxima': 'Esta y la próxima',
   'proximo-mes': 'Próximo mes',
   personalizado: 'Personalizado',
 };
@@ -25,17 +23,14 @@ export interface Period {
 
 export interface PeriodOptions {
   zone?: string;
-  /** Incluir el jueves en el fin de semana (algunas categorías entrenan el jueves). */
-  includeThursday?: boolean;
   /** Para "personalizado": fechas locales YYYY-MM-DD (ambas inclusivas). */
   from?: string;
   to?: string;
 }
 
 /**
- * Calcula el rango de un período relativo a `now`.
- * Fin de semana = viernes 00:00 a lunes 00:00 (o jueves si includeThursday).
- * Si `now` cae dentro de un fin de semana, "este finde" es el fin de semana en curso.
+ * Calcula el rango de un período relativo a `now`. La semana en curso va del lunes 00:00 al lunes siguiente
+ * 00:00 en la zona elegida.
  */
 export function resolvePeriod(
   preset: PeriodPreset,
@@ -47,31 +42,20 @@ export function resolvePeriod(
     typeof now === 'string'
       ? DateTime.fromISO(now, { zone: 'utc' }).setZone(zone)
       : DateTime.fromJSDate(now).setZone(zone);
-  const firstDay = opts.includeThursday ? 4 : 5; // luxon: 1 = lunes … 7 = domingo
-
-  const weekendStart = (): DateTime => {
-    const today = current.startOf('day');
-    const wd = today.weekday;
-    if (wd >= firstDay) return today.minus({ days: wd - firstDay });
-    return today.plus({ days: firstDay - wd });
-  };
   const toPeriod = (a: DateTime, b: DateTime): Period => ({
     startUtc: a.toUTC().toISO({ suppressMilliseconds: true })!,
     endUtc: b.toUTC().toISO({ suppressMilliseconds: true })!,
   });
-  const weekends = (n: number): Period => {
-    const start = weekendStart();
-    const firstMonday = start.plus({ days: 8 - start.weekday }).startOf('day');
-    return toPeriod(start, firstMonday.plus({ weeks: n - 1 }));
+  const weeks = (n: number): Period => {
+    const monday = current.startOf('week');
+    return toPeriod(monday, monday.plus({ weeks: n }));
   };
 
   switch (preset) {
-    case 'este-finde':
-      return weekends(1);
-    case 'proximos-2-findes':
-      return weekends(2);
-    case 'proximos-4-findes':
-      return weekends(4);
+    case 'esta-semana':
+      return weeks(1);
+    case 'esta-y-la-proxima':
+      return weeks(2);
     case 'proximo-mes': {
       const start = current.startOf('day');
       return toPeriod(start, start.plus({ months: 1 }));

@@ -17,7 +17,7 @@ import { useScheduleStore } from '../src/stores/schedule.ts';
 import { PERSISTED_SETTINGS, useSettingsStore } from '../src/stores/settings.ts';
 import { useResultsStore } from '../src/stores/results.ts';
 import { sessionsInPeriod } from '../src/lib/grid.ts';
-import { WEEKEND } from '../src/lib/agenda.ts';
+import { WEEK } from '../src/lib/agenda.ts';
 import { buildDaySummary, resultLine, summaryKind, summaryResultsToLoad, summaryTitle } from '../src/lib/daySummary.ts';
 import { calendarEntries, daySeries, monthTitle, monthWeeks, shiftMonth } from '../src/lib/monthCalendar.ts';
 import { NOW, fixture, scheduleFixture, statusFixture } from './helpers.ts';
@@ -87,7 +87,7 @@ describe('"Lo que pasó": resumen del día', () => {
     const today = '2026-11-14';
     expect(summaryTitle(today, today, AR)).toBe('Lo que pasó hoy');
     expect(summaryTitle('2026-11-13', today, AR)).toBe('Lo que pasó ayer');
-    expect(summaryTitle(WEEKEND, today, AR)).toBe('Lo que pasó este finde');
+    expect(summaryTitle(WEEK, today, AR)).toBe('Lo que pasó esta semana');
     expect(summaryTitle('2026-11-07', today, AR)).toBe('Lo que pasó el sáb 7 nov');
   });
 });
@@ -168,9 +168,9 @@ describe('Agenda por hora', () => {
     expect(wrapper.find('[data-test="timeline-finished"]').exists()).toBe(false);
   });
 
-  it('"Finde": las categorías se intercalan según la hora, con subtítulos por día', async () => {
+  it('"Semana": las categorías se intercalan según la hora, con subtítulos por día', async () => {
     const { wrapper } = await mountAt(AgendaView, '/');
-    await wrapper.get('.weekend-tab').trigger('click');
+    await wrapper.get('.week-tab').trigger('click');
     await flushPromises();
     expect(lineTexts(wrapper)).toEqual(['TC Clasificación', 'Copa Truck Carrera 1', 'MotoGP Carrera', 'TC Final']);
     await wrapper.get('[data-test="timeline-finished"]').trigger('click');
@@ -280,9 +280,9 @@ describe('Agenda por hora: el resultado en cada sesión terminada', () => {
     expect(document.body.querySelector('.session-sheet')?.textContent).toContain('MotoGP');
   });
 
-  it('en "Finde": resultados en lo terminado y transmisión en lo que viene; lo plegado no se descarga', async () => {
+  it('en "Semana": resultados en lo terminado y transmisión en lo que viene; lo plegado no se descarga', async () => {
     const { wrapper } = await mountAt(AgendaView, '/');
-    await wrapper.get('.weekend-tab').trigger('click');
+    await wrapper.get('.week-tab').trigger('click');
     await flushPromises();
     // Plegado: el resultado del Entrenamiento 1 de TC todavía no se pidió.
     expect(useResultsStore().results['tc/ev-tc-sannicolas']).toBeUndefined();
@@ -315,13 +315,13 @@ describe('Agenda por evento: "Lo que pasó"', () => {
     expect(rows[0]!.attributes('href')).toBe('/evento/ev-motogp-valencia?tab=resultados&session=b1b2c3d4e5f60001');
   });
 
-  it('en "Finde": carreras y clasificaciones primero; las prácticas, al tocar "Ver también"', async () => {
+  it('en "Semana": carreras y clasificaciones primero; las prácticas, al tocar "Ver también"', async () => {
     useResultsStore().$patch({ results: { 'tc/ev-tc-sannicolas': { status: 'ok', data: TC_RESULTS() } } });
     const { wrapper } = await mountAt(AgendaView, '/');
-    await wrapper.get('.weekend-tab').trigger('click');
+    await wrapper.get('.week-tab').trigger('click');
     await flushPromises();
     const summary = wrapper.get('[data-test="day-summary"]');
-    expect(summary.get('.card-title').text()).toBe('Lo que pasó este finde');
+    expect(summary.get('.card-title').text()).toBe('Lo que pasó esta semana');
     expect(summary.findAll('.day-summary-row').map((r) => r.text())).toHaveLength(1);
     const more = summary.get('[data-test="day-summary-more"]');
     expect(more.text()).toBe('Ver también las prácticas (1)');

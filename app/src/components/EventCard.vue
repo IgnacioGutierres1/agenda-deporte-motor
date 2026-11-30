@@ -113,9 +113,9 @@ export default defineComponent({
     stageDays: { type: Array as PropType<StageDayRow[]>, default: () => [] },
     live: { type: Boolean, default: false },
     collapsed: { type: Boolean, default: false },
-    /** Separar las sesiones por día con subtítulos "Viernes 13" (vista "Finde"). */
+    /** Separar las sesiones por día con subtítulos "Viernes 13" (vista "Semana"). */
     showDay: { type: Boolean, default: false },
-    /** Sesión a destacar con su cuenta regresiva (la próxima del día o del finde elegido). */
+    /** Sesión a destacar con su cuenta regresiva (la próxima del día o de la semana). */
     nextId: { type: String, default: '' },
   },
   emits: ['toggle', 'select'],
@@ -133,7 +133,7 @@ export default defineComponent({
       }
       return groups.sort((a, b) => a.date.localeCompare(b.date));
     },
-    /** Subtítulos por día en "Finde" o si la tarjeta cruza la medianoche. */
+    /** Subtítulos por día en "Semana" o si la tarjeta cruza la medianoche. */
     showDayHeaders(): boolean {
       return this.showDay || this.dayGroups.length > 1;
     },

@@ -1,0 +1,65 @@
+{
+ "classification": [
+  {
+   "position": 1,
+   "rider": {
+    "full_name": "Alex Marquez",
+    "number": 73
+   },
+   "team": {
+    "name": "BK8 Gresini Racing MotoGP"
+   },
+   "constructor": {
+    "name": "Ducati"
+   },
+   "fastest_lap": "01:57.487",
+   "gap": {
+    "first": "0.000",
+    "prev": "0.000"
+   },
+   "laps": 23,
+   "total_laps": 31
+  },
+  {
+   "position": 2,
+   "rider": {
+    "full_name": "Luca Marini",
+    "number": 10
+   },
+   "team": {
+    "name": "Honda HRC Castrol"
+   },
+   "constructor": {
+    "name": "Honda"
+   },
+   "fastest_lap": "01:57.845",
+   "gap": {
+    "first": "0.358",
+    "prev": "0.358"
+   },
+   "laps": 25,
+   "total_laps": 30
+  },
+  {
+   "position": 22,
+   "rider": {
+    "full_name": "Andrea Dovizioso",
+    "number": 4
+   },
+   "team": {
+    "name": "Yamaha Factory Racing"
+   },
+   "constructor": {
+    "name": "Yamaha"
+   },
+   "fastest_lap": "02:00.681",
+   "gap": {
+    "first": "3.194",
+    "prev": "0.334"
+   },
+   "laps": 24,
+   "total_laps": 35
+  }
+ ],
+ "file": null
+}

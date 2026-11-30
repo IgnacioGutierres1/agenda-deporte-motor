@@ -393,15 +393,26 @@ describe('Agenda: rally sin horas de largada', () => {
     expect(wrapper.find('.empty-day').exists()).toBe(false);
   });
 
-  it('en "Finde" va una etapa por día, con el descanso', async () => {
+  it('en "Semana" va una etapa por día, con el descanso', async () => {
     setup(DAKAR_NOW);
     stubData();
     const wrapper = await mountAt(AgendaView, '/');
-    await wrapper.get('.weekend-tab').trigger('click');
+    await wrapper.get('.week-tab').trigger('click');
     await flushPromises();
     const card = wrapper.findAll('.event-card').find((c) => c.text().includes('Dakar'))!;
-    expect(card.findAll('.session-day-head').map((h) => h.text())).toEqual(['Viernes 8', 'Sábado 9', 'Domingo 10']);
-    expect(card.findAll('.stage-day-line .session-name').map((n) => n.text())).toEqual([
+    expect(card.findAll('.session-day-head').map((h) => h.text())).toEqual([
+      'Lunes 4',
+      'Martes 5',
+      'Miércoles 6',
+      'Jueves 7',
+      'Viernes 8',
+      'Sábado 9',
+      'Domingo 10',
+    ]);
+    const names = card.findAll('.stage-day-line .session-name').map((n) => n.text());
+    expect(names).toHaveLength(7);
+    expect(names[0]).toContain('Etapa 2');
+    expect(names.slice(-3)).toEqual([
       'Etapa 6 · Hail > Riad',
       'Día de descanso · Riad',
       'Etapa 7 · Riad > Wadi Ad-Dawasir',
@@ -510,10 +521,10 @@ describe('superficie y grupo rally en los listados', () => {
   });
 
   it('"Empezá por acá" ofrece el WRC y el Dakar cuando están publicados', () => {
-    const items = starterPack({ series: schedule().series, standings: {}, racingThisWeekend: ['wrc'] });
+    const items = starterPack({ series: schedule().series, standings: {}, racingThisWeek: ['wrc'] });
     const byId = new Map(items.map((i) => [i.id, i]));
     expect(byId.get('wrc')).toMatchObject({ kind: 'series', title: 'Campeonato Mundial de Rally (WRC)' });
-    expect(byId.get('wrc')!.reason).toContain('corre este finde');
+    expect(byId.get('wrc')!.reason).toContain('corre esta semana');
     expect(byId.get('dakar')).toMatchObject({ kind: 'series', title: 'Rally Dakar' });
     // Sin esas categorías en los datos, el paquete queda como estaba.
     const without = starterPack({ series: schedule().series.filter((s) => s.group !== 'rally'), standings: {} });

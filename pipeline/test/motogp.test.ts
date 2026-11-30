@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { eventResultsFileSchema, sessionSchema, standingsFileSchema, eventSchema, type Series } from '@dm/shared';
+import { eventResultsFileSchema, sessionSchema, stableHash, standingsFileSchema, eventSchema, type Series } from '@dm/shared';
 import { createContext } from '../src/core/context.ts';
 import { createLogger } from '../src/core/log.ts';
 import { pendingResultSessions } from '../src/core/results.ts';
+import { scheduleWithNextSeason } from '../src/core/season.ts';
 import { validateSessions } from '../src/validate.ts';
 import {
   apiDateToUtc,
@@ -14,6 +15,7 @@ import {
   motogpAdapter,
   motogpRaceStatus,
   parseStandingsXml,
+  testSessionName,
   titleCase,
 } from '../src/adapters/motogp.ts';
 import { readFileSync } from 'node:fs';
@@ -23,9 +25,16 @@ const R = `${MOTOGP_API}/results`;
 const SEASON = 'e88b4e43-2209-47aa-8e83-0e0b1cedde6e';
 const QAT_RESULTS = '5a880aba-62c4-413c-bb2d-b721683dd064';
 const MGP_CAT = 'e8c110ad-64aa-4e8e-8a86-f2f152f6a942';
+const SEPANG_TEST = '9514d587-5f2e-485c-bf7f-ff3ffc4ccc7f';
+const VALENCIA_TEST = '07de47da-64d3-4db8-b89e-ef945c0dae4d';
 
 const routes = {
   [`${MOTOGP_API}/events?seasonYear=2026`]: 'motogp/events.json',
+  [`${MOTOGP_API}/events?seasonYear=2027`]: 'motogp/events-2027.json',
+  // Test de Sepang: la API responde "event_is_test" si se piden sus tiempos con test=false.
+  [`${R}/categories?eventUuid=${SEPANG_TEST}`]: 'motogp/test-categories.json',
+  [`${R}/sessions?eventUuid=${SEPANG_TEST}&categoryUuid=${MGP_CAT}`]: 'motogp/test-sessions.json',
+  [`${R}/session/4c8b1e69-7f36-4134-befb-90f0f4db199a/classification?test=true`]: 'motogp/test-classification-fp1.json',
   [`${R}/seasons`]: 'motogp/results-seasons.json',
   [`${R}/events?seasonUuid=${SEASON}&isFinished=true`]: 'motogp/results-events.json',
   [`${R}/categories?eventUuid=${QAT_RESULTS}`]: 'motogp/results-categories.json',
@@ -50,10 +59,10 @@ function series(id: string, shortName: string): Series {
   };
 }
 
-function setup() {
-  const http = fixtureHttp(routes);
+function setup(now = '2026-11-10T12:00:00Z', table: Record<string, string> = routes) {
+  const http = fixtureHttp(table);
   const ctx = createContext({
-    now: new Date('2026-11-10T12:00:00Z'),
+    now: new Date(now),
     http,
     log: createLogger('test', true),
     durations: { motogp: { carrera: 50, sprint: 30 } },
@@ -101,17 +110,21 @@ describe('MotoGP: helpers', () => {
 });
 
 describe('MotoGP: horarios', () => {
-  it('descarta pruebas y presentaciones y filtra las sesiones por categoría', async () => {
+  it('lee grandes premios y test, descarta presentaciones y filtra las sesiones por categoría', async () => {
     const { ctx } = setup();
     const gp = await motogpAdapter.schedule(series('motogp', 'MotoGP'), ctx);
     const m2 = await motogpAdapter.schedule(series('moto2', 'Moto2'), ctx);
     const m3 = await motogpAdapter.schedule(series('moto3', 'Moto3'), ctx);
 
-    expect(gp.events.map((e) => e.name)).toEqual([
-      'Qatar Airways Grand Prix of Qatar',
-      'Repsol Grand Prix of Portugal',
+    expect(gp.events.map((e) => [e.name, e.kind])).toEqual([
+      ['Sepang Test', 'test'],
+      ['Qatar Airways Grand Prix of Qatar', undefined],
+      ['Repsol Grand Prix of Portugal', undefined],
+      ['Valencia Test', 'test'],
     ]);
-    const qat = gp.events[0]!;
+    // Los test son solo de MotoGP: Moto2 y Moto3 tienen los suyos.
+    expect(m2.events.map((e) => e.kind)).toEqual([undefined, undefined]);
+    const qat = gp.events[1]!;
     expect(qat).toMatchObject({
       round: 20,
       circuit: 'Lusail International Circuit',
@@ -150,7 +163,7 @@ describe('MotoGP: horarios', () => {
     const { ctx } = setup();
     const gp = await motogpAdapter.schedule(series('motogp', 'MotoGP'), ctx);
     const m3 = await motogpAdapter.schedule(series('moto3', 'Moto3'), ctx);
-    const qatId = gp.events[0]!.id;
+    const qatId = gp.events[1]!.id;
     const fp1 = gp.sessions.find((s) => s.eventId === qatId && s.name === 'Práctica libre 1')!;
     expect(fp1).toMatchObject({
       type: 'practica',
@@ -170,14 +183,123 @@ describe('MotoGP: horarios', () => {
   });
 });
 
+describe('MotoGP: test entre semana', () => {
+  const motogp = series('motogp', 'MotoGP');
+
+  it('el test de Valencia (martes) sale del calendario 2027 sin esperar a que termine la temporada', async () => {
+    const { ctx, http } = setup();
+    const chunk = await motogpAdapter.schedule(motogp, ctx);
+    const test = chunk.events.find((e) => e.name === 'Valencia Test')!;
+    // Sin número de fecha: `sequence` es 1 también para el primer test y lo confundiría con el primer Gran Premio.
+    expect(test).toMatchObject({
+      id: stableHash('motogp', 2027, VALENCIA_TEST),
+      kind: 'test',
+      circuit: 'Circuit Ricardo Tormo',
+      country: 'España',
+      tz: 'Europe/Madrid',
+      dateStart: '2026-12-01',
+      dateEnd: '2026-12-01',
+      sessionsStatus: 'published',
+    });
+    expect(test.round).toBeUndefined();
+    expect(test.source.url).toBe(`https://www.motogp.com/en/calendar/2027/event/valencia-test/${VALENCIA_TEST}`);
+    const sessions = chunk.sessions.filter((s) => s.eventId === test.id);
+    expect(sessions.map((s) => [s.type, s.name, s.originalName, s.startUtc, s.endUtc, s.endEstimated])).toEqual([
+      ['practica', 'Test · Sesión 1', 'Session 1', '2026-12-01T09:00:00Z', '2026-12-01T12:00:00Z', false],
+      ['practica', 'Test · Sesión 2', 'Session 2', '2026-12-01T12:20:00Z', '2026-12-01T16:00:00Z', false],
+    ]);
+    // Del calendario siguiente solo entran los test de este año: ni el shakedown de enero ni los grandes premios.
+    expect(chunk.events.some((e) => e.dateStart >= '2027')).toBe(false);
+    expect(validateSessions(chunk.sessions, chunk.events).issues).toEqual([]);
+    expect(http.calls.filter((u) => u.includes('seasonYear'))).toEqual([2026, 2027].map((y) => `${MOTOGP_API}/events?seasonYear=${y}`));
+  });
+
+  it('con la temporada terminada queda publicado después de correrse, sin repetirse, y no cambia de id el 1 de enero', async () => {
+    const id = stableHash('motogp', 2027, VALENCIA_TEST);
+    for (const now of ['2026-11-30T12:00:00Z', '2026-12-01T10:00:00Z', '2026-12-20T12:00:00Z']) {
+      const out = await scheduleWithNextSeason(motogpAdapter, motogp, setup(now).ctx);
+      expect(out.events.filter((e) => e.id === id)).toHaveLength(1);
+      expect(out.events.filter((e) => e.dateStart >= '2027').map((e) => e.name)).toEqual(['Shakedown Test', 'Grand Prix of Thailand']);
+    }
+    const jan = await motogpAdapter.schedule(motogp, setup('2027-01-05T12:00:00Z').ctx);
+    expect(jan.events[0]).toMatchObject({ id, name: 'Valencia Test' });
+  });
+
+  it('si el calendario siguiente no se puede leer, la temporada en curso sale igual', async () => {
+    const { [`${MOTOGP_API}/events?seasonYear=2027`]: _, ...only2026 } = routes;
+    const chunk = await motogpAdapter.schedule(motogp, setup(undefined, only2026).ctx);
+    expect(chunk.events.map((e) => e.name)).toEqual(['Sepang Test', 'Qatar Airways Grand Prix of Qatar', 'Repsol Grand Prix of Portugal']);
+  });
+
+  it('nombra las tandas por día y sesión, no con el código (que numera todo el test)', async () => {
+    expect(testSessionName('Session 1', 'FP1')).toBe('Session 1');
+    expect(testSessionName('Day 2 Session 1', 'FP3')).toBe('Day 2 - Session 1');
+    expect(testSessionName('  ', 'FP3')).toBe('FP3');
+    const chunk = await motogpAdapter.schedule(motogp, setup().ctx);
+    const sepang = chunk.events.find((e) => e.name === 'Sepang Test')!;
+    expect(chunk.sessions.filter((s) => s.eventId === sepang.id).map((s) => s.name)).toEqual([
+      'Test · Día 1 - Sesión 1',
+      'Test · Día 1 - Sesión 2',
+      'Test · Día 2 - Sesión 1',
+      'Test · Día 2 - Sesión 2',
+      'Test · Día 3 - Sesión 1',
+      'Test · Día 3 - Sesión 2',
+    ]);
+  });
+
+  it('lee los tiempos del test con test=true (mejor vuelta en fastest_lap) y el clima medido', async () => {
+    const { ctx, http } = setup();
+    const chunk = await motogpAdapter.schedule(motogp, ctx);
+    const sepang = chunk.events.find((e) => e.name === 'Sepang Test')!;
+    const first = chunk.sessions.find((s) => s.eventId === sepang.id)!;
+    const res = await motogpAdapter.results!(motogp, ctx, {
+      events: chunk.events,
+      sessions: chunk.sessions,
+      pendingSessions: [first],
+      standingsStale: false,
+    });
+    const file = eventResultsFileSchema.parse(res.results[0]);
+    expect(file.eventId).toBe(sepang.id);
+    expect(file.sessions).toHaveLength(1);
+    expect(file.sessions[0]).toMatchObject({
+      sessionId: first.id,
+      source: { url: 'https://www.motogp.com/en/gp-results/2026/my2/motogp/fp1/classification' },
+    });
+    expect(file.sessions[0]!.conditions?.airC).toBeGreaterThan(20);
+    expect(file.sessions[0]!.rows).toEqual([
+      { pos: 1, driver: 'Alex Marquez', number: '73', team: 'BK8 Gresini Racing MotoGP', vehicle: 'Ducati', laps: 31, time: '1:57.487', bestLap: '1:57.487' },
+      { pos: 2, driver: 'Luca Marini', number: '10', team: 'Honda HRC Castrol', vehicle: 'Honda', laps: 30, gap: '+0.358', bestLap: '1:57.845' },
+      { pos: 22, driver: 'Andrea Dovizioso', number: '4', team: 'Yamaha Factory Racing', vehicle: 'Yamaha', laps: 35, gap: '+3.194', bestLap: '2:00.681' },
+    ]);
+    // Solo se consulta la temporada de la sesión pedida.
+    expect(http.calls.filter((u) => u.includes('/results/events'))).toEqual([`${R}/events?seasonUuid=${SEASON}&isFinished=true`]);
+    expect(mapClassification([{ position: null, rider: { full_name: 'X Y' }, fastest_lap: '' }], 'FP1')).toEqual([{ pos: null, driver: 'X Y', status: 'Sin tiempo' }]);
+  });
+
+  it('si los resultados de la temporada siguiente no responden, ese test espera y lo demás se lee igual', async () => {
+    const { ctx } = setup('2026-12-02T12:00:00Z');
+    const chunk = await motogpAdapter.schedule(motogp, ctx);
+    const valencia = chunk.events.find((e) => e.name === 'Valencia Test')!;
+    const sepang = chunk.events.find((e) => e.name === 'Sepang Test')!;
+    const pendingSessions = [
+      chunk.sessions.find((s) => s.eventId === valencia.id)!,
+      chunk.sessions.find((s) => s.eventId === sepang.id)!,
+    ];
+    // Los eventos terminados de 2027 no están en los fixtures (404).
+    const res = await motogpAdapter.results!(motogp, ctx, { events: chunk.events, sessions: chunk.sessions, pendingSessions, standingsStale: false });
+    expect(res.deferred).toEqual([pendingSessions[0]!.id]);
+    expect(res.results.map((f) => f.eventId)).toEqual([sepang.id]);
+  });
+});
+
 describe('MotoGP: resultados y campeonato', () => {
   it('mapea la clasificación de carrera y práctica y el campeonato', async () => {
     const { ctx } = setup();
     const s = series('motogp', 'MotoGP');
     const chunk = await motogpAdapter.schedule(s, ctx);
     const pending = pendingResultSessions(chunk.sessions, ctx.now, {});
-    // Solo Qatar terminó (Portugal es a futuro).
-    expect(pending).toHaveLength(8);
+    // Terminaron Qatar (8) y el test de Sepang (6); Portugal y el test de Valencia son a futuro.
+    expect(pending).toHaveLength(14);
 
     const res = await motogpAdapter.results!(s, ctx, {
       events: chunk.events,
@@ -185,9 +307,9 @@ describe('MotoGP: resultados y campeonato', () => {
       pendingSessions: pending,
       standingsStale: true,
     });
-    expect(res.results).toHaveLength(1);
-    const file = eventResultsFileSchema.parse(res.results[0]);
-    expect(file.eventId).toBe(chunk.events[0]!.id);
+    expect(res.results).toHaveLength(2);
+    const qatId = chunk.events[1]!.id;
+    const file = eventResultsFileSchema.parse(res.results.find((f) => f.eventId === qatId));
     // Hay fixture solo para FP1 y carrera; el resto queda pendiente.
     expect(file.sessions).toHaveLength(2);
 

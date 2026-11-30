@@ -37,11 +37,11 @@ const byDate = (a: MotorEvent, b: MotorEvent) => a.dateStart.localeCompare(b.dat
 /**
  * Eventos de la misma temporada que `event`, ordenados por fecha. Si la categoría numera sus fechas, la
  * temporada es la tira de eventos numerados en la que la numeración no vuelve a empezar (sirve para
- * campeonatos que cruzan el año, como la Asian Le Mans); los eventos sin número (ensayos) quedan afuera.
- * Si la categoría no numera ninguna fecha, la temporada es el año calendario.
+ * campeonatos que cruzan el año, como la Asian Le Mans); los eventos sin número quedan afuera.
+ * Si la categoría no numera ninguna fecha, la temporada es el año calendario. Los test nunca son una fecha.
  */
 export function seasonEvents(events: MotorEvent[], event: MotorEvent): MotorEvent[] {
-  const own = events.filter((e) => e.seriesId === event.seriesId).sort(byDate);
+  const own = events.filter((e) => e.seriesId === event.seriesId && e.kind !== 'test').sort(byDate);
   const numbered = own.filter((e) => e.round !== undefined);
   if (!numbered.length) return own.filter((e) => e.dateStart.slice(0, 4) === event.dateStart.slice(0, 4));
   if (event.round === undefined) return [];
@@ -120,7 +120,7 @@ export function racesAfter(sessions: Session[], after: MotorEvent[]): number | n
 /**
  * before: la tabla se leyó antes de la primera carrera del evento. partial: entre carreras del evento
  * (p. ej. después del sprint). after: después de la última carrera (ya puede incluir este resultado).
- * unknown: sin cronograma y leída durante el fin de semana del evento.
+ * unknown: sin cronograma y leída durante los días del evento.
  */
 export type StandingsTiming = 'before' | 'partial' | 'after' | 'unknown';
 
@@ -142,7 +142,7 @@ export const TIMING_LABELS: Record<StandingsTiming, string> = {
   before: 'Tabla antes de la carrera',
   partial: 'Tabla actualizada entre carreras de este evento',
   after: 'Tabla actualizada después de esta carrera',
-  unknown: 'Tabla leída durante el fin de semana: puede incluir o no este resultado',
+  unknown: 'Tabla leída durante el evento: puede incluir o no este resultado',
 };
 
 /** Lo mismo para un rally: no es "la carrera" ni dura un fin de semana (el Dakar, dos semanas). */

@@ -59,17 +59,17 @@ describe('AgendaView', () => {
     expect(wrapper.findAll('.event-card')).toHaveLength(1);
   });
 
-  it('"Finde" junta las sesiones del fin de semana y los horarios a confirmar', async () => {
+  it('"Semana" junta las sesiones de lunes a domingo y los horarios a confirmar', async () => {
     useSettingsStore().$patch({ agendaLayout: 'evento' });
     const wrapper = await mountAgenda();
-    await wrapper.get('.weekend-tab').trigger('click');
+    await wrapper.get('.week-tab').trigger('click');
     await flushPromises();
     expect(wrapper.findAll('.session-line')).toHaveLength(6);
     expect(wrapper.find('.pending-card').text()).toContain('TC Pista');
-    expect(wrapper.find('.pending-card').text()).toContain('Este fin de semana, horarios a confirmar');
+    expect(wrapper.find('.pending-card').text()).toContain('Esta semana, horarios a confirmar');
     // Las sesiones se separan por día dentro de cada tarjeta.
     expect(wrapper.findAll('.event-card')[0]!.findAll('.session-day-head').map((h) => h.text())).toEqual(['Viernes 13', 'Sábado 14', 'Domingo 15']);
-    // En "Finde" el botón "Hoy" no aparece (sería ambiguo).
+    // En "Semana" el botón "Hoy" no aparece (sería ambiguo).
     expect(wrapper.find('.today-fab').exists()).toBe(false);
   });
 
@@ -145,7 +145,7 @@ describe('SessionSheet', () => {
   it('muestra la fuente oficial con link, método y la conversión de hora', async () => {
     const router = makeRouter();
     const store = useScheduleStore();
-    store.setPreset('proximos-4-findes');
+    store.setPreset('proximo-mes');
     const item = store.items.find((i) => i.session.id === 'e1b2c3d4e5f60001')!; // F2 Sprint en Lusail
     const wrapper = mount(SessionSheet, {
       props: { item, timeZone: 'America/Argentina/Buenos_Aires', now: NOW, inline: true },

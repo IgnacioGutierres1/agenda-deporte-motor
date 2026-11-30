@@ -1,0 +1,114 @@
+[
+ {
+  "id": "07de47da-64d3-4db8-b89e-ef945c0dae4d",
+  "name": "VALENCIA TEST",
+  "shortname": "VC1",
+  "kind": "TEST",
+  "sequence": 1,
+  "url": "VALENCIA TEST",
+  "status": "NOT-STARTED",
+  "date_start": "2026-12-01T08:00:00+01:00",
+  "date_end": "2026-12-01T22:00:00+01:00",
+  "time_zone": "EUROPE/MADRID",
+  "country": "ES",
+  "circuit": {
+   "name": "Circuit Ricardo Tormo",
+   "country": "Spain",
+   "iso_code": "ES"
+  },
+  "categories": [
+   {
+    "acronym": "MGP",
+    "name": "MotoGP"
+   }
+  ],
+  "broadcasts": [
+   {
+    "id": "100c8faf-1557-457d-bb50-1842ccc26cdd",
+    "shortname": "FP1",
+    "name": "Session 1",
+    "type": "SESSION",
+    "kind": "PRACTICE",
+    "status": "NOT-STARTED",
+    "date_start": "2026-12-01T10:00:00+0100",
+    "date_end": "2026-12-01T13:00:00+0100",
+    "category": {
+     "acronym": "MGP",
+     "name": "MotoGP"
+    }
+   },
+   {
+    "id": "5f1ced13-b95c-4258-ac88-73623ba34894",
+    "shortname": "FP2",
+    "name": "Session 2",
+    "type": "SESSION",
+    "kind": "PRACTICE",
+    "status": "NOT-STARTED",
+    "date_start": "2026-12-01T13:20:00+0100",
+    "date_end": "2026-12-01T17:00:00+0100",
+    "category": {
+     "acronym": "MGP",
+     "name": "MotoGP"
+    }
+   }
+  ]
+ },
+ {
+  "id": "91070c61-441c-4bdb-8a1c-979196e44674",
+  "name": "SHAKEDOWN TEST",
+  "shortname": "MY1",
+  "kind": "TEST",
+  "sequence": 2,
+  "url": "SHAKEDOWN TEST",
+  "status": "NOT-STARTED",
+  "date_start": "2027-01-29T08:00:00+08:00",
+  "date_end": "2027-01-30T21:00:00+08:00",
+  "time_zone": "ASIA/KUALA_LUMPUR",
+  "country": "MY",
+  "circuit": {
+   "name": "Petronas Sepang International Circuit",
+   "country": "Malaysia",
+   "iso_code": "MY"
+  },
+  "categories": [
+   {
+    "acronym": "MGP",
+    "name": "MotoGP"
+   }
+  ],
+  "broadcasts": []
+ },
+ {
+  "id": "8ab8c4e8-5069-499c-a330-42176595b117",
+  "name": "GRAND PRIX OF THAILAND ",
+  "shortname": "THA",
+  "kind": "GP",
+  "sequence": 1,
+  "url": "Thailand",
+  "status": "NOT-STARTED",
+  "date_start": "2027-03-05T08:00:00+07:00",
+  "date_end": "2027-03-07T18:00:00+07:00",
+  "time_zone": "ASIA/BANGKOK",
+  "country": "TH",
+  "circuit": {
+   "name": "Chang International Circuit",
+   "country": "Thailand",
+   "iso_code": "TH"
+  },
+  "categories": [
+   {
+    "acronym": "MGP",
+    "name": "MotoGP"
+   },
+   {
+    "acronym": "MT2",
+    "name": "Moto2"
+   },
+   {
+    "acronym": "MT3",
+    "name": "Moto3"
+   }
+  ],
+  "broadcasts": []
+ }
+]

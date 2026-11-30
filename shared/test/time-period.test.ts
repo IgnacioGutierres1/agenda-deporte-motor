@@ -47,26 +47,27 @@ describe('period', () => {
   // Sábado 14/11/2026 12:00 ARG
   const saturday = '2026-11-14T15:00:00Z';
 
-  it('este finde desde un martes = viernes a lunes siguientes', () => {
-    expect(resolvePeriod('este-finde', tuesday)).toEqual({
-      startUtc: '2026-11-13T03:00:00Z',
-      endUtc: '2026-11-16T03:00:00Z',
+  it('esta semana va de lunes a domingo, sea cual sea el día', () => {
+    const week = { startUtc: '2026-11-09T03:00:00Z', endUtc: '2026-11-16T03:00:00Z' };
+    expect(resolvePeriod('esta-semana', tuesday)).toEqual(week);
+    expect(resolvePeriod('esta-semana', saturday)).toEqual(week);
+    // Bordes: lunes 00:00 y domingo 23:59 de Argentina.
+    expect(resolvePeriod('esta-semana', '2026-11-09T03:00:00Z')).toEqual(week);
+    expect(resolvePeriod('esta-semana', '2026-11-16T02:59:00Z')).toEqual(week);
+    expect(resolvePeriod('esta-semana', '2026-11-16T03:00:00Z').startUtc).toBe('2026-11-16T03:00:00Z');
+  });
+
+  it('la semana es la de la zona elegida', () => {
+    // Domingo 23:30 en Argentina ya es lunes en Madrid.
+    const late = '2026-11-16T02:30:00Z';
+    expect(resolvePeriod('esta-semana', late, { zone: 'Europe/Madrid' }).startUtc).toBe('2026-11-15T23:00:00Z');
+  });
+
+  it('esta semana y la próxima', () => {
+    expect(resolvePeriod('esta-y-la-proxima', tuesday)).toEqual({
+      startUtc: '2026-11-09T03:00:00Z',
+      endUtc: '2026-11-23T03:00:00Z',
     });
-  });
-
-  it('este finde desde un sábado = finde en curso', () => {
-    expect(resolvePeriod('este-finde', saturday).startUtc).toBe('2026-11-13T03:00:00Z');
-  });
-
-  it('incluir jueves adelanta el inicio', () => {
-    expect(resolvePeriod('este-finde', tuesday, { includeThursday: true }).startUtc).toBe(
-      '2026-11-12T03:00:00Z',
-    );
-  });
-
-  it('próximos 2 y 4 findes', () => {
-    expect(resolvePeriod('proximos-2-findes', tuesday).endUtc).toBe('2026-11-23T03:00:00Z');
-    expect(resolvePeriod('proximos-4-findes', tuesday).endUtc).toBe('2026-12-07T03:00:00Z');
   });
 
   it('próximo mes desde hoy', () => {
@@ -85,8 +86,10 @@ describe('period', () => {
   });
 
   it('superposición de intervalos y eventos', () => {
-    const p = resolvePeriod('este-finde', tuesday);
+    const p = resolvePeriod('esta-semana', tuesday);
     expect(overlaps(p, '2026-11-15T17:00:00Z', '2026-11-15T19:00:00Z')).toBe(true);
+    // Un test del martes también es de esta semana.
+    expect(overlaps(p, '2026-11-10T09:00:00Z', '2026-11-10T12:00:00Z')).toBe(true);
     expect(overlaps(p, '2026-11-16T03:00:00Z', '2026-11-16T04:00:00Z')).toBe(false);
     expect(eventInPeriod(p, '2026-11-12', '2026-11-13', 'Asia/Qatar')).toBe(true);
     expect(eventInPeriod(p, '2026-11-20', '2026-11-22', 'Asia/Qatar')).toBe(false);

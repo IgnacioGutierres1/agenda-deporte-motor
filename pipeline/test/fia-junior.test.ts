@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Series } from '@dm/shared';
-import { createFiaJuniorAdapter, fiaJuniorAdapter } from '../src/adapters/fia-junior.ts';
+import { createFiaJuniorAdapter, fiaJuniorAdapter, juniorTests } from '../src/adapters/fia-junior.ts';
 import {
   classificationKey,
   classificationsBySession,
@@ -179,6 +179,42 @@ describe('lector F2/F3 (fiaformula2.com / fiaformula3.com)', () => {
       ['carrera', 'Carrera principal 2'],
     ]);
     expect(new Set(sessions.map((s) => s.id)).size).toBe(6);
+  });
+
+  it('lee los test del texto del calendario y publica solo los que faltan correr (sin horarios)', async () => {
+    const text =
+      'Follow along all year.\n\n__2026 Testing calendar:__\n- 17-18-19 February: Circuit de Barcelona-Catalunya, Barcelona\n' +
+      '- 20 May: Jerez, Spain\n- A confirmar: Monza, Italy\n- 9-10 December: Yas Marina Circuit, Abu Dhabi\n\n- 1 January: No es un test';
+    // El texto va como string JSON dentro del payload RSC (que a su vez es un string JSON).
+    const payload = `1:["$","div",null,{"text":${JSON.stringify(text)},"downgradeHeadings":true}]`;
+    const push = `<script>self.__next_f.push([1,${JSON.stringify(payload)}])</script>`;
+    expect(juniorTests(push, 2026)).toEqual([
+      { dateStart: '2026-02-17', dateEnd: '2026-02-19', place: 'Circuit de Barcelona-Catalunya, Barcelona' },
+      { dateStart: '2026-05-20', dateEnd: '2026-05-20', place: 'Jerez, Spain' },
+      { dateStart: '2026-12-09', dateEnd: '2026-12-10', place: 'Yas Marina Circuit, Abu Dhabi' },
+    ]);
+    expect(juniorTests(push, 2027)).toEqual([]);
+    expect(juniorTests('<html></html>', 2026)).toEqual([]);
+
+    const routes = f2Routes();
+    const calendar = `${F2}/en/racing/2026`;
+    const http = fakeHttp({ ...routes, [calendar]: `${routes[calendar as keyof typeof routes]}${push}` });
+    const { events, sessions } = await fiaJuniorAdapter.schedule(f2, ctxWith(http));
+    const tests = events.filter((e) => e.kind === 'test');
+    expect(tests).toHaveLength(1);
+    // Mismo circuito, país y zona que la ronda de Yas Marina (así comparten la ficha del circuito).
+    const yas = events.find((e) => e.round === 14)!;
+    expect(tests[0]).toMatchObject({
+      name: 'Test — Yas Marina Circuit',
+      circuit: yas.circuit,
+      country: yas.country,
+      tz: 'Asia/Dubai',
+      dateStart: '2026-12-09',
+      dateEnd: '2026-12-10',
+      sessionsStatus: 'pending',
+    });
+    expect(tests[0]!.round).toBeUndefined();
+    expect(sessions.some((s) => s.eventId === tests[0]!.id)).toBe(false);
   });
 
   it('rechaza series desconocidas', async () => {

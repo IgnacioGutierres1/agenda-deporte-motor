@@ -1,18 +1,49 @@
 import { describe, expect, it } from 'vitest';
-import { agendaPeriod, dayStrip, nextEventOf, pastEventsOf } from '../src/lib/agenda.ts';
+import { agendaPeriod, dayStrip, groupByEvent, nextEventOf, pastEventsOf, WEEK } from '../src/lib/agenda.ts';
+import { racingThisWeek } from '../src/lib/onboarding.ts';
+import type { GridItem } from '../src/lib/grid.ts';
 import { NOW, scheduleFixture } from './helpers.ts';
 
 const AR = 'America/Argentina/Buenos_Aires';
 
 describe('agenda', () => {
-  it('franja: Finde primero, luego días con Ayer/Hoy/Mañana', () => {
+  it('franja: Semana primero, luego días con Ayer/Hoy/Mañana', () => {
     const strip = dayStrip(NOW, AR, 2, 2);
-    expect(strip.map((d) => d.label)).toEqual(['Finde', 'jue, 12 nov', 'Ayer', 'Hoy', 'Mañana', 'lun, 16 nov']);
+    expect(strip.map((d) => d.label)).toEqual(['Semana', 'jue, 12 nov', 'Ayer', 'Hoy', 'Mañana', 'lun, 16 nov']);
     expect(strip[3]!.value).toBe('2026-11-14');
   });
 
   it('un día es de 00:00 a 24:00 en la zona elegida', () => {
     expect(agendaPeriod('2026-11-14', NOW, AR)).toEqual({ startUtc: '2026-11-14T03:00:00Z', endUtc: '2026-11-15T03:00:00Z' });
+  });
+
+  it('la semana va de lunes a domingo: entran los test y las carreras de días hábiles', () => {
+    expect(agendaPeriod(WEEK, NOW, AR)).toEqual({ startUtc: '2026-11-09T03:00:00Z', endUtc: '2026-11-16T03:00:00Z' });
+    // Un lunes muestra la semana que empieza (con el test de MotoGP del martes 1/12).
+    expect(agendaPeriod(WEEK, '2026-11-30T16:00:00Z', AR)).toEqual({ startUtc: '2026-11-30T03:00:00Z', endUtc: '2026-12-07T03:00:00Z' });
+  });
+
+  it('por evento: lo ya corrido en la semana va después de lo que falta', () => {
+    const series = scheduleFixture().series[0]!;
+    const item = (eventId: string, startUtc: string, state: { finished?: boolean; live?: boolean } = {}): GridItem =>
+      ({ session: { id: `${eventId}-${startUtc}`, eventId, startUtc }, event: { id: eventId }, series, live: !!state.live, finished: !!state.finished }) as GridItem;
+    const cards = groupByEvent([
+      item('test-martes', '2026-12-01T09:00:00Z', { finished: true }),
+      item('carrera', '2026-12-04T09:00:00Z', { finished: true }),
+      item('carrera', '2026-12-06T13:00:00Z'),
+      item('en-vivo', '2026-12-05T13:00:00Z', { live: true }),
+    ]);
+    expect(cards.map((c) => c.key)).toEqual(['en-vivo', 'carrera', 'test-martes']);
+  });
+
+  it('"corre esta semana" cuenta los días hábiles, pero no los test', () => {
+    const base = { tz: 'Europe/Madrid', dateStart: '2026-11-11', dateEnd: '2026-11-11' };
+    const events = [
+      { ...base, seriesId: 'miercoles' },
+      { ...base, seriesId: 'solo-test', kind: 'test' as const },
+      { ...base, seriesId: 'semana-que-viene', dateStart: '2026-11-17', dateEnd: '2026-11-18' },
+    ];
+    expect([...racingThisWeek(events, NOW, AR)]).toEqual(['miercoles']);
   });
 
   it('próximo evento y eventos disputados de una categoría', () => {

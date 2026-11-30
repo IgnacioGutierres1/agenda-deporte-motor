@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { createPinia, setActivePinia } from 'pinia';
 import {
-  WEEKEND,
+  WEEK,
   emptyDayText,
   groupSessionsByDay,
   isLateNight,
@@ -19,7 +19,7 @@ import { NOW, scheduleFixture } from './helpers.ts';
 const AR = 'America/Argentina/Buenos_Aires';
 const all = () => true;
 
-describe('días dentro de una tarjeta (vista Finde)', () => {
+describe('días dentro de una tarjeta (vista Semana)', () => {
   it('agrupa por día local con subtítulos "Viernes 13"', () => {
     const items = sessionsInPeriod(
       scheduleFixture(),
@@ -64,7 +64,7 @@ describe('estado vacío de un día', () => {
     expect(emptyDayText('2026-11-13', today, AR)).toBe('Mañana no hay sesiones');
     expect(emptyDayText('2026-11-11', today, AR)).toBe('Ayer no hay sesiones');
     expect(emptyDayText('2026-11-16', today, AR)).toBe('No hay sesiones el lunes 16');
-    expect(emptyDayText(WEEKEND, today, AR)).toBe('Este fin de semana no hay sesiones');
+    expect(emptyDayText(WEEK, today, AR)).toBe('Esta semana no hay sesiones');
   });
 
   it('día relativo para la próxima sesión', () => {
@@ -86,10 +86,12 @@ describe('estado vacío de un día', () => {
     expect(nextSessionFrom(null, NOW, all)).toBeNull();
   });
 
-  it('título de los eventos sin horarios: "Este fin de semana" solo dentro del finde', () => {
+  it('título de los eventos sin horarios: "Esta semana" de lunes a domingo', () => {
     const jueves = '2026-11-12T15:00:00Z';
-    expect(pendingTitle(WEEKEND, jueves, AR)).toBe('Este fin de semana, horarios a confirmar');
-    expect(pendingTitle('2026-11-14', jueves, AR)).toBe('Este fin de semana, horarios a confirmar');
+    expect(pendingTitle(WEEK, jueves, AR)).toBe('Esta semana, horarios a confirmar');
+    expect(pendingTitle('2026-11-10', jueves, AR)).toBe('Esta semana, horarios a confirmar');
+    expect(pendingTitle('2026-11-14', jueves, AR)).toBe('Esta semana, horarios a confirmar');
+    expect(pendingTitle('2026-11-16', jueves, AR)).toBe('Horarios a confirmar');
     expect(pendingTitle('2026-11-20', jueves, AR)).toBe('Horarios a confirmar');
   });
 });

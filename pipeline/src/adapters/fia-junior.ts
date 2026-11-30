@@ -7,15 +7,18 @@
  * de semana que publica formula1.com (ver f1-timetable.ts). Si ninguno lo publica, la ronda queda "pending".
  *
  * - Calendario: https://www.fiaformula2.com/en/racing/{season} (tarjetas "ROUND n" con link a cada ronda).
+ * - Test: la misma página del calendario los lista como texto ("2026 Testing calendar": "9-10 December: Yas Marina
+ *   Circuit, Abu Dhabi"), solo con las fechas y casi siempre entre semana.
  * - Cronograma: https://www.fiaformula2.com/en/racing/{season}/{slug}; payload RSC `race.meetingSessions[]`.
  * - Resultados: la misma página embebe los resultados de la ÚLTIMA sesión con resultados (`meetingSessions[].results`);
  *   las demás sesiones (práctica, clasificación, sprint) se leen de los PDF de clasificación que publica la FIA en
  *   su tablero de documentos (ver fia-documents.ts).
  * - Campeonato: https://www.fiaformula2.com/en/standings/{season}/drivers y …/teams (payload RSC `standings[]`).
  */
-import type { EventResultsFile, Series, SessionResult, StandingsRow, StandingsTable } from '@dm/shared';
+import type { EventResultsFile, MotorEvent, Series, SessionResult, StandingsRow, StandingsTable } from '@dm/shared';
 import { HttpError } from '../core/http.ts';
 import type { Adapter, AdapterContext, ResultsChunk, ScheduleChunk } from '../core/types.ts';
+import { countryCode, countryName, guessTimeZone, isoDate, monthNumber, normalizeKey } from '../generic/places.ts';
 import {
   buildMeeting,
   calendarSlugs,
@@ -170,6 +173,63 @@ async function loadRound(series: Series, ctx: AdapterContext, slug: string, roun
   return parseJuniorRoundPage(html, slug, round, url, series, ctx, timetable);
 }
 
+/** Un test de la lista "Testing calendar" de la página del calendario (solo fechas y lugar). */
+export interface JuniorTest {
+  dateStart: string;
+  dateEnd: string;
+  /** "Yas Marina Circuit, Abu Dhabi", "Jerez, Spain". */
+  place: string;
+}
+
+/**
+ * Test de la temporada según el texto de la página del calendario: "__2026 Testing calendar:__" y un renglón por test
+ * ("- 17-18-19 February: Circuit de Barcelona-Catalunya, Barcelona"). Un renglón con otro formato se omite.
+ */
+export function juniorTests(html: string, season: number): JuniorTest[] {
+  const rsc = decodeRscPayload(html);
+  const heading = rsc.match(new RegExp(`__\\s*${season}\\s+testing\\s+calendar\\s*:?\\s*__`, 'i'));
+  if (!heading) return [];
+  // El texto es un string JSON dentro del payload: termina en la primera comilla y los saltos vienen como "\n".
+  const text = rsc.slice(heading.index! + heading[0].length).split('"')[0]!.replace(/\\n/g, '\n');
+  const out: JuniorTest[] = [];
+  // La lista termina en el primer renglón que no es un ítem (una línea en blanco también la corta).
+  for (const line of text.trimStart().split('\n').map((l) => l.trim())) {
+    if (!line.startsWith('-')) break;
+    const m = line.match(/^-\s*(\d{1,2})(?:\s*[-–/,&]\s*(\d{1,2}))*\s+([A-Za-z]+)\s*:\s*(.+)$/);
+    const month = m ? monthNumber(m[3]!) : null;
+    if (!m || !month) continue;
+    const dateStart = isoDate(season, month, Number(m[1]));
+    const dateEnd = isoDate(season, month, Number(m[2] ?? m[1]));
+    if (dateStart && dateEnd && dateEnd >= dateStart) out.push({ dateStart, dateEnd, place: m[4]!.trim() });
+  }
+  return out;
+}
+
+/**
+ * Evento de un test. Si el lugar es el de una ronda de la temporada ("Barcelona", "Yas Marina Circuit") usa su
+ * circuito, país y zona; si no (Jerez), lo que dice el renglón.
+ */
+function testEvent(series: Series, ctx: AdapterContext, test: JuniorTest, rounds: MotorEvent[], url: string): MotorEvent {
+  const [place = test.place, ...rest] = test.place.split(',').map((p) => p.trim());
+  const key = normalizeKey(place);
+  const round = rounds.find((e) => [e.circuit, e.name].some((t) => normalizeKey(t).includes(key)));
+  const country = rest.at(-1) && countryCode(rest.at(-1)!) ? countryName(rest.at(-1)!) : '';
+  return ctx.build.event({
+    series,
+    season: ctx.season,
+    key: `test-${test.dateStart}`,
+    name: `Test — ${place}`,
+    kind: 'test',
+    circuit: round?.circuit ?? place,
+    country: round?.country ?? country,
+    tz: round?.tz ?? guessTimeZone(country, test.place) ?? 'UTC',
+    dateStart: test.dateStart,
+    dateEnd: test.dateEnd,
+    sessionsStatus: 'pending',
+    source: htmlSource(url, `${juniorSite(series).label} — calendario de test ${ctx.season}`, ctx),
+  });
+}
+
 interface FomStanding {
   displayPosition?: string;
   position?: string;
@@ -237,6 +297,11 @@ export function createFiaJuniorAdapter(deps: FiaJuniorDeps = {}): Adapter {
         if (r.event.sessionsStatus === 'pending') ctx.log.info(`${r.event.name}: horarios a confirmar (TBC)`);
         else if (r.fromTimetable) ctx.log.info(`${r.event.name}: horarios del cronograma oficial del fin de semana (formula1.com)`);
       }
+      // Los test no tienen horarios ni resultados publicados: uno ya corrido no aporta nada.
+      const today = isoNow(ctx.now).slice(0, 10);
+      const tests = juniorTests(html, ctx.season).filter((t) => t.dateEnd >= today);
+      chunk.events.push(...tests.map((t) => testEvent(series, ctx, t, rounds.map((r) => r.event), calUrl)));
+      if (tests.length > 0) ctx.log.info(`${tests.length} test por delante (solo fechas)`);
       chunk.events.sort((a, b) => a.dateStart.localeCompare(b.dateStart));
       return chunk;
     },

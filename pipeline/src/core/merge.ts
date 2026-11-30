@@ -47,7 +47,8 @@ const listNames = (names: string[]) => (names.length <= 1 ? (names[0] ?? '') : `
 /**
  * Cobertura de cronogramas de una serie leída bien: de las fechas dentro del horizonte (el mismo que usa el flujo
  * genérico para buscar cronogramas: desde ayer hasta horizonDays días adelante), cuántas tienen sesiones. Si falta
- * alguno, el motivo legible ("todavía no publicó" o "no se pudo leer", según lo informe el lector).
+ * alguno, el motivo legible ("todavía no publicó" o "no se pudo leer", según lo informe el lector). Un test sin
+ * horarios no cuenta como faltante: casi nunca se publican.
  * null si no hay fechas en el horizonte.
  */
 export function timetableCoverage(
@@ -59,9 +60,9 @@ export function timetableCoverage(
   if (!/^\d{4}-\d{2}-\d{2}$/.test(today)) return null;
   const from = shiftDay(today, -1);
   const to = shiftDay(today, horizonDays);
-  const due = chunk.events.filter((e) => e.dateEnd >= from && e.dateStart <= to);
-  if (due.length === 0) return null;
   const withSessions = new Set(chunk.sessions.map((x) => x.eventId));
+  const due = chunk.events.filter((e) => e.dateEnd >= from && e.dateStart <= to && (e.kind !== 'test' || withSessions.has(e.id)));
+  if (due.length === 0) return null;
   const missing = due.filter((e) => !withSessions.has(e.id));
   const timetables = { found: due.length - missing.length, due: due.length };
   if (missing.length === 0) return { timetables };

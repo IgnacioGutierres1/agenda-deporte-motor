@@ -59,7 +59,7 @@ import { buildDaySummary, summaryResultsToLoad, type SummaryRow } from '../lib/d
 const COMPACT_ROWS = 3;
 
 /**
- * "Lo que pasó": las sesiones ya terminadas del día (o del finde) con su resultado en una línea. Primero carreras
+ * "Lo que pasó": las sesiones ya terminadas del día (o de la semana) con su resultado en una línea. Primero carreras
  * y clasificaciones; las prácticas, a pedido. Cada renglón lleva al resultado completo.
  * Mientras quedan sesiones por correr (compact), muestra solo lo último para no tapar lo que viene.
  */
@@ -70,7 +70,7 @@ export default defineComponent({
     /** Sesiones del período (ya filtradas y ordenadas por hora). */
     items: { type: Array as PropType<GridItem[]>, required: true },
     title: { type: String, required: true },
-    /** Mostrar el día además de la hora (vista "Finde"). */
+    /** Mostrar el día además de la hora (vista "Semana"). */
     showDay: { type: Boolean, default: false },
     /** Día elegido (YYYY-MM-DD): una sesión que empezó el día anterior muestra también su día. */
     date: { type: String, default: '' },

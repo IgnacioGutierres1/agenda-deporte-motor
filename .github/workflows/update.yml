@@ -1,14 +1,13 @@
 # Actualiza los horarios, resultados y campeonatos y publica la app en GitHub Pages.
-#  - Todos los días a las 06:00 ARG.
-#  - Cada 3 horas de jueves a lunes (horarios de último momento y resultados).
+#  - Cada 3 horas, todos los días (horarios de último momento y resultados): también hay actividad de lunes a
+#    miércoles (test, Indy 500, Le Mans, Baja 1000…).
 #  - Descubrimiento de competencias nuevas: los lunes.
 #  - A mano (botón "Forzar actualización" de la app o pestaña Actions) y en cada push a main.
 name: Actualizar y publicar
 
 on:
   schedule:
-    - cron: '0 9 * * *'
-    - cron: '0 */3 * * 0,1,4,5,6'
+    - cron: '0 */3 * * *'
     - cron: '30 8 * * 1'
   workflow_dispatch:
     inputs:

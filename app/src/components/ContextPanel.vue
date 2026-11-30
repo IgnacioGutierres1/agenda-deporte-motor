@@ -21,8 +21,13 @@
 
     <p v-if="loadingSomething" class="small dim">Cargando datos oficiales…</p>
 
+    <!-- Un test no reparte puntos: ni tabla ni cuentas del campeonato -->
+    <section v-if="isTest" class="card" data-test="ctx-no-points">
+      <p class="ctx-strong ctx-no-points">Es un test: no da puntos para el campeonato.</p>
+    </section>
+
     <!-- Qué se juega -->
-    <section v-if="mainTable || round" class="card flush">
+    <section v-else-if="mainTable || round" class="card flush">
       <h3 class="card-title">Qué se juega</h3>
       <div class="ctx-pad">
         <p v-if="round" class="ctx-strong" :class="{ 'accent-text': round.after.length <= 1 }">
@@ -166,7 +171,7 @@
     <section v-if="doneHere.length || previous" class="card flush">
       <h3 class="card-title">Ya pasó</h3>
       <template v-if="doneHere.length">
-        <p class="ctx-subtitle small dim">{{ rally ? 'En este rally' : 'Este fin de semana' }}</p>
+        <p class="ctx-subtitle small dim">{{ rally ? 'En este rally' : isTest ? 'En este test' : 'En este evento' }}</p>
         <ul class="list-card inset">
           <li v-for="h in doneHere" :key="`${h.sessionId}-${h.class ?? ''}`">
             <RouterLink :to="{ query: { ...$route.query, tab: 'resultados', session: h.sessionId } }" class="list-row">
@@ -398,7 +403,10 @@ export default defineComponent({
     timing(): StandingsTiming {
       return this.standings ? standingsTiming(this.standings.updatedAt, this.event, this.eventSessions) : 'before';
     },
-    /** Rally o rally raid: cambian algunos textos ("el rally" en lugar de "la carrera" o "el fin de semana"). */
+    isTest(): boolean {
+      return this.event.kind === 'test';
+    },
+    /** Rally o rally raid: cambian algunos textos ("el rally" en lugar de "la carrera" o "el evento"). */
     rally(): boolean {
       return isRallyEvent(this.event, this.eventSessions, this.series.group);
     },
@@ -589,6 +597,10 @@ export default defineComponent({
 
 .ctx-pad p {
   margin: 0 0 0.25rem;
+}
+
+.ctx-no-points {
+  margin: 0;
 }
 
 .ctx-strong {

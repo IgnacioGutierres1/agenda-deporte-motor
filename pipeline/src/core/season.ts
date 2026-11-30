@@ -38,15 +38,19 @@ export function seriesForSeason(series: Series, season: number): Series {
 
 const isoDay = (d: Date) => d.toISOString().slice(0, 10);
 
-/** true si la temporada leída ya terminó: tiene eventos y ninguno termina hoy o después. */
-export function seasonOver(events: Pick<MotorEvent, 'dateEnd'>[], today: string): boolean {
-  return events.length > 0 && events.every((e) => e.dateEnd < today);
+/** Fechas del campeonato: los test no cuentan para saber cuándo termina la temporada (hay después de la última). */
+const isRound = (e: Pick<MotorEvent, 'kind'>) => e.kind !== 'test';
+
+/** true si la temporada leída ya terminó: tiene fechas (sin contar los test) y ninguna termina hoy o después. */
+export function seasonOver(events: Pick<MotorEvent, 'dateEnd' | 'kind'>[], today: string): boolean {
+  const rounds = events.filter(isRound);
+  return rounds.length > 0 && rounds.every((e) => e.dateEnd < today);
 }
 
 /**
  * Se queda con lo de la temporada siguiente que es de verdad nuevo y futuro:
  * - descarta eventos que ya estaban en la temporada en curso (mismo id), que ya pasaron o que empiezan antes de
- *   que termine la temporada en curso;
+ *   que termine la temporada en curso (su última fecha, sin contar los test);
  * - si la mayoría de los eventos repiten día y mes de un evento de la temporada en curso, el sitio no tiene la
  *   temporada siguiente y el lector le puso el año pedido al calendario actual (fechas sin año): se descarta todo.
  *   (Una carrera de fin de semana no cae los mismos días dos años seguidos: el día de la semana se corre.)
@@ -58,7 +62,7 @@ export function acceptNextSeason(
   today: string,
 ): { chunk: ScheduleChunk; rejected?: string } {
   const ids = new Set(current.events.map((e) => e.id));
-  const lastEnd = current.events.reduce((max, e) => (e.dateEnd > max ? e.dateEnd : max), '');
+  const lastEnd = current.events.filter(isRound).reduce((max, e) => (e.dateEnd > max ? e.dateEnd : max), '');
   const fresh = next.events.filter((e) => !ids.has(e.id) && e.dateEnd >= today && e.dateStart > lastEnd);
   const monthDays = new Set(current.events.map((e) => `${e.dateStart.slice(5)}|${e.dateEnd.slice(5)}`));
   const copies = fresh.filter((e) => monthDays.has(`${e.dateStart.slice(5)}|${e.dateEnd.slice(5)}`)).length;

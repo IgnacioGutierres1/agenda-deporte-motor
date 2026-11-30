@@ -263,7 +263,7 @@ describe('lector WRC: calendario, superficie e itinerario', () => {
       });
       expect(s.broadcast).toEqual(['Rally.TV']);
       // Los nombres ya están en español: la normalización de la corrida no los cambia.
-      expect(normalizeSession(s)).toEqual(s);
+      expect(normalizeSession(s, undefined)).toEqual(s);
     }
     expect(validateSessions(chunk.sessions, chunk.events).issues).toEqual([]);
   });

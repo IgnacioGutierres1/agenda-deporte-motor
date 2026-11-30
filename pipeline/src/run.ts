@@ -53,7 +53,7 @@ import { runNews } from './news/index.ts';
 import { runTeamBios } from './bios/teams-run.ts';
 import { BIOS_PER_RUN, runDriverBios } from './bios/index.ts';
 import type { Adapter, AdapterContext } from './core/types.ts';
-import { validateSessions } from './validate.ts';
+import { coverSessionDays, validateSessions } from './validate.ts';
 
 export interface RunOptions {
   only?: string[];
@@ -152,7 +152,8 @@ export async function run(opts: RunOptions = {}): Promise<{ schedule: ScheduleFi
   // por los constructores de esta corrida: se le aplican los mismos nombres prolijos (no cambia ningún id).
   const groupOf = new Map(config.series.map((s) => [s.id, s]));
   merged.events = merged.events.map((e) => normalizeEvent(e, groupOf.get(e.seriesId)));
-  merged.sessions = merged.sessions.map(normalizeSession);
+  const mergedById = new Map(merged.events.map((e) => [e.id, e]));
+  merged.sessions = merged.sessions.map((s) => normalizeSession(s, mergedById.get(s.eventId)));
 
   // Resultados y campeonatos
   const attemptsFile = path.join(cacheDir, 'results-attempts.json');
@@ -184,6 +185,8 @@ export async function run(opts: RunOptions = {}): Promise<{ schedule: ScheduleFi
     });
   }
   for (const s of merged.sessions) if (withResults.has(s.id)) s.hasResults = true;
+  // Recién acá (los lectores de resultados buscan cada evento por las fechas del calendario oficial).
+  merged.events = coverSessionDays(merged.events, merged.sessions);
 
   const schedule: ScheduleFile = {
     version: 1,

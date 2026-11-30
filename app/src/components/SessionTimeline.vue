@@ -96,7 +96,7 @@ import { groupSessionsByDay, isLateNight, type SessionDayGroup } from '../lib/ag
 import { buildDaySummary, summaryResultsToLoad, type SummaryRow } from '../lib/daySummary.ts';
 
 /**
- * Agenda "Por hora": todas las sesiones del día (o del finde) en una sola lista, en orden de hora, sin importar la
+ * Agenda "Por hora": todas las sesiones del día (o de la semana) en una sola lista, en orden de hora, sin importar la
  * categoría. Cada renglón lleva el escudo y el nombre de la categoría para ubicarla de un vistazo; las terminadas,
  * su resultado en una línea (así la lista es también "lo que pasó", sin repetir las sesiones en otro bloque).
  * Usa los mismos renglones que las tarjetas por evento (estilos de EventCard).
@@ -107,7 +107,7 @@ export default defineComponent({
   props: {
     /** Sesiones ya ordenadas por hora. */
     items: { type: Array as PropType<GridItem[]>, required: true },
-    /** Separar por día con subtítulos "Viernes 13" (vista "Finde"). */
+    /** Separar por día con subtítulos "Viernes 13" (vista "Semana"). */
     showDay: { type: Boolean, default: false },
     /** Sesión a destacar con su cuenta regresiva (la próxima del período). */
     nextId: { type: String, default: '' },
@@ -142,7 +142,7 @@ export default defineComponent({
     groups(): SessionDayGroup[] {
       return groupSessionsByDay(this.visibleItems, this.timeZone);
     },
-    /** Subtítulos por día en "Finde" o si alguna sesión empezó el día anterior (cruza la medianoche). */
+    /** Subtítulos por día en "Semana" o si alguna sesión empezó el día anterior (cruza la medianoche). */
     showDayHeaders(): boolean {
       return this.showDay || this.groups.length > 1;
     },

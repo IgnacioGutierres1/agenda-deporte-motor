@@ -64,14 +64,33 @@ describe('constructores: nombres prolijos sin cambiar ids', () => {
     const s = build.session({ event, type: 'practica', name: 'Free Practice 1', startUtc: '2026-11-13T12:00:00Z', source });
     expect(s).toMatchObject({ name: 'Práctica libre 1', originalName: 'Free Practice 1' });
     expect(s.id).toBe(stableHash(event.id, 'practica', 'Free Practice 1', undefined));
-    expect(normalizeSession(s)).toEqual(s);
+    expect(normalizeSession(s, event)).toEqual(s);
     // Ya en español: sin originalName.
     const es = build.session({ event, type: 'carrera', name: 'Carrera', startUtc: '2026-11-15T15:00:00Z', source });
     expect(es.originalName).toBeUndefined();
     // Datos viejos (sin originalName, con el nombre en inglés): se traducen y el original queda guardado.
     const old: Session = { ...s, name: 'Free Practice 1' };
     delete old.originalName;
-    expect(normalizeSession(old)).toEqual(s);
+    expect(normalizeSession(old, event)).toEqual(s);
+  });
+
+  it('sesión de un test: lleva "Test" adelante, sin repetirlo, con el mismo id y el nombre de la fuente guardado', () => {
+    const test = build.event({ ...raw, key: 'valencia-test', name: 'Valencia Test', round: undefined });
+    expect(test.kind).toBe('test');
+    const mk = (name: string) => build.session({ event: test, type: 'practica', name, startUtc: '2026-12-01T09:00:00Z', source });
+    const s = mk('Session 1');
+    expect(s).toMatchObject({ name: 'Test · Sesión 1', originalName: 'Session 1', id: stableHash(test.id, 'practica', 'Session 1', undefined) });
+    // Idempotente en las corridas siguientes.
+    expect(normalizeSession(s, test)).toEqual(s);
+    expect(mk('Día 2')).toMatchObject({ name: 'Test · Día 2', originalName: 'Día 2' });
+    expect(normalizeSession(mk('Día 2'), test)).toEqual(mk('Día 2'));
+    expect(mk('Morning Session').name).toBe('Test · Sesión de la mañana');
+    expect(mk('Official Test Gr.2 (2)').name).toBe('Test oficial Gr.2 (2)');
+  });
+
+  it('el Roar de IMSA es un test', () => {
+    const imsa = mkSeries('imsa', 'usa');
+    expect(build.event({ ...raw, series: imsa, key: 'roar', name: 'Roar Before The Rolex 24', round: undefined }).kind).toBe('test');
   });
 
   it('resultados: la sesión se reconoce por el nombre original o por el traducido', () => {

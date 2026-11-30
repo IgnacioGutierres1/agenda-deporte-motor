@@ -4,7 +4,17 @@
  * líderes actuales del TC y del TC2000 sacados de las tablas publicadas (no de nombres fijos).
  * Lógica pura, sin Vue ni Pinia.
  */
-import { driverId, isDriverTable, isSingleDriverName, type Driver, type Series, type StandingsFile } from '@dm/shared';
+import {
+  driverId,
+  eventInPeriod,
+  isDriverTable,
+  isSingleDriverName,
+  resolvePeriod,
+  type Driver,
+  type MotorEvent,
+  type Series,
+  type StandingsFile,
+} from '@dm/shared';
 import { driverSeriesIds } from './teams.ts';
 import { MAJOR_SERIES } from './search.ts';
 
@@ -51,8 +61,8 @@ export interface StarterInput {
   standings: Record<string, StandingsFile | undefined>;
   /** Índice de pilotos, si ya se descargó (para confirmar ids, nombres y categorías). */
   drivers?: Map<string, Driver> | null;
-  /** Categorías que corren este finde (se avisa en el motivo). */
-  racingThisWeekend?: Iterable<string>;
+  /** Categorías que corren esta semana (se avisa en el motivo). */
+  racingThisWeek?: Iterable<string>;
 }
 
 /** "Agustín CANAPINO" -> "Agustín Canapino" (las tablas suelen traer el apellido en mayúsculas). */
@@ -99,6 +109,16 @@ export function estimateText(count: number, days = 7): string {
   return count === 1 ? `1 aviso en los próximos ${days} días.` : `Unos ${count} avisos en los próximos ${days} días.`;
 }
 
+/** Categorías con una fecha esta semana (lunes a domingo). Los test no cuentan: no "corren". */
+export function racingThisWeek(
+  events: ReadonlyArray<Pick<MotorEvent, 'seriesId' | 'dateStart' | 'dateEnd' | 'tz' | 'kind'>>,
+  nowIso: string,
+  zone: string,
+): Set<string> {
+  const week = resolvePeriod('esta-semana', nowIso, { zone });
+  return new Set(events.filter((e) => e.kind !== 'test' && eventInPeriod(week, e.dateStart, e.dateEnd, e.tz)).map((e) => e.seriesId));
+}
+
 /** Cantidad de cosas seguidas (categorías, pilotos y equipos). */
 export function followCount(s: { followedSeries: unknown[]; followedDrivers: unknown[]; followedTeams: unknown[] }): number {
   return s.followedSeries.length + s.followedDrivers.length + s.followedTeams.length;
@@ -106,7 +126,7 @@ export function followCount(s: { followedSeries: unknown[]; followedDrivers: unk
 
 export function starterPack(input: StarterInput): StarterItem[] {
   const byId = new Map(input.series.filter((s) => s.enabled).map((s) => [s.id, s]));
-  const racing = new Set(input.racingThisWeekend ?? []);
+  const racing = new Set(input.racingThisWeek ?? []);
   const short = (id: string) => byId.get(id)?.shortName ?? id;
   const out: StarterItem[] = [];
 
@@ -117,7 +137,7 @@ export function starterPack(input: StarterInput): StarterItem[] {
       kind: 'series',
       id: s.id,
       title: s.name,
-      reason: racing.has(s.id) ? `${reason} · corre este finde` : reason,
+      reason: racing.has(s.id) ? `${reason} · corre esta semana` : reason,
       seriesId: s.id,
       seriesIds: [s.id],
     });

@@ -1,5 +1,5 @@
 import { DateTime } from 'luxon';
-import type { MotorEvent, Session } from '@dm/shared';
+import { localDate, type MotorEvent, type Session } from '@dm/shared';
 
 /**
  * Duración máxima admitida: el tiempo límite de la Baja 1000 (40 h desde la largada, que es el cierre oficial de la
@@ -14,8 +14,19 @@ export interface ValidationIssue {
 }
 
 /**
+ * Primer día en que un evento puede tener sesiones: el lunes de su semana o, si empieza un lunes, la víspera (margen
+ * por husos horarios). Muchos calendarios solo dicen el fin de semana y el cronograma trae actividad desde antes
+ * (prácticas, clasificación o test de martes a jueves). Nunca llega al fin de semana anterior, para que un
+ * cronograma viejo no se tome por el de este evento.
+ */
+export function firstSessionDay(event: Pick<MotorEvent, 'dateStart' | 'tz'>): DateTime {
+  const start = DateTime.fromISO(event.dateStart, { zone: event.tz }).startOf('day');
+  return DateTime.min(start.minus({ days: 1 }), start.startOf('week'));
+}
+
+/**
  * Controles básicos que aplican a todas las fuentes:
- * - la sesión cae dentro de las fechas del evento (con 1 día de margen por husos horarios),
+ * - la sesión cae en la semana del evento, hasta 1 día después de su última fecha (husos horarios, postergaciones),
  * - fin posterior al inicio y duración razonable.
  */
 export function validateSession(session: Session, event: MotorEvent | undefined): string | null {
@@ -24,7 +35,7 @@ export function validateSession(session: Session, event: MotorEvent | undefined)
   const minutes = DateTime.fromISO(session.endUtc).diff(DateTime.fromISO(session.startUtc), 'minutes').minutes;
   if (minutes < MIN_MINUTES || minutes > MAX_MINUTES) return `Duración fuera de rango (${Math.round(minutes)} min)`;
 
-  const from = DateTime.fromISO(event.dateStart, { zone: event.tz }).startOf('day').minus({ days: 1 });
+  const from = firstSessionDay(event);
   const to = DateTime.fromISO(event.dateEnd, { zone: event.tz }).endOf('day').plus({ days: 1 });
   const start = DateTime.fromISO(session.startUtc);
   if (start < from || start > to) {
@@ -54,6 +65,22 @@ export function validateSessions(
     }
   }
   return { valid, issues };
+}
+
+/**
+ * Fechas de cada evento ampliadas a los días en que de verdad tiene sesiones: si el calendario dice "viernes a
+ * domingo" y el cronograma arranca el miércoles, el evento empieza el miércoles. Nunca se achican.
+ */
+export function coverSessionDays(events: MotorEvent[], sessions: Pick<Session, 'eventId' | 'startUtc'>[]): MotorEvent[] {
+  const starts = new Map<string, string[]>();
+  for (const s of sessions) starts.set(s.eventId, [...(starts.get(s.eventId) ?? []), s.startUtc]);
+  return events.map((e) => {
+    const days = (starts.get(e.id) ?? []).map((iso) => localDate(iso, e.tz)).sort();
+    const first = days[0];
+    const last = days.at(-1);
+    if (!first || !last || (first >= e.dateStart && last <= e.dateEnd)) return e;
+    return { ...e, dateStart: first < e.dateStart ? first : e.dateStart, dateEnd: last > e.dateEnd ? last : e.dateEnd };
+  });
 }
 
 /** Normaliza texto para comparaciones literales (espacios, mayúsculas, acentos, guiones). */

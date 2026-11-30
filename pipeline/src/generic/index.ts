@@ -16,6 +16,7 @@ import {
   type Series,
   type Session,
   type SessionResult,
+  type SessionType,
   type Source,
   type StandingsFile,
 } from '@dm/shared';
@@ -278,6 +279,12 @@ export function eventKeys(entries: CalendarEntry[]): string[] {
   return keys.map((k, i) => (keys.indexOf(k) !== i || keys.lastIndexOf(k) !== i ? `${k}|${entries[i]!.dateEnd}` : k));
 }
 
+/** Tipo de sesión; en un test, las tandas sin un nombre conocido ("Session 1", "Official Test Gr.2") son prácticas. */
+function sessionTypeFor(event: Pick<MotorEvent, 'kind'>, name: string): SessionType {
+  const type = classifySession(name);
+  return event.kind === 'test' && type === 'otro' ? 'practica' : type;
+}
+
 export function createGenericAdapter(deps: GenericDeps = {}): Adapter {
   return {
     name: 'generic',
@@ -390,7 +397,7 @@ export function createGenericAdapter(deps: GenericDeps = {}): Adapter {
             sessions.push(
               ctx.build.session({
                 event,
-                type: classifySession(s.name),
+                type: sessionTypeFor(event, s.name),
                 name: s.name,
                 startUtc: s.startUtc,
                 ...(s.endUtc ? { endUtc: s.endUtc } : {}),
@@ -622,6 +629,8 @@ async function genericResults(
         const entry = byEventId.get(eventId);
         const event = req.events.find((e) => e.id === eventId);
         if (!entry || !event) continue;
+        // Los tiempos de un test solo se leen directo: no valen el cupo diario de IA.
+        if (event.kind === 'test') continue;
         const doc = await locateResults(series, entry, ctx);
         if (!doc) continue;
         docs++;

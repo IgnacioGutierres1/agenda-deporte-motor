@@ -66,7 +66,7 @@ describe('canales de transmisión ("dónde verlo")', () => {
 
   it('hoja de sesión: canales como enlaces, con la aclaración de "canal habitual" cuando no lo informa la fuente', () => {
     const store = useScheduleStore();
-    store.setPreset('proximos-4-findes');
+    store.setPreset('esta-y-la-proxima');
     const habitual = store.items.find((i) => i.session.id === 'b1b2c3d4e5f60002')!; // MotoGP · Carrera (ESPN, Disney+)
     const wrapper = mount(SessionSheet, {
       props: { item: habitual, timeZone: AR, now: NOW, inline: true },

@@ -6,16 +6,17 @@
  *  2. Líderes del campeonato de las categorías seguidas.
  *  3. Categorías del mismo grupo que las seguidas (las principales y argentinas primero, después
  *     las que corren antes).
- *  4. Categorías que corren este finde (también las principales y argentinas primero: si corre el TC,
+ *  4. Categorías que corren esta semana, sin contar los test (también las principales y argentinas primero: si corre el TC,
  *     va antes que Asian Le Mans o Super Taikyu).
  *  5. Circuitos de la próxima fecha de una categoría seguida donde también corre otra.
  * Lógica pura, sin Vue ni Pinia.
  */
-import { eventInPeriod, isDriverTable, resolvePeriod, type Driver, type MotorEvent, type ScheduleFile, type Series, type Team } from '@dm/shared';
+import { isDriverTable, type Driver, type MotorEvent, type ScheduleFile, type Series, type Team } from '@dm/shared';
 import { circuitId, circuitKey } from './circuits.ts';
 import { formatDateRange } from './format.ts';
 import { seriesSort } from './grid.ts';
 import { todayIn } from './agenda.ts';
+import { racingThisWeek } from './onboarding.ts';
 import { seriesRelevanceSort, seriesTier, type SearchContext } from './search.ts';
 
 export type RecommendationKind = 'series' | 'driver' | 'team' | 'circuit';
@@ -49,7 +50,7 @@ export interface RecommendInput {
   limit?: number;
 }
 
-const CAPS = { team: 3, teamDrivers: 4, perTeam: 2, leader: 2, group: 3, weekend: 3, circuit: 2 };
+const CAPS = { team: 3, teamDrivers: 4, perTeam: 2, leader: 2, group: 3, week: 3, circuit: 2 };
 
 export function recommend(input: RecommendInput): Recommendation[] {
   const { schedule, now, zone } = input;
@@ -148,13 +149,12 @@ export function recommend(input: RecommendInput): Recommendation[] {
     }
   }
 
-  // 4. Categorías que corren este finde.
+  // 4. Categorías que corren esta semana.
   n = 0;
-  const weekend = resolvePeriod('este-finde', now, { zone });
-  const racing = new Set(schedule.events.filter((e) => eventInPeriod(weekend, e.dateStart, e.dateEnd, e.tz)).map((e) => e.seriesId));
+  const racing = racingThisWeek(schedule.events, now, zone);
   for (const s of schedule.series.filter((x) => racing.has(x.id) && candidate(x)).sort(byRelevance)) {
-    if (n >= CAPS.weekend) break;
-    if (add({ kind: 'series', id: s.id, title: s.name, reason: 'Corre este finde', to: `/categoria/${s.id}`, seriesId: s.id })) n++;
+    if (n >= CAPS.week) break;
+    if (add({ kind: 'series', id: s.id, title: s.name, reason: 'Corre esta semana', to: `/categoria/${s.id}`, seriesId: s.id })) n++;
   }
 
   // 5. Próxima fecha de una categoría seguida en un circuito donde también corre otra.

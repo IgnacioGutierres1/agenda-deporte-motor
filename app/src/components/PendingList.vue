@@ -30,7 +30,7 @@ export default defineComponent({
   components: { AppIcon, SeriesCrest },
   props: {
     items: { type: Array as PropType<PendingItem[]>, required: true },
-    /** Título del bloque (en la Agenda aclara que corren ese fin de semana, no a esa hora). */
+    /** Título del bloque (en la Agenda aclara que son de esta semana, no a esa hora). */
     title: { type: String, default: 'Horarios a confirmar' },
   },
   methods: {

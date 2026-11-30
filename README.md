@@ -12,15 +12,30 @@ App web instalable (PWA) en Android e iOS, con costo $0.
 
 | Sección | Qué muestra |
 |---|---|
-| **Agenda** | Franja de días (y "Finde"). **Por hora** (lo predeterminado): todas las sesiones en una sola lista, en orden de hora, con estrella en las seguidas y el filtro "Las que sigo"; cada sesión terminada muestra su resultado (podio, pole o el más rápido) y lleva directo a él; lo ya terminado se pliega mientras quedan sesiones por correr ("Ya terminaron N · Ver resultados"). **Por evento**: una tarjeta por evento, primero lo que seguís, con **Lo que pasó** arriba (las sesiones terminadas del día o del finde con su resultado). Ícono de calendario de la franja → **Calendario** del mes (`/calendario`): días con carreras marcados por categoría y, al tocar uno, sus eventos y horarios. Ícono de compartir del encabezado → **Exportar**: primero la suscripción al calendario (lo recomendado, se actualiza sola; general o por categoría seguida) y después las sesiones sueltas, solo las que todavía no se corrieron, con un botón fijo abajo **Exportar N sesiones** (`.ics` o Google Calendar). |
+| **Agenda** | Franja de días y **Semana** (de lunes a domingo, separada por día). **Por hora** (lo predeterminado): todas las sesiones en una sola lista, en orden de hora, con estrella en las seguidas y el filtro "Las que sigo"; cada sesión terminada muestra su resultado (podio, pole o el más rápido) y lleva directo a él; lo ya terminado se pliega mientras quedan sesiones por correr ("Ya terminaron N · Ver resultados"). **Por evento**: una tarjeta por evento, primero lo que seguís, con **Lo que pasó** arriba (las sesiones terminadas del día o de la semana con su resultado); los eventos sin nada por correr van al final. Ícono de calendario de la franja → **Calendario** del mes (`/calendario`): días con carreras marcados por categoría y, al tocar uno, sus eventos y horarios. Ícono de compartir del encabezado → **Exportar**: primero la suscripción al calendario (lo recomendado, se actualiza sola; general o por categoría seguida) y después las sesiones sueltas, de esta semana, esta y la próxima, el próximo mes o fechas a elección, solo las que todavía no se corrieron, con un botón fijo abajo **Exportar N sesiones** (`.ics` o Google Calendar). |
 | **Noticias** | Notas de sitios oficiales y medios especializados (RSS): Para ti / Últimas / Por categoría. Siempre se leen en el sitio original. |
 | **Categorías** | Todas las categorías (incluido el grupo Asia y Oceanía); cada una con Resumen, Calendario, Tabla de campeonato, Resultados, Plantel (pilotos, equipos, números y autos) y Noticias. |
 | **Siguiendo** | Categorías, pilotos y equipos seguidos (se guardan en el dispositivo; las categorías de pilotos y equipos seguidos también van primero en la Agenda y en "Para ti") y recomendaciones "Para vos". Ficha de piloto con país, campeonatos, inscripciones, próximas y últimas carreras. **Agregar** abre la hoja para elegir varias categorías de una vez (por grupo o todas). |
 | Bienvenida | La primera vez, en la Agenda: **Elegí qué seguís** (populares primero; de a una, un grupo entero o «Seguir todas») y después **Avisos**: de todo lo que seguís (recomendado) o solo de algunas, con la anticipación y cuántos avisos serían en la semana. A quien la saltea, los avisos se le ofrecen una vez al seguir la primera categoría. Lo mismo se cambia en Ajustes → Avisos. |
 | **Buscar** | Categorías, pilotos, equipos, circuitos, eventos y noticias; sin texto muestra "Te puede interesar". |
-| Evento → **Contexto** | "Ponerme en contexto" (desde el evento, En vivo o la hoja de cada sesión): fecha N de M, qué se juega (tabla con diferencias, fechas que quedan y, en F1, MotoGP, Moto2/3, F2/F3 e IndyCar, quién puede salir campeón), formato y clases, a quién mirar, qué ya pasó en el finde y en la fecha anterior, notas recientes y fuentes. Solo datos oficiales, sin IA. |
+| Evento → **Contexto** | "Ponerme en contexto" (desde el evento, En vivo o la hoja de cada sesión): fecha N de M, qué se juega (tabla con diferencias, fechas que quedan y, en F1, MotoGP, Moto2/3, F2/F3 e IndyCar, quién puede salir campeón), formato y clases, a quién mirar, qué ya pasó en el evento y en la fecha anterior, notas recientes y fuentes. Solo datos oficiales, sin IA. |
 | Equipo / Circuito | Ficha de equipo (categorías, posiciones, autos, pilotos, próximas carreras y notas) y de circuito (trazado dibujado con datos de OpenStreetMap o plano de Wikimedia Commons, ficha técnica, foto, extracto de Wikipedia, cómo llegar y todas las categorías que corren ahí). Lista de todos los circuitos por país en `/circuitos` (desde Categorías, el menú o Buscar). |
 | Menú ☰ | Actualizar datos, Exportar, Auditoría de fuentes y Ajustes (tema oscuro/claro, zona horaria, cuentas). |
+
+### Test y actividad de lunes a jueves
+
+- **Semana completa:** la Agenda, Exportar y "corre esta semana" van de lunes a domingo. Los datos se actualizan cada
+  3 horas todos los días.
+- **Test:** se leen del calendario oficial de F1, MotoGP, Moto2, Moto3, WEC, ELMS, IMSA (Roar), GT Open, GT World
+  Challenge Europe, Super Formula y Super Taikyu, y del texto "Testing calendar" de F2 y F3 (ahí solo hay fechas). Los
+  test de pretemporada de MotoGP que se corren este año salen del calendario de la temporada siguiente. MotoGP, Moto2 y
+  Moto3 también traen los tiempos, si la organización los publica.
+- **Cómo se ven:** cada sesión dice "Test · …" en la agenda, los avisos y los calendarios. Un test no es una fecha del
+  campeonato: no lleva número, no suma en las estadísticas y en Contexto no hay cuentas de puntos.
+- **Cronogramas:** se aceptan sesiones desde el lunes de la semana del evento, aunque el calendario solo diga el fin de
+  semana, y las fechas del evento se amplían a sus días reales.
+- **Sin cubrir:** los test que solo se anuncian en notas (p. ej. los Open Test de IndyCar o el de F1 después de Abu
+  Dhabi) no están en los calendarios que lee la app.
 
 Datos que publica el pipeline en `data/`: `schedule.json`, `status.json`, `standings/*.json`, `results/**`,
 `rosters/*.json` (listas oficiales de inscriptos), `drivers.json` (índice de pilotos armado desde tablas, resultados e inscriptos), `teams.json` (índice de equipos), `circuits.json` (ficha de cada circuito: coordenadas, datos del trazado, foto y plano, de Wikidata, Wikipedia y Wikimedia Commons), `bios/teams.json` y `bios/series.json` (historial de equipos y de cada categoría con su lista de campeones, de Wikidata, Wikipedia y Commons), `news.json` y `feeds/deporte-motor.ics`.

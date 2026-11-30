@@ -1,0 +1,86 @@
+[
+ {
+  "id": "4c8b1e69-7f36-4134-befb-90f0f4db199a",
+  "date": "2026-02-03T10:00:00+00:00",
+  "type": "FP",
+  "number": 1,
+  "status": "FINISHED",
+  "condition": {
+   "track": "Dry",
+   "air": "33º",
+   "humidity": "40%",
+   "ground": "51º",
+   "weather": "Partly-Cloudy"
+  }
+ },
+ {
+  "id": "d5711a70-356e-42ef-9431-110a904f95b5",
+  "date": "2026-02-03T13:20:00+00:00",
+  "type": "FP",
+  "number": 2,
+  "status": "FINISHED",
+  "condition": {
+   "track": "Dry",
+   "air": "33º",
+   "humidity": "40%",
+   "ground": "45º",
+   "weather": "Partly-Cloudy"
+  }
+ },
+ {
+  "id": "eb9b1b92-da6e-4409-86c2-b6e264ebdd97",
+  "date": "2026-02-04T10:00:00+00:00",
+  "type": "FP",
+  "number": 3,
+  "status": "FINISHED",
+  "condition": {
+   "track": "Dry",
+   "air": "33º",
+   "humidity": "43%",
+   "ground": "53º",
+   "weather": "Clear"
+  }
+ },
+ {
+  "id": "067d9033-2004-4d60-8c49-39889417957f",
+  "date": "2026-02-04T13:20:00+00:00",
+  "type": "FP",
+  "number": 4,
+  "status": "FINISHED",
+  "condition": {
+   "track": "Dry",
+   "air": "32º",
+   "humidity": "43%",
+   "ground": "36º",
+   "weather": "Light-Rain"
+  }
+ },
+ {
+  "id": "48d61177-1cfa-4f0a-a7a9-2a96e4246c31",
+  "date": "2026-02-05T10:00:00+00:00",
+  "type": "FP",
+  "number": 5,
+  "status": "FINISHED",
+  "condition": {
+   "track": "Dry",
+   "air": "31º",
+   "humidity": "62%",
+   "ground": "47º",
+   "weather": "Partly-Cloudy"
+  }
+ },
+ {
+  "id": "e0450747-9610-49eb-8608-71f012951a47",
+  "date": "2026-02-05T13:20:00+00:00",
+  "type": "FP",
+  "number": 6,
+  "status": "FINISHED",
+  "condition": {
+   "track": "Dry",
+   "air": "32º",
+   "humidity": "58%",
+   "ground": "53º",
+   "weather": "Partly-Cloudy"
+  }
+ }
+]

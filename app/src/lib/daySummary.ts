@@ -1,12 +1,12 @@
 /**
- * "Lo que pasó": resumen de las sesiones ya terminadas de un día (o del finde) con su resultado en una línea.
+ * "Lo que pasó": resumen de las sesiones ya terminadas de un día (o de la semana) con su resultado en una línea.
  * Lógica pura (sin Vue ni Pinia): la vista le pasa las sesiones del día y lo que ya bajó de results/.
  */
 import type { EventResultsFile, ResultRow, SessionType } from '@dm/shared';
 import type { GridItem } from './grid.ts';
 import { hasClasses } from './classes.ts';
 import { isRaceType, lapSeconds, podium, podiumLine, shortDriverName } from './podium.ts';
-import { relativeDay, WEEKEND, type AgendaDay } from './agenda.ts';
+import { relativeDay, WEEK, type AgendaDay } from './agenda.ts';
 
 /** Qué tan importante es la sesión para el resumen: carreras y clasificaciones van siempre; el resto, a pedido. */
 export type SummaryKind = 'carrera' | 'clasificacion' | 'otra';
@@ -95,8 +95,8 @@ export function buildDaySummary(items: GridItem[], results: Record<string, Resul
   return out;
 }
 
-/** "Lo que pasó hoy", "Lo que pasó ayer", "Lo que pasó este finde", "Lo que pasó el sáb 7 nov". */
+/** "Lo que pasó hoy", "Lo que pasó ayer", "Lo que pasó esta semana", "Lo que pasó el sáb 7 nov". */
 export function summaryTitle(day: AgendaDay, today: string, zone: string): string {
-  if (day === WEEKEND) return 'Lo que pasó este finde';
+  if (day === WEEK) return 'Lo que pasó esta semana';
   return `Lo que pasó ${relativeDay(day, today, zone)}`;
 }

@@ -367,7 +367,10 @@ describe('Agenda: la etapa del día', () => {
 
   it('fechas de un período en la zona del usuario', () => {
     expect(periodDates(day('2027-01-08'), AR)).toEqual(['2027-01-08']);
-    expect(periodDates(agendaPeriod('finde', '2027-01-08T15:00:00Z', AR), AR)).toEqual(['2027-01-08', '2027-01-09', '2027-01-10']);
+    // La semana entera, de lunes a domingo.
+    expect(periodDates(agendaPeriod('semana', '2027-01-08T15:00:00Z', AR), AR)).toEqual(
+      ['04', '05', '06', '07', '08', '09', '10'].map((d) => `2027-01-${d}`),
+    );
   });
 
   it('toma los eventos con itinerario que ese día no tienen sesiones con horario', () => {

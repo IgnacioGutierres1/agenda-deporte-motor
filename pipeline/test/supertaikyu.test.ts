@@ -23,10 +23,21 @@ function ctx(season = 2026): RecipeContext {
 const racesDoc = () => ({ url: RACES, kind: 'html' as const, raw: fixture('supertaikyu-race-index-2026.html'), text: '', title: '', hash: '' });
 
 describe('Super Taikyu (supertaikyu.com)', () => {
-  it('calendario: siete fechas (sin los ensayos oficiales), con circuito y duración en inglés', async () => {
+  it('test oficiales: sin número de fecha, con sus tandas (no el uso libre de pista) y fuera de los inscriptos', async () => {
+    const cal = await supertaikyu.calendar!(racesDoc(), ctx());
+    expect(cal.filter((e) => e.round === undefined).map((e) => [e.key, e.name, e.circuit, e.dateStart, e.dateEnd, e.url])).toEqual([
+      ['test-1', 'Test 1 — Motegi', 'Mobility Resort Motegi', '2026-03-01', '2026-03-01', R('t1')],
+      ['test-2', 'Test 2 — Fuji', 'Fuji Speedway', '2026-05-14', '2026-05-14', R('t2')],
+    ]);
+    expect(supertaikyuSessionName('Gr.2 公式テスト')).toBe('Official Test Gr.2');
+    expect(supertaikyuSessionName('公式テスト')).toBe('Official Test');
+    expect(supertaikyuSessionName('Gr.2 特別スポーツ走行')).toBeNull();
+  });
+
+  it('calendario: siete fechas, con circuito y duración en inglés', async () => {
     expect(supertaikyu.match('https://supertaikyu.com/race/standing.html')).toBe(true);
     expect(supertaikyu.match('https://www.supergt.net/')).toBe(false);
-    const cal = await supertaikyu.calendar!(racesDoc(), ctx());
+    const cal = (await supertaikyu.calendar!(racesDoc(), ctx())).filter((e) => e.round !== undefined);
     expect(cal.map((e) => [e.round, e.name, e.circuit, e.dateStart, e.dateEnd])).toEqual([
       [1, 'Super Taikyu Motegi', 'Mobility Resort Motegi', '2026-03-21', '2026-03-22'],
       [2, 'Suzuka 5 Hours', 'Suzuka Circuit', '2026-04-18', '2026-04-19'],

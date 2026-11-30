@@ -230,6 +230,9 @@ const SESSION_HEADS: Array<[RegExp, string | ((m: RegExpMatchArray) => string)]>
   [/^heat(?:\s+race)?/i, 'Serie'],
   [/^group/i, 'Grupo'],
   [/^session/i, 'Sesión'],
+  [/^morning\s+session/i, 'Sesión de la mañana'],
+  [/^afternoon\s+session/i, 'Sesión de la tarde'],
+  [/^official\s+test/i, 'Test oficial'],
 ];
 
 /** Lo que puede seguir a la cabeza: números, códigos ("Q1", "GT3", "A") y palabras conocidas. */
@@ -247,7 +250,8 @@ function translateTail(tail: string): string | null {
         continue;
       }
       out.push(w);
-    } else if (/^group$/i.test(w)) out.push('Grupo');
+    } else if (/^gr\.\d+$/i.test(w)) out.push(w); // "Gr.2" (Super Taikyu)
+    else if (/^group$/i.test(w)) out.push('Grupo');
     else if (/^part$/i.test(w)) out.push('Parte');
     else if (/^session$/i.test(w)) continue;
     else return null; // palabra desconocida: el segmento queda como está

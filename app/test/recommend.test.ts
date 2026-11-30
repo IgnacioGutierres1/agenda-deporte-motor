@@ -23,7 +23,7 @@ const teams: Team[] = [
 ];
 
 describe('recomendaciones', () => {
-  it('a partir de lo seguido: equipo, compañeros, líderes, mismo grupo, este finde y circuitos', () => {
+  it('a partir de lo seguido: equipo, compañeros, líderes, mismo grupo, esta semana y circuitos', () => {
     const recs = recommend({
       schedule: scheduleFixture(),
       now: NOW,
@@ -39,17 +39,17 @@ describe('recomendaciones', () => {
       ['driver', 'julian-santero', 'Líder de TC'],
       ['series', 'tc-pista', 'Porque seguís TC'],
       ['series', 'turismo-nacional', 'Porque seguís TC'],
-      ['series', 'motogp', 'Corre este finde'],
-      ['series', 'copa-truck', 'Corre este finde'],
+      ['series', 'motogp', 'Corre esta semana'],
+      ['series', 'copa-truck', 'Corre esta semana'],
       ['circuit', 'san-nicolas', 'Próxima fecha de TC'],
     ]);
     expect(recs.at(-1)!.title).toContain('también TC Pista');
     expect(recs.at(-1)!.to).toBe('/circuito/san-nicolas');
   });
 
-  it('sin nada seguido sugiere lo que corre este finde, sin repetir ni incluir ocultas o deshabilitadas', () => {
+  it('sin nada seguido sugiere lo que corre esta semana, sin repetir ni incluir ocultas o deshabilitadas', () => {
     const recs = recommend({ schedule: scheduleFixture(), now: NOW, zone: AR, followedSeries: [], followedDrivers: [], hiddenSeries: ['motogp'] });
-    expect(recs.every((r) => r.reason === 'Corre este finde')).toBe(true);
+    expect(recs.every((r) => r.reason === 'Corre esta semana')).toBe(true);
     expect(recs.map((r) => r.id)).not.toContain('motogp');
     expect(recs).toHaveLength(3);
     expect(new Set(recs.map((r) => r.id)).size).toBe(recs.length);

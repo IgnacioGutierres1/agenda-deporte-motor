@@ -1,20 +1,23 @@
 /**
  * Lógica pura de la Agenda (pantalla principal al estilo FotMob): franja de días,
- * "Finde" y agrupación de sesiones por evento. Sin Vue ni Pinia.
+ * "Semana" y agrupación de sesiones por evento. Sin Vue ni Pinia.
  */
 import { DateTime } from 'luxon';
 import { resolvePeriod, type MotorEvent, type Period, type ScheduleFile, type Series, type Session } from '@dm/shared';
 import { fixMonthAbbr } from './format.ts';
 import { seriesSort, type GridItem, type PendingItem } from './grid.ts';
 
-/** Día elegido en la franja: fecha local YYYY-MM-DD, o "finde" (fin de semana en curso o el próximo). */
+/**
+ * Día elegido en la franja: fecha local YYYY-MM-DD, o "semana" (la semana en curso, de lunes a domingo). Es la
+ * semana entera y no el fin de semana porque también hay actividad de lunes a jueves.
+ */
 export type AgendaDay = string;
-export const WEEKEND = 'finde';
+export const WEEK = 'semana';
 
 export interface StripDay {
-  /** YYYY-MM-DD o "finde". */
+  /** YYYY-MM-DD o "semana". */
   value: AgendaDay;
-  /** "Hoy", "Ayer", "Mañana", "jue, 12 nov" o "Finde". */
+  /** "Hoy", "Ayer", "Mañana", "jue, 12 nov" o "Semana". */
   label: string;
 }
 
@@ -22,10 +25,10 @@ export function todayIn(now: string, zone: string): string {
   return DateTime.fromISO(now, { zone: 'utc' }).setZone(zone).toISODate()!;
 }
 
-/** Franja de días: "Finde", y desde `back` días atrás hasta `ahead` días adelante. */
+/** Franja de días: "Semana", y desde `back` días atrás hasta `ahead` días adelante. */
 export function dayStrip(now: string, zone: string, back = 7, ahead = 30): StripDay[] {
   const today = DateTime.fromISO(todayIn(now, zone), { zone });
-  const out: StripDay[] = [{ value: WEEKEND, label: 'Finde' }];
+  const out: StripDay[] = [{ value: WEEK, label: 'Semana' }];
   for (let i = -back; i <= ahead; i++) {
     const d = today.plus({ days: i });
     out.push({ value: d.toISODate()!, label: dayLabel(i, d) });
@@ -40,9 +43,9 @@ function dayLabel(offset: number, d: DateTime): string {
   return fixMonthAbbr(d.setLocale('es-AR').toFormat('ccc, d LLL').replace(/\./g, ''));
 }
 
-/** Período (UTC) de un día local o del fin de semana. */
+/** Período (UTC) de un día local o de la semana en curso. */
 export function agendaPeriod(day: AgendaDay, now: string, zone: string): Period {
-  if (day === WEEKEND) return resolvePeriod('este-finde', now, { zone });
+  if (day === WEEK) return resolvePeriod('esta-semana', now, { zone });
   const start = DateTime.fromISO(day, { zone }).startOf('day');
   return {
     startUtc: start.toUTC().toISO({ suppressMilliseconds: true })!,
@@ -59,7 +62,11 @@ export interface AgendaCard {
   live: boolean;
 }
 
-/** Agrupa las sesiones por evento, ordenando las tarjetas por la primera sesión y luego por categoría. */
+/**
+ * Agrupa las sesiones por evento. Primero lo que está en vivo, después lo que falta correr (por su primera sesión y
+ * luego por categoría) y al final los eventos sin nada por correr: en la semana, el test del martes no queda
+ * arriba de las carreras del domingo.
+ */
 export function groupByEvent(items: GridItem[]): AgendaCard[] {
   const cards = new Map<string, AgendaCard>();
   for (const item of items) {
@@ -72,9 +79,11 @@ export function groupByEvent(items: GridItem[]): AgendaCard[] {
     card.items.push(item);
     card.live ||= item.live;
   }
+  const done = (c: AgendaCard) => c.items.every((i) => i.finished);
   return [...cards.values()].sort(
     (a, b) =>
       Number(b.live) - Number(a.live) ||
+      Number(done(a)) - Number(done(b)) ||
       a.items[0]!.session.startUtc.localeCompare(b.items[0]!.session.startUtc) ||
       seriesSort(a.series, b.series),
   );
@@ -136,7 +145,7 @@ export type { PendingItem };
 // Días dentro de una tarjeta, madrugada y "próxima sesión" (estado vacío)
 // ---------------------------------------------------------------------------
 
-/** Sesiones de una tarjeta de un mismo día local (para los subtítulos "Viernes 13" de la vista Finde). */
+/** Sesiones de una tarjeta de un mismo día local (para los subtítulos "Viernes 13" de la vista Semana). */
 export interface SessionDayGroup {
   /** YYYY-MM-DD en la zona de visualización. */
   date: string;
@@ -207,9 +216,9 @@ export function nextSessionFrom(
   return { session: best, series: series.get(best.seriesId)!, event: schedule.events.find((e) => e.id === best!.eventId) };
 }
 
-/** Texto del estado vacío de un día: "Hoy no hay sesiones", "Este fin de semana no hay sesiones"… */
+/** Texto del estado vacío de un día: "Hoy no hay sesiones", "Esta semana no hay sesiones"… */
 export function emptyDayText(day: AgendaDay, today: string, zone: string): string {
-  if (day === WEEKEND) return 'Este fin de semana no hay sesiones';
+  if (day === WEEK) return 'Esta semana no hay sesiones';
   if (day === today) return 'Hoy no hay sesiones';
   const rel = relativeDay(day, today, zone);
   if (rel === 'mañana' || rel === 'ayer') return `${rel.charAt(0).toUpperCase()}${rel.slice(1)} no hay sesiones`;
@@ -217,13 +226,13 @@ export function emptyDayText(day: AgendaDay, today: string, zone: string): strin
 }
 
 /**
- * Título de los eventos sin cronograma: deja claro que corren ese fin de semana,
+ * Título de los eventos sin cronograma: deja claro que son de esta semana,
  * no que tienen actividad a esa hora del día elegido.
  */
 export function pendingTitle(day: AgendaDay, now: string, zone: string): string {
-  if (day === WEEKEND) return 'Este fin de semana, horarios a confirmar';
-  const finde = resolvePeriod('este-finde', now, { zone });
+  if (day === WEEK) return 'Esta semana, horarios a confirmar';
+  const week = resolvePeriod('esta-semana', now, { zone });
   const start = DateTime.fromISO(day, { zone }).startOf('day').toUTC().toISO({ suppressMilliseconds: true })!;
-  if (start >= finde.startUtc && start < finde.endUtc) return 'Este fin de semana, horarios a confirmar';
+  if (start >= week.startUtc && start < week.endUtc) return 'Esta semana, horarios a confirmar';
   return 'Horarios a confirmar';
 }

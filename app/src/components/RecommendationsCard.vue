@@ -41,7 +41,7 @@ import { driverSeriesIds, teamSeriesIds } from '../lib/teams.ts';
 
 /**
  * "Te puede interesar": sugerencias armadas en el dispositivo con lo que sigue el usuario
- * (ver lib/recommend.ts). Si no sigue nada, muestra lo que corre este finde.
+ * (ver lib/recommend.ts). Si no sigue nada, muestra lo que corre esta semana.
  */
 export default defineComponent({
   name: 'RecommendationsCard',
