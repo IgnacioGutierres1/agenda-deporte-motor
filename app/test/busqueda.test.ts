@@ -155,10 +155,10 @@ describe('"Empezá por acá"', () => {
     const items = starterPack({
       series: series(),
       standings: { tc: standings('tc', 'Agustín CANAPINO'), tc2000: standings('tc2000', 'Matias Rossi') },
-      racingThisWeekend: ['tc'],
+      racingThisWeek: ['tc'],
     });
     expect(items.filter((i) => i.kind === 'series').map((i) => i.id)).toEqual(['f1', 'tc', 'tc2000', 'motogp', 'tc-pista', 'turismo-nacional']);
-    expect(items.find((i) => i.id === 'tc')!.reason).toContain('corre este finde');
+    expect(items.find((i) => i.id === 'tc')!.reason).toContain('corre esta semana');
     expect(items.filter((i) => i.kind === 'driver').map((i) => [i.id, i.title, i.reason])).toEqual([
       ['colapinto-franco', 'Franco Colapinto', 'Argentino en F1'],
       ['agustin-canapino', 'Agustín Canapino', 'Líder del TC'],

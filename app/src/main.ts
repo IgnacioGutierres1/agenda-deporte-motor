@@ -6,7 +6,7 @@ import { persistStore } from './lib/storage.ts';
 import { listenInstallPrompt } from './lib/install.ts';
 import { watchForAppUpdates } from './lib/appUpdate.ts';
 import { PERSISTED_SETTINGS, migrateSettings, useSettingsStore } from './stores/settings.ts';
-import { useScheduleStore } from './stores/schedule.ts';
+import { PERSISTED_SCHEDULE, migrateSchedule, useScheduleStore } from './stores/schedule.ts';
 import { applyMoveFromUrl, moveState } from './lib/mudanza.ts';
 import './styles.css';
 
@@ -36,7 +36,7 @@ watch(
   },
   { immediate: true },
 );
-persistStore(useScheduleStore(pinia), ['preset', 'includeThursday', 'customFrom', 'customTo', 'excludedIds']);
+persistStore(useScheduleStore(pinia), PERSISTED_SCHEDULE, migrateSchedule);
 
 listenInstallPrompt();
 app.mount('#app');

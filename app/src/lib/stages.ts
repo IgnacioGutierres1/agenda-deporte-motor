@@ -356,7 +356,7 @@ export function periodDates(period: Period, zone: string): string[] {
   const out: string[] = [];
   let d = DateTime.fromISO(period.startUtc, { zone: 'utc' }).setZone(zone).startOf('day');
   const end = DateTime.fromISO(period.endUtc, { zone: 'utc' }).setZone(zone);
-  // Tope de seguridad: la Agenda pide un día o un fin de semana.
+  // Tope de seguridad: la Agenda pide un día o una semana.
   for (let i = 0; i < 62 && d < end; i++) {
     out.push(d.toISODate()!);
     d = d.plus({ days: 1 });

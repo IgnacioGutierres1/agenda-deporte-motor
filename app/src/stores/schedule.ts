@@ -24,7 +24,7 @@ import {
 import { useSettingsStore } from './settings.ts';
 import { buildCircuits, type Circuit } from '../lib/circuits.ts';
 import {
-  WEEKEND,
+  WEEK,
   agendaPeriod,
   dayStrip,
   groupByEvent,
@@ -41,12 +41,28 @@ function nowIso(): string {
 }
 
 export const PERIOD_PRESETS: PeriodPreset[] = [
-  'este-finde',
-  'proximos-2-findes',
-  'proximos-4-findes',
+  'esta-semana',
+  'esta-y-la-proxima',
   'proximo-mes',
   'personalizado',
 ];
+
+/** Lo que se guarda en el dispositivo. */
+export const PERSISTED_SCHEDULE = ['preset', 'customFrom', 'customTo', 'excludedIds'];
+
+/** Períodos de antes (por fin de semana) que pueden estar guardados, y el equivalente por semana. */
+const OLD_PRESETS: Record<string, PeriodPreset> = {
+  'este-finde': 'esta-semana',
+  'proximos-2-findes': 'esta-y-la-proxima',
+  'proximos-4-findes': 'proximo-mes',
+};
+
+/** Convierte el período guardado por una versión anterior; uno desconocido se descarta (queda el predeterminado). */
+export function migrateSchedule(saved: Record<string, unknown>): Record<string, unknown> {
+  const { preset, ...rest } = saved;
+  const known = PERIOD_PRESETS.find((p) => p === (OLD_PRESETS[String(preset)] ?? preset));
+  return known ? { ...rest, preset: known } : rest;
+}
 
 /** Datos publicados por el pipeline + período elegido + derivados para la grilla, exportación y auditoría. */
 export const useScheduleStore = defineStore('schedule', {
@@ -63,15 +79,14 @@ export const useScheduleStore = defineStore('schedule', {
     /** "Ahora" (ISO UTC); se actualiza con un temporizador para estados en vivo. */
     now: nowIso(),
 
-    preset: 'este-finde' as PeriodPreset,
-    includeThursday: false,
+    preset: 'esta-semana' as PeriodPreset,
     /** Fechas del período personalizado (YYYY-MM-DD, inclusivas). */
     customFrom: '',
     customTo: '',
     /** Sesiones que el usuario sacó de la exportación. */
     excludedIds: [] as string[],
 
-    /** Día elegido en la franja de la Agenda (YYYY-MM-DD o "finde"); vacío = hoy. */
+    /** Día elegido en la franja de la Agenda (YYYY-MM-DD o "semana"); vacío = hoy. */
     agendaDay: '' as AgendaDay,
   }),
 
@@ -106,7 +121,6 @@ export const useScheduleStore = defineStore('schedule', {
       const settings = useSettingsStore();
       return {
         zone: settings.timeZone,
-        includeThursday: state.includeThursday,
         from: state.customFrom,
         to: state.customTo,
       };
@@ -116,7 +130,7 @@ export const useScheduleStore = defineStore('schedule', {
       try {
         return resolvePeriod(state.preset, state.now, this.periodOptions);
       } catch {
-        return resolvePeriod('este-finde', state.now, this.periodOptions);
+        return resolvePeriod('esta-semana', state.now, this.periodOptions);
       }
     },
 
@@ -167,7 +181,7 @@ export const useScheduleStore = defineStore('schedule', {
       const zone = useSettingsStore().timeZone;
       let back = 7;
       let ahead = 30;
-      if (state.agendaDay && state.agendaDay !== WEEKEND) {
+      if (state.agendaDay && state.agendaDay !== WEEK) {
         const diff = Math.round(DateTime.fromISO(state.agendaDay, { zone }).diff(DateTime.fromISO(this.today, { zone }), 'days').days);
         back = Math.max(back, -diff);
         ahead = Math.max(ahead, diff);

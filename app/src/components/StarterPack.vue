@@ -46,7 +46,7 @@
 <script lang="ts">
 import { defineComponent, type PropType } from 'vue';
 import { mapActions, mapState } from 'pinia';
-import { eventInPeriod, resolvePeriod, type Series, type StandingsFile } from '@dm/shared';
+import type { Series, StandingsFile } from '@dm/shared';
 import AppIcon from './AppIcon.vue';
 import DriverAvatar from './DriverAvatar.vue';
 import FollowButton from './FollowButton.vue';
@@ -55,7 +55,7 @@ import { useDriversStore } from '../stores/drivers.ts';
 import { useResultsStore } from '../stores/results.ts';
 import { useScheduleStore } from '../stores/schedule.ts';
 import { useSettingsStore, type FollowedDriver } from '../stores/settings.ts';
-import { followCount, starterPack, STARTER_HIDE_AT, STARTER_LEADERS, type StarterItem } from '../lib/onboarding.ts';
+import { followCount, racingThisWeek, starterPack, STARTER_HIDE_AT, STARTER_LEADERS, type StarterItem } from '../lib/onboarding.ts';
 import { seriesColor } from '../lib/grid.ts';
 
 /**
@@ -79,10 +79,8 @@ export default defineComponent({
     count(): number {
       return followCount(this);
     },
-    racing(): string[] {
-      if (!this.schedule) return [];
-      const weekend = resolvePeriod('este-finde', this.now, { zone: this.timeZone });
-      return this.schedule.events.filter((e) => eventInPeriod(weekend, e.dateStart, e.dateEnd, e.tz)).map((e) => e.seriesId);
+    racing(): Set<string> {
+      return racingThisWeek(this.schedule?.events ?? [], this.now, this.timeZone);
     },
     items(): StarterItem[] {
       const standings: Record<string, StandingsFile | undefined> = {};
@@ -92,7 +90,7 @@ export default defineComponent({
         standings,
         // Mientras no se descargó el índice, los pilotos fijos se muestran por su id.
         drivers: this.driversStatus === 'ok' ? this.driversById : null,
-        racingThisWeekend: this.racing,
+        racingThisWeek: this.racing,
       });
     },
     shown(): StarterItem[] {

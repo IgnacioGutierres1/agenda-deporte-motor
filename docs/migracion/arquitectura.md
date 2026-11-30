@@ -8,7 +8,7 @@ Volver al [README](README.md).
 flowchart LR
   subgraph GH["GitHub (repo público)"]
     CFG["config/*.json<br/>series, duraciones, TV, feeds, alias"]
-    ACT["GitHub Actions<br/>update.yml (cron 06:00 + c/3 h jue–lun)"]
+    ACT["GitHub Actions<br/>update.yml (cron c/3 h, todos los días)"]
     PIPE["pipeline/ (Node + TS)<br/>adapters · generic+IA · resultados<br/>inscriptos · índices · circuitos · noticias"]
     DATA["data/ (commiteado)<br/>schedule · status · results · standings<br/>rosters · drivers · teams · circuits · tracks<br/>stages · news · feeds/*.ics · _cache"]
     PAGES["GitHub Pages<br/>app/dist + data/"]

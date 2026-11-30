@@ -3,12 +3,13 @@
     <div class="strip-bar">
     <button
       type="button"
-      class="day-tab weekend-tab"
-      :class="{ active: isWeekend }"
-      :aria-current="isWeekend ? 'date' : undefined"
-      @click="setAgendaDay('finde')"
+      class="day-tab week-tab"
+      :class="{ active: isWeek }"
+      :aria-current="isWeek ? 'date' : undefined"
+      title="Toda la semana, de lunes a domingo"
+      @click="setAgendaDay('semana')"
     >
-      Finde
+      Semana
     </button>
     <nav ref="strip" v-tab-strip.nocenter class="day-strip" aria-label="Día" @scroll.passive="checkTodayTab">
       <button
@@ -16,7 +17,7 @@
         :key="d.value"
         type="button"
         class="day-tab"
-        :class="{ active: d.value === selectedDay, weekend: d.value === 'finde' }"
+        :class="{ active: d.value === selectedDay }"
         :data-day="d.value"
         :aria-current="d.value === selectedDay ? 'date' : undefined"
         @click="setAgendaDay(d.value)"
@@ -73,7 +74,7 @@
         </p>
 
         <!--
-          Lo que ya pasó en el día (o en el finde), en la vista por evento. En "Por hora" cada sesión terminada ya
+          Lo que ya pasó en el día (o en la semana), en la vista por evento. En "Por hora" cada sesión terminada ya
           muestra su resultado en la lista: un bloque aparte repetía las mismas sesiones.
         -->
         <DaySummary
@@ -81,8 +82,8 @@
           :key="selectedDay"
           :items="summaryItems"
           :title="summaryTitle"
-          :show-day="isWeekend"
-          :date="isWeekend ? '' : selectedDay"
+          :show-day="isWeek"
+          :date="isWeek ? '' : selectedDay"
           :compact="periodOngoing"
         />
 
@@ -108,7 +109,7 @@
         <!-- Por hora: todas las sesiones en una sola lista, en orden -->
         <template v-if="layout === 'hora'">
           <section v-if="followedEmpty" class="card flush followed-empty" role="status" data-test="followed-empty">
-            <p class="center dim followed-empty-text">{{ dayIsToday ? 'Hoy' : isWeekend ? 'Este finde' : 'Este día' }} no corren tus categorías</p>
+            <p class="center dim followed-empty-text">{{ whenText }} no corren tus categorías</p>
             <RouterLink v-if="nextFollowed" :to="`/evento/${nextFollowed.event.id}`" class="next-pill">
               <SeriesCrest :series="nextFollowed.series" :size="22" />
               <span>
@@ -126,7 +127,7 @@
             :key="`${selectedDay}|${onlyFollowed}`"
             :items="timelineItems"
             :collapse-finished="periodOngoing"
-            :show-day="isWeekend"
+            :show-day="isWeek"
             :next-id="nextSessionId"
             :followed-ids="followedIds"
             @select="selected = $event"
@@ -139,7 +140,7 @@
             :event="c.event"
             :items="[]"
             :stage-days="c.rows"
-            :show-day="isWeekend"
+            :show-day="isWeek"
             :collapsed="isCollapsed(c.key, false)"
             @toggle="toggle(c.key, false)"
           />
@@ -158,7 +159,7 @@
             </p>
           </template>
           <template v-else-if="followedCards.length === 0 && followedStageCards.length === 0 && followedPending.length === 0">
-            <p class="center dim">{{ dayIsToday ? 'Hoy' : 'Este día' }} no corren tus categorías</p>
+            <p class="center dim">{{ whenText }} no corren tus categorías</p>
             <RouterLink v-if="nextFollowed" :to="`/evento/${nextFollowed.event.id}`" class="next-pill">
               <SeriesCrest :series="nextFollowed.series" :size="22" />
               <span>
@@ -175,7 +176,7 @@
             :event="c.event"
             :items="c.items"
             :live="c.live"
-            :show-day="isWeekend"
+            :show-day="isWeek"
             :next-id="nextSessionId"
             :collapsed="isCollapsed(c.key, false)"
             @toggle="toggle(c.key, false)"
@@ -189,7 +190,7 @@
             :event="c.event"
             :items="[]"
             :stage-days="c.rows"
-            :show-day="isWeekend"
+            :show-day="isWeek"
             :collapsed="isCollapsed(c.key, false)"
             @toggle="toggle(c.key, false)"
           />
@@ -219,7 +220,7 @@
             :event="c.event"
             :items="c.items"
             :live="c.live"
-            :show-day="isWeekend"
+            :show-day="isWeek"
             :next-id="nextSessionId"
             :collapsed="isCollapsed(c.key, true)"
             @toggle="toggle(c.key, true)"
@@ -232,7 +233,7 @@
             :event="c.event"
             :items="[]"
             :stage-days="c.rows"
-            :show-day="isWeekend"
+            :show-day="isWeek"
             :collapsed="isCollapsed(c.key, true)"
             @toggle="toggle(c.key, true)"
           />
@@ -269,7 +270,7 @@ import { useSettingsStore } from '../stores/settings.ts';
 import { stagesKey, useStagesStore } from '../stores/stages.ts';
 import { noTimesNote, periodDates, stageAgendaCard, stageEventsOn, type StageAgendaCard, type StageEventItem } from '../lib/stages.ts';
 import {
-  WEEKEND,
+  WEEK,
   emptyDayText,
   nextEventOf,
   pendingTitle,
@@ -333,7 +334,7 @@ export default defineComponent({
       return this.timelineItems;
     },
     /**
-     * Todavía quedan sesiones por correr en el día (o el finde): lo terminado va plegado en la lista por hora y el
+     * Todavía quedan sesiones por correr en el día (o la semana): lo terminado va plegado en la lista por hora y el
      * resumen de la vista por evento, acotado a lo último.
      */
     periodOngoing(): boolean {
@@ -343,22 +344,26 @@ export default defineComponent({
       return summaryTitle(this.selectedDay, this.today, this.timeZone);
     },
     ...mapState(useStagesStore, { stageFiles: 'files' }),
-    /** Días de la franja (el "Finde" va fijo a la izquierda). */
+    /** Días de la franja ("Semana" va fija a la izquierda). */
     days() {
-      return this.strip.filter((d) => d.value !== WEEKEND);
+      return this.strip.filter((d) => d.value !== WEEK);
     },
-    isWeekend(): boolean {
-      return this.selectedDay === WEEKEND;
+    isWeek(): boolean {
+      return this.selectedDay === WEEK;
+    },
+    /** "Hoy", "Esta semana" o "Este día", para los textos del período elegido. */
+    whenText(): string {
+      return this.dayIsToday ? 'Hoy' : this.isWeek ? 'Esta semana' : 'Este día';
     },
     dayIsToday(): boolean {
       return this.selectedDay === this.today;
     },
     /**
      * Botón flotante "Hoy": si se eligió otro día, o si la pestaña "Hoy" quedó fuera de la franja.
-     * En "Finde" no aparece salvo que "Hoy" no se vea (ahí sería ambiguo).
+     * En "Semana" no aparece salvo que "Hoy" no se vea (ahí sería ambiguo).
      */
     showFab(): boolean {
-      return (!this.isWeekend && !this.dayIsToday) || this.todayTabHidden;
+      return (!this.isWeek && !this.dayIsToday) || this.todayTabHidden;
     },
     zoneName(): string {
       return zoneDisplayName(this.timeZone);
@@ -383,7 +388,7 @@ export default defineComponent({
       const late = start.hour < 7 ? ' (madrugada)' : '';
       return `${rel.charAt(0).toUpperCase()}${rel.slice(1)} a las ${start.toFormat('HH:mm')}${late}`;
     },
-    /** Próxima sesión (que todavía no empezó) del día o del finde elegido: se destaca con su cuenta regresiva. */
+    /** Próxima sesión (que todavía no empezó) del día o de la semana: se destaca con su cuenta regresiva. */
     nextSessionId(): string {
       let best: GridItem | undefined;
       for (const item of this.timelineItems) {
@@ -396,7 +401,7 @@ export default defineComponent({
       return splitFollowed(this.agendaCards, this.followedIds);
     },
     // ── Rally y rally raid sin horas de largada: la etapa de cada día en lugar de "horarios a confirmar" ──
-    /** Fechas (del usuario) del día o del finde elegido. */
+    /** Fechas (del usuario) del día o de la semana. */
     agendaDates(): string[] {
       return periodDates(this.agendaPeriod, this.timeZone);
     },
@@ -486,7 +491,7 @@ export default defineComponent({
     },
     summary(): string {
       const names = [...new Set([...this.otherCards, ...this.otherStageCards].map((c) => c.series.shortName || c.series.name))];
-      const when = this.isWeekend ? 'Este finde corren' : this.dayIsToday ? 'Hoy corren' : 'Ese día corren';
+      const when = this.isWeek ? 'Esta semana corren' : this.dayIsToday ? 'Hoy corren' : 'Ese día corren';
       if (names.length <= 2) return `${when} ${names.join(' y ')}`;
       return `${when} ${names.slice(0, 2).join(', ')} y ${names.length - 2} categorías más`;
     },
@@ -529,11 +534,11 @@ export default defineComponent({
       if (this.dayIsToday) this.scrollStrip(true);
       else this.setAgendaDay(this.today);
     },
-    /** Centra el día elegido en la franja (en "Finde", el día de hoy). */
+    /** Centra el día elegido en la franja (en "Semana", el día de hoy). */
     scrollStrip(smooth: boolean) {
       this.$nextTick(() => {
         const strip = this.$refs.strip as HTMLElement | undefined;
-        const day = this.isWeekend ? this.today : this.selectedDay;
+        const day = this.isWeek ? this.today : this.selectedDay;
         const el = strip?.querySelector<HTMLElement>(`[data-day="${day}"]`);
         if (strip && el) centerChild(strip, el, smooth);
         // Con scroll suave la posición final se conoce al terminar: se revisa también un rato después.
@@ -565,7 +570,7 @@ export default defineComponent({
   border-bottom: 1px solid var(--border);
 }
 
-.weekend-tab {
+.week-tab {
   border-right: 1px solid var(--border) !important;
 }
 
@@ -600,7 +605,7 @@ export default defineComponent({
   border-bottom-color: var(--accent);
 }
 
-.weekend-tab:not(.active) {
+.week-tab:not(.active) {
   color: var(--accent);
 }
 

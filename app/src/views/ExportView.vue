@@ -62,8 +62,8 @@
         </template>
         <div v-else class="card empty export-empty" data-test="export-empty">
           <p>{{ emptyText }}</p>
-          <button v-if="preset === 'este-finde'" type="button" class="btn btn-small" @click="setPreset('proximos-2-findes')">
-            Ver los próximos 2 findes
+          <button v-if="preset === 'esta-semana'" type="button" class="btn btn-small" @click="setPreset('esta-y-la-proxima')">
+            Ver también la próxima semana
           </button>
         </div>
 

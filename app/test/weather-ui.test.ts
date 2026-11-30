@@ -432,7 +432,7 @@ describe('la Agenda no pide clima', () => {
     const wrapper = mount(AgendaView, { global: { plugins: [pinia, router] }, attachTo: document.body });
     await flushPromises();
     expect(wrapper.findAll('.session-line').length).toBeGreaterThan(0);
-    await wrapper.get('.weekend-tab').trigger('click');
+    await wrapper.get('.week-tab').trigger('click');
     await flushPromises();
     expect(wrapper.find('[data-test="weather-mark"]').exists()).toBe(false);
     // La Agenda pide sus propios datos (tablas), pero ni clima ni fichas de circuitos.

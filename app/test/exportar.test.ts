@@ -106,8 +106,8 @@ describe('Exportar: lo ya corrido no se exporta', () => {
     expect(w.get('[data-test="export-open"]').text()).toBe(`Exportar ${upcoming} sesiones`);
   });
 
-  it('con todo el período ya corrido: lo dice, no muestra el botón y ofrece los próximos findes', async () => {
-    // Domingo 15/11 a las 23:59 en Argentina: "Este finde" todavía es el de San Nicolás, ya terminado.
+  it('con todo el período ya corrido: lo dice, no muestra el botón y ofrece la próxima semana', async () => {
+    // Domingo 15/11 a las 23:59 en Argentina: "Esta semana" todavía es la de San Nicolás, ya terminada.
     useScheduleStore().$patch({ now: '2026-11-16T02:59:00Z' });
     const store = useScheduleStore();
     expect(store.items.length).toBeGreaterThan(0);
@@ -118,7 +118,7 @@ describe('Exportar: lo ya corrido no se exporta', () => {
     expect(w.findAll('.export-item')).toHaveLength(0);
     expect(w.find('[data-test="export-bar"]').exists()).toBe(false);
     await empty.get('button').trigger('click');
-    expect(store.preset).toBe('proximos-2-findes');
+    expect(store.preset).toBe('esta-y-la-proxima');
   });
 });
 

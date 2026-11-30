@@ -95,7 +95,7 @@ de plataforma que hay que separar. **UI** = reescribir la interfaz en RN.
 
 | Archivo | Qué hace | Plataforma | Portabilidad | Destino |
 |---|---|---|---|---|
-| `lib/agenda.ts` | Franja de días, finde, agrupación por evento | luxon | TS | `@dm/core` |
+| `lib/agenda.ts` | Franja de días, semana, agrupación por evento | luxon | TS | `@dm/core` |
 | `lib/grid.ts` | Grilla, auditoría, colores, orden de categorías | — | TS | `@dm/core` |
 | `lib/context.ts` | Ficha "Contexto" (724 líneas) | — | TS | `@dm/core` |
 | `lib/stages.ts` | Itinerarios de rally | — | TS | `@dm/core` |
