@@ -369,14 +369,29 @@ function teamArticles(cache: BiosCache): Map<string, string> {
   return out;
 }
 
-/** Vincula con la app los campeones guardados que todavía no tienen equipo o piloto. Devuelve cuántos cambiaron. */
-function relinkChampions(series: SeriesHistory[], index: AppIndex): number {
+/**
+ * Pone al día los vínculos de los campeones guardados con la app: quita los de equipos o pilotos que ya no están (si
+ * no, el historial llevaba a fichas que no existen) y vincula los que aparecieron. Devuelve cuántos cambiaron.
+ */
+export function relinkChampions(series: SeriesHistory[], index: AppIndex): number {
   let changed = 0;
+  const teams = new Set(index.teams.map((t) => t.id));
+  // Con un índice vacío (todavía sin publicar) no se puede saber quién está: no se desvincula nada.
+  const gone = (id: string | undefined, known: Set<string>) => !!id && known.size > 0 && !known.has(id);
   for (const s of series) {
     for (const c of s.champions) {
+      if (gone(c.teamId, teams)) {
+        delete c.teamId;
+        changed++;
+      }
+      if (gone(c.driverId, index.drivers)) {
+        delete c.driverId;
+        changed++;
+      }
       if (c.team && !c.teamId) {
         const id = linkTeam(index, s.seriesId, c.team);
-        if (id) {
+        // Un artículo de Wikipedia puede llevar a un equipo con ficha vieja que ya no está en la app.
+        if (id && !gone(id, teams)) {
           c.teamId = id;
           changed++;
         }

@@ -294,8 +294,8 @@ function translateSegment(seg: string): string {
  */
 export function spanishSessionName(name: string): string {
   const t = name
-    // Marcas de dirección y espacios de ancho cero ("Test Day - … Session 2" de Supercars los trae).
-    .replace(/[​-‏⁠﻿]/g, ' ')
+    // Marcas de dirección y espacios de ancho cero: Supercars los pone en medio de "Test Day - Session 2".
+    .replace(/[\u200B-\u200F\u2060\uFEFF]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
     // "C/D Driver": ahí la barra separa pilotos, no partes del nombre.

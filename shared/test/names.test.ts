@@ -130,7 +130,7 @@ describe('sesiones en español', () => {
     ['Qualifying Combined', 'Clasificación combinada'],
     ['Combined Qualifying', 'Clasificación combinada'],
     ['Race Gr.2', 'Carrera Gr.2'],
-    ['Test Day - ‎ ‎ ‎ Session 2', 'Test Day - Sesión 2'],
+    ['Test Day - \u200E \u200E \u200E Session 2', 'Test Day - Sesión 2'],
     ['Rd.11 Qualifying Q1 Group A', 'Fecha 11 · Clasificación Q1 Grupo A'],
     ['Top 10 Shootout (Race 36)', 'Top 10 Shootout (Carrera 36)'],
     ['Qualifying (Race 35)', 'Clasificación (Carrera 35)'],
