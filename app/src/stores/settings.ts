@@ -43,6 +43,9 @@ function syncRefs<T extends FollowedDriver>(list: T[], lookup: (id: string) => F
   return changed ? next : null;
 }
 
+/** De qué categorías avisar: de todas las que se siguen, o solo de algunas de ellas (notifyChosen). */
+export type NotifyMode = 'seguidas' | 'elegidas';
+
 /** Calendario de Google elegido como destino de la carga directa (se guarda id y nombre para mostrarlo). */
 export interface GcalCalendarRef {
   id: string;
@@ -58,6 +61,10 @@ export const PERSISTED_SETTINGS = [
   'followedTeams',
   'notifyEnabled',
   'notifyLead',
+  'notifyMode',
+  'notifyChosen',
+  'notifyAsked',
+  'onboarded',
   'theme',
   'themeChosen',
   'showWeather',
@@ -100,6 +107,14 @@ export const useSettingsStore = defineStore('settings', {
     notifyEnabled: false,
     /** Minutos de anticipación de los avisos. */
     notifyLead: 30,
+    /** De qué avisar: de todo lo que se sigue o solo de algunas categorías (notifyChosen). */
+    notifyMode: 'seguidas' as NotifyMode,
+    /** Con notifyMode 'elegidas': categorías de las que se avisa (solo cuentan las que se siguen). */
+    notifyChosen: [] as string[],
+    /** Ya se ofreció activar los avisos (en la bienvenida o al seguir la primera categoría): no se vuelve a ofrecer. */
+    notifyAsked: false,
+    /** Ya se mostró la bienvenida "Elegí qué seguís" (se completó o se salteó). */
+    onboarded: false,
     /** Tema visual: por defecto el del sistema (prefers-color-scheme); oscuro o claro si el usuario lo eligió. */
     theme: 'system' as ThemeChoice,
     /** true cuando el usuario eligió el tema a mano (ver migrateSettings). */
@@ -145,9 +160,14 @@ export const useSettingsStore = defineStore('settings', {
         ]),
       ];
     },
-    /** Categorías de las que se avisa (se mandan así al Worker): las mismas, ordenadas. */
-    notifySeriesIds(): string[] {
-      return [...this.followedSeriesIds].sort();
+    /**
+     * Categorías de las que se avisa (se mandan así al Worker), ordenadas: las de interés o, si se eligieron solo
+     * algunas, las elegidas que se siguen todavía (dejar de seguir una también deja de avisarla).
+     */
+    notifySeriesIds(state): string[] {
+      const all = this.followedSeriesIds;
+      const ids = state.notifyMode === 'elegidas' ? all.filter((id) => state.notifyChosen.includes(id)) : all;
+      return [...ids].sort();
     },
     canWriteRepo(state): boolean {
       return state.githubToken.trim() !== '' && parseRepo(this.effectiveRepo) !== null;
@@ -179,6 +199,21 @@ export const useSettingsStore = defineStore('settings', {
       this.followedSeries = this.isFollowed(seriesId)
         ? this.followedSeries.filter((id) => id !== seriesId)
         : [...this.followedSeries, seriesId];
+    },
+    /**
+     * Sigue exactamente estas categorías (elegidas de una vez, p. ej. en la bienvenida): las que ya se seguían
+     * conservan su orden y las nuevas van al final, en el orden dado.
+     */
+    setFollowedSeries(ids: string[]) {
+      const wanted = new Set(ids);
+      const kept = this.followedSeries.filter((id) => wanted.has(id));
+      const added = [...wanted].filter((id) => !kept.includes(id));
+      this.followedSeries = [...kept, ...added];
+    },
+    /** Avisos: de todo lo que se sigue, o solo de `chosen`. */
+    setNotifyScope(mode: NotifyMode, chosen?: string[]) {
+      this.notifyMode = mode;
+      if (chosen) this.notifyChosen = [...new Set(chosen)];
     },
     isDriverFollowed(driverId: string): boolean {
       return this.followedDrivers.some((d) => d.id === driverId);

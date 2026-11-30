@@ -60,6 +60,13 @@
         <AppIcon name="close" :size="18" />
       </button>
     </div>
+    <!-- Resultado de la bienvenida o de activar los avisos. -->
+    <div v-else-if="flash" class="move-banner" role="status" data-test="flash">
+      <span class="grow">{{ flash }}</span>
+      <button type="button" class="icon-btn" aria-label="Cerrar aviso" @click="flash = ''">
+        <AppIcon name="close" :size="18" />
+      </button>
+    </div>
 
     <main class="app-main">
       <RouterView />
@@ -133,6 +140,9 @@
         </li>
       </ul>
     </BottomSheet>
+
+    <!-- Bienvenida (elegir qué seguir y los avisos), elegir varias categorías u ofrecer los avisos. -->
+    <FollowChooser :open="chooserOpen" :purpose="chooserPurpose" @close="closeChooser" />
   </div>
 </template>
 
@@ -141,12 +151,15 @@ import { defineComponent } from 'vue';
 import { mapActions, mapState } from 'pinia';
 import AppIcon from './components/AppIcon.vue';
 import BottomSheet from './components/BottomSheet.vue';
+import FollowChooser from './components/FollowChooser.vue';
 import { useScheduleStore } from './stores/schedule.ts';
+import { chooserState, closeChooser, openChooser, type ChooserPurpose } from './lib/chooser.ts';
+import { followCount } from './lib/onboarding.ts';
 import { timeAgo } from './lib/format.ts';
 import { refreshEverything } from './lib/refresh.ts';
 import { installState, promptInstall } from './lib/install.ts';
 import { navState } from './lib/navState.ts';
-import { resyncPushIfStale, syncPush } from './lib/push.ts';
+import { pushSupport, resyncPushIfStale, syncPush } from './lib/push.ts';
 import { startClock } from './lib/clock.ts';
 import { useSettingsStore } from './stores/settings.ts';
 import { APP_NAME } from './lib/brand.ts';
@@ -162,9 +175,12 @@ interface NavItem {
 
 export default defineComponent({
   name: 'App',
-  components: { AppIcon, BottomSheet },
+  components: { AppIcon, BottomSheet, FollowChooser },
   data() {
     return {
+      /** Mensaje de la bienvenida o de los avisos ("Listo: seguís 5 categorías."). */
+      flash: '',
+      flashTimer: 0 as number,
       /** Detiene el reloj compartido (lib/clock.ts). */
       stopClock: null as (() => void) | null,
       pushTimer: 0 as number,
@@ -218,7 +234,26 @@ export default defineComponent({
     dataAge(): string {
       return timeAgo(this.generatedAt, this.now);
     },
-    ...mapState(useSettingsStore, ['notifyEnabled', 'notifyLead', 'notifySeriesIds', 'timeZone']),
+    ...mapState(useSettingsStore, ['notifyEnabled', 'notifyLead', 'notifySeriesIds', 'notifyAsked', 'onboarded', 'timeZone']),
+    chooserOpen(): boolean {
+      return chooserState.open;
+    },
+    chooserPurpose(): ChooserPurpose {
+      return chooserState.purpose;
+    },
+    /** Cantidad de categorías, pilotos y equipos seguidos. */
+    followTotal(): number {
+      return followCount(useSettingsStore());
+    },
+    /**
+     * La bienvenida va una sola vez, en la Agenda (no sobre un enlace compartido), a quien todavía no sigue nada.
+     * Antes de resolver la primera ruta el router dice "/" (START_LOCATION, sin rutas que coincidan): se espera a
+     * que la ruta sea de verdad la Agenda.
+     */
+    welcomeDue(): boolean {
+      const atAgenda = this.$route.matched.length > 0 && this.$route.path === '/';
+      return this.hasData && !this.onboarded && this.followTotal === 0 && atAgenda;
+    },
     /** Lo que el Worker necesita saber de este dispositivo para avisar. */
     pushPrefsKey(): string {
       return this.notifyEnabled ? `${this.notifySeriesIds.join(',')}|${this.notifyLead}|${this.timeZone}` : '';
@@ -246,6 +281,18 @@ export default defineComponent({
     menuOpen(open: boolean) {
       if (open) this.refreshMessage = '';
     },
+    welcomeDue: {
+      immediate: true,
+      handler(due: boolean) {
+        if (due && !chooserState.open) openChooser('bienvenida');
+      },
+    },
+    // Al seguir la primera cosa (fuera de la bienvenida), una sola vez: ¿activamos los avisos?
+    followTotal(n: number, old: number) {
+      if (old !== 0 || n === 0 || chooserState.open) return;
+      if (this.notifyEnabled || this.notifyAsked || pushSupport() !== 'ok') return;
+      openChooser('avisos');
+    },
     // Si cambian las categorías/pilotos/equipos seguidos o la anticipación, se actualiza la suscripción.
     pushPrefsKey(key: string, old: string) {
       if (!key || key === old) return;
@@ -267,6 +314,7 @@ export default defineComponent({
     if (isLegacyLocation(window.location)) void newSiteIsLive().then((live) => (this.moveNotice = live));
   },
   beforeUnmount() {
+    window.clearTimeout(this.flashTimer);
     this.stopClock?.();
     document.removeEventListener('visibilitychange', this.onVisibility);
   },
@@ -290,6 +338,14 @@ export default defineComponent({
     async install() {
       this.menuOpen = false;
       await promptInstall();
+    },
+    closeChooser(message: string) {
+      closeChooser();
+      if (!message) return;
+      this.flash = message;
+      // Es una confirmación: se va sola al rato (también se puede cerrar).
+      window.clearTimeout(this.flashTimer);
+      this.flashTimer = window.setTimeout(() => (this.flash = ''), 8000);
     },
     back() {
       if (window.history.length > 1) this.$router.back();

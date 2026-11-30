@@ -25,7 +25,7 @@
       <template v-if="tab === 'categorias' && hasData">
         <div v-if="!cards.length" class="card empty center">
           <p>Todavía no seguís ninguna categoría.</p>
-          <RouterLink to="/categorias" class="btn btn-primary">Elegir categorías</RouterLink>
+          <button type="button" class="btn btn-primary" data-test="choose-series" @click="openChooser('editar')">Elegir categorías</button>
         </div>
         <div v-else class="follow-grid">
           <RouterLink
@@ -45,10 +45,11 @@
               <template v-else>Sin fechas próximas</template>
             </span>
           </RouterLink>
-          <RouterLink to="/categorias" class="follow-card add-card">
+          <!-- Sumar o quitar varias de una vez (la hoja de elegir categorías, con "Seguir todas"). -->
+          <button type="button" class="follow-card add-card" data-test="choose-series" @click="openChooser('editar')">
             <AppIcon name="plus" :size="30" />
             <span>Agregar</span>
-          </RouterLink>
+          </button>
         </div>
         <StarterPack :kinds="['series']" />
         <RecommendationsCard title="Para vos" />
@@ -185,6 +186,7 @@ import { driverSeriesIds, isGenericTeamTable, teamMainEntry, teamNumbers, teamSe
 import { nextEventOf, type NextEvent } from '../lib/agenda.ts';
 import { hasStages } from '../lib/stages.ts';
 import { tabStrip } from '../lib/tabStrip.ts';
+import { openChooser } from '../lib/chooser.ts';
 
 type Tab = 'categorias' | 'pilotos' | 'equipos';
 
@@ -298,6 +300,7 @@ export default defineComponent({
   methods: {
     ...mapActions(useDriversStore, { loadDrivers: 'load' }),
     ...mapActions(useTeamsStore, { loadTeams: 'load' }),
+    openChooser,
     refOf(d: Driver): FollowedDriver {
       return { id: d.id, name: d.name, seriesIds: driverSeriesIds(d) };
     },
@@ -426,5 +429,10 @@ export default defineComponent({
   background: var(--bg-elev);
   color: var(--text-dim);
   border: 2px dashed var(--border);
+}
+
+button.add-card {
+  font: inherit;
+  font-weight: 700;
 }
 </style>
