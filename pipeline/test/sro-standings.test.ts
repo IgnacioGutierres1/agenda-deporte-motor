@@ -99,6 +99,59 @@ describe('SRO: campeonato por lectura directa', () => {
     expect(await recipe.standings!(BASE, { season: 2027, series: gtwce, http, now: new Date('2027-01-10T00:00:00Z') })).toBeNull();
   });
 
+  it('América enlaza aparte las tablas de pilotos: se leen por clase, sin el premio SRO GT Academy', async () => {
+    const US = 'https://www.gt-world-challenge-america.com/standings';
+    const AWS = 'GT World Challenge America powered by AWS';
+    const page = (types: Array<[string, string]>) =>
+      '<a href="/standings?filter_standing_type=0_0_drivers">Drivers</a><select name="filter_season_id">' +
+      '<option value="11" selected>2026</option></select><select name="filter_standing_type">' +
+      `${types.map(([v, l]) => `<option value="${v}">${l}</option>`).join('')}</select>`;
+    const table = (head: string, name: string) =>
+      `<table><tr><th>Pos</th><th>${head}</th><th>Total</th></tr><tr><td>1</td><td>${name}</td><td>50</td></tr></table>`;
+    const teams = page([['16_31_teams', `${AWS} Pro Teams`]]);
+    const drivers = page([
+      ['0_32_drivers', 'GT World Challenge America SRO GT Academy Drivers'],
+      ['16_31_drivers', `${AWS} Pro Drivers`],
+      ['16_30_drivers', `${AWS} Pro-Am Drivers`],
+      ['16_32_drivers', `${AWS} SRO GT Academy Drivers`],
+    ]);
+    const at = (type: string) => `${US}?filter_season_id=11&filter_standing_type=${type}`;
+    const http = fakeHttp({
+      [US]: teams,
+      [at('0_0_drivers')]: drivers,
+      [at('16_31_drivers')]: drivers + table('Driver', 'Justin Rothberg'),
+      [at('16_30_drivers')]: drivers + table('Driver', 'Kyle Washington'),
+      [at('16_31_teams')]: teams + table('Team', 'Turner Motorsport'),
+    });
+    const found = await findRecipe(US)!.standings!(US, { series: gtwce, http, now: new Date(NOW), season: 2026 });
+    expect(found!.tables.map((t) => [t.title, t.rows[0]!.name])).toEqual([
+      ['Pilotos Pro', 'Justin Rothberg'],
+      ['Pilotos Pro-Am', 'Kyle Washington'],
+      ['Equipos Pro', 'Turner Motorsport'],
+    ]);
+  });
+
+  it('América abre en 2027, todavía sin tablas: las de 2026 se piden para su temporada', async () => {
+    const US = 'https://www.gt-world-challenge-america.com/standings';
+    const page = (selected: string, types: string) =>
+      `<select name="filter_season_id">${[['12', '2027'], ['11', '2026']]
+        .map(([v, y]) => `<option value="${v}"${v === selected ? ' selected' : ''}>${y}</option>`)
+        .join('')}</select><select name="filter_standing_type">${types}</select>`;
+    const types = '<option value="0_0_drivers">GT World Challenge America Powered by AWS Drivers</option>';
+    const rows = '<table><tr><th>Pos</th><th>Driver</th><th>Total</th></tr><tr><td>1</td><td>Ana Uno</td><td>50</td></tr></table>';
+    const http = fakeHttp({
+      [US]: page('12', ''),
+      [`${US}?filter_season_id=11`]: page('11', types),
+      [`${US}?filter_season_id=11&filter_standing_type=0_0_drivers`]: page('11', types) + rows,
+    });
+    const recipe = findRecipe(US)!;
+    const ctx = { series: gtwce, http, now: new Date(NOW) };
+    const found = await recipe.standings!(US, { ...ctx, season: 2026 });
+    expect(found!.tables).toEqual([{ title: 'Pilotos', rows: [{ pos: 1, name: 'Ana Uno', points: 50 }] }]);
+    // Sin tablas para la temporada pedida: todavía no está publicada (no es un error que mande a leerla con IA).
+    expect(await recipe.standings!(US, { ...ctx, season: 2027 })).toBeNull();
+  });
+
   it('un campeonato que se leyó con IA se relee en cuanto hay lectura directa, aunque esté al día', async () => {
     const dir = mkdtempSync(path.join(tmpdir(), 'dm-sro-'));
     mkdirSync(path.join(dir, 'standings'));

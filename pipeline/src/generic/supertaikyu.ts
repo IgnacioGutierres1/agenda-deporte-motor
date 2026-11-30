@@ -218,9 +218,11 @@ export const supertaikyu: SiteRecipe = {
       if (iPos < 0 || iTeam < 0 || iTotal < 0) throw new Error(`Super Taikyu: columnas inesperadas en ${cls}: ${headers.join(' | ')}`);
       const rows: StandingsRow[] = [];
       for (const r of cells) {
-        // Los autos sin puntos figuran al final sin posición: no forman parte de la tabla.
-        const pos = parseNumber(textOf(r[iPos] ?? ''));
         const points = parseNumber(textOf(r[iTotal] ?? ''));
+        // Los autos sin puntos figuran al final sin posición: no forman parte de la tabla. Uno con puntos y sin
+        // posición es un olvido del sitio (el 7.º de ST-X 2026): va a continuación del anterior, y si no encaja con
+        // el siguiente, la tabla se rechaza más abajo como cualquier otra.
+        const pos = parseNumber(textOf(r[iPos] ?? '')) ?? (points && rows.length ? rows.at(-1)!.pos + 1 : null);
         if (pos === null || points === null) continue;
         const number = iNo >= 0 ? textOf(r[iNo] ?? '') : '';
         rows.push({ pos, name: textOf(r[iTeam] ?? ''), ...(number ? { number } : {}), points });

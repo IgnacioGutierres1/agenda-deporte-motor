@@ -108,6 +108,8 @@ export function selectOptions(html: string, name: string): SelectOption[] {
 
 /** Subcopas de SRO (por categoría de piloto o premios aparte): sus pilotos ya están en la tabla general. */
 const SRO_SUBCUP = /\b(gold|silver|bronze|pro-?am|silver-?am|am|pro|trophy|academy|independent|china cup|rookie)\b/i;
+/** Premios aparte (no son una clase): sus pilotos ya figuran en la tabla de su clase. */
+const SRO_AWARD = /\b(academy|independent|china cup|rookie)\b/i;
 const SRO_PREFIX = /^.*?powered by aws\s*|^(gt world challenge (europe|asia|america|australia)|intercontinental gt challenge)\s*/i;
 
 /**
@@ -132,12 +134,14 @@ export function sroTableTitle(label: string, value: string): string {
 /**
  * Tablas que se leen: las generales de cada campeonato (en Europa: general, Endurance Cup y Sprint Cup) y no
  * las subcopas Gold/Silver/Bronze/Pro-Am, que repiten pilotos. Si el sitio no publica una tabla general de
- * pilotos (América y Australia solo tienen tablas por clase), se leen todas las clases: no se superponen.
+ * pilotos (América y Australia solo tienen tablas por clase), se leen todas las clases, que no se superponen, sin
+ * los premios aparte, que sí (la "SRO GT Academy" de América repite pilotos de las clases).
  */
 export function sroChosenTypes(types: SelectOption[]): SelectOption[] {
   const usable = types.filter((o) => o.value && o.value !== '0' && !/pit stop/i.test(o.label));
   const main = usable.filter((o) => !SRO_SUBCUP.test(o.label.replace(SRO_PREFIX, '')));
-  return main.some((o) => sroTableTitle(o.label, o.value).startsWith('Pilotos')) ? main : usable;
+  if (main.some((o) => sroTableTitle(o.label, o.value).startsWith('Pilotos'))) return main;
+  return usable.filter((o) => !SRO_AWARD.test(o.label));
 }
 
 /** Filas de una tabla HTML con cada celda repetida según su colspan (para alinear encabezados y datos). */
@@ -180,17 +184,37 @@ export function sroStandingsTable(html: string, title: string): StandingsTable |
  * página tiene un selector de temporada (filter_season_id, con ids propios: 26 = 2026 en Europa, 10 en Asia)
  * y otro del tipo de tabla (filter_standing_type = "42_0_drivers"…, o filter_igtcstandingtype_id en el IGTC).
  * Si la temporada pedida no está en el selector, o el sitio responde con otra (lo hace cuando la tabla todavía
- * no existe), la temporada no está publicada.
+ * no existe), la temporada no está publicada. Al terminar la temporada la página abre en la siguiente, todavía sin
+ * tablas (América, noviembre de 2026): los tipos de tabla se piden para la temporada buscada. América además lista
+ * solo las de equipos y enlaza aparte las de pilotos (filter_standing_type=0_0_drivers): se suman.
  */
 async function sroStandings(url: string, ctx: RecipeContext): Promise<StandingsFound | null> {
   const base = `${new URL(url).origin}/standings`;
-  const first = stripComments((await ctx.http.text(base)).body);
+  let first = stripComments((await ctx.http.text(base)).body);
   const season = selectOptions(first, 'filter_season_id').find((o) => o.label === String(ctx.season));
   if (!season) return null;
+  if (!season.selected) {
+    const own = stripComments((await pageOrNull(ctx, `${base}?filter_season_id=${encodeURIComponent(season.value)}`)) ?? '');
+    // Si esa página no existe o el sitio responde con otra temporada, se sigue con la primera, como siempre.
+    if (selectOptions(own, 'filter_season_id').find((o) => o.selected)?.value === season.value) first = own;
+  }
   const typeName = first.match(/<select\b[^>]*name="(filter_[a-z]*standing[a-z_]*)"/i)?.[1];
   if (!typeName) throw new Error('SRO: la página de posiciones no tiene el selector de tablas');
-  const types = sroChosenTypes(selectOptions(first, typeName));
-  if (types.length === 0) throw new Error('SRO: el selector de tablas está vacío');
+  const listed = (html: string) => selectOptions(html, typeName).filter((o) => o.value && o.value !== '0');
+  const options = listed(first);
+  // Selector sin tablas: la temporada elegida todavía no tiene ninguna.
+  if (options.length === 0) return null;
+  const isDrivers = (o: SelectOption) => /_drivers$/i.test(o.value);
+  if (!options.some(isDrivers) && first.includes(`${typeName}=0_0_drivers`)) {
+    const drivers = stripComments(
+      (await pageOrNull(ctx, `${base}?filter_season_id=${encodeURIComponent(season.value)}&${typeName}=0_0_drivers`)) ?? '',
+    );
+    if (selectOptions(drivers, 'filter_season_id').find((o) => o.selected)?.value === season.value) {
+      options.unshift(...listed(drivers).filter(isDrivers));
+    }
+  }
+  const types = sroChosenTypes(options);
+  if (types.length === 0) throw new Error('SRO: ninguna tabla del selector es reconocible');
   const tables: StandingsTable[] = [];
   for (const type of types) {
     const pageUrl = `${base}?filter_season_id=${encodeURIComponent(season.value)}&${typeName}=${encodeURIComponent(type.value)}`;
