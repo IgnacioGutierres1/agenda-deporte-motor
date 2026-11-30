@@ -135,6 +135,14 @@ describe('Exportar: elegir el calendario de destino', () => {
     return wrapper;
   };
   const button = (w: VueWrapper, text: string) => w.findAll('button').find((b) => b.text().includes(text))!;
+  /** Las opciones de Google están en la hoja que abre el botón fijo "Exportar N sesiones". */
+  const openOptions = async (w: VueWrapper) => {
+    await w.get('[data-test="export-open"]').trigger('click');
+  };
+  const option = async (w: VueWrapper, text: string) => {
+    await openOptions(w);
+    await button(w, text).trigger('click');
+  };
   const pickerRows = (w: VueWrapper) => w.findAll('[data-test="gcal-picker"] button');
   const inserts = () => calls.filter((c) => c.method === 'POST' && c.url.includes('/events'));
 
@@ -164,9 +172,12 @@ describe('Exportar: elegir el calendario de destino', () => {
 
   it('la primera vez muestra los calendarios de la cuenta; al elegir uno, lo guarda y carga ahí', async () => {
     const w = await mountExport();
+    await openOptions(w);
     expect(w.get('[data-test="gcal-target"]').text()).toContain('La primera vez elegís');
     await button(w, 'Cargar en Google Calendar').trigger('click');
     await flushPromises();
+    // La hoja de opciones se cerró y quedó solo la lista de calendarios.
+    expect(w.find('[data-test="export-options"]').exists()).toBe(false);
     // Lista con el sugerido primero y el principal después; todavía no se cargó nada.
     expect(pickerRows(w).map((r) => r.text().replace(/\s+/g, ' '))).toEqual(['Deporte Motor sugerido', 'Personal principal', 'Carreras']);
     expect(inserts()).toHaveLength(0);
@@ -176,6 +187,7 @@ describe('Exportar: elegir el calendario de destino', () => {
     expect(useSettingsStore().gcalCalendar).toEqual({ id: 'carreras@group.calendar.google.com', name: 'Carreras' });
     expect(inserts().length).toBeGreaterThan(0);
     expect(inserts().every((c) => c.url.startsWith(`${API}/calendars/${encodeURIComponent('carreras@group.calendar.google.com')}/events`))).toBe(true);
+    await openOptions(w);
     expect(w.get('[data-test="gcal-target"]').text()).toContain('Se carga en tu calendario Carreras');
     expect(w.text()).toContain('Calendario elegido: "Carreras".');
     expect(w.find('[data-test="gcal-picker"]').exists()).toBe(false);
@@ -185,7 +197,7 @@ describe('Exportar: elegir el calendario de destino', () => {
     expect(PERSISTED_SETTINGS).toContain('gcalCalendar');
     useSettingsStore().setGcalCalendar({ id: 'dm@group.calendar.google.com', name: 'Deporte Motor' });
     const w = await mountExport();
-    await button(w, 'Cargar en Google Calendar').trigger('click');
+    await option(w, 'Cargar en Google Calendar');
     await flushPromises();
     expect(w.find('[data-test="gcal-picker"]').exists()).toBe(false);
     expect(calls.some((c) => c.url === `${API}/users/me/calendarList`)).toBe(false);
@@ -193,14 +205,14 @@ describe('Exportar: elegir el calendario de destino', () => {
     // La comprobación de que el calendario sigue ahí se hace una sola vez por sesión.
     const checks = () => calls.filter((c) => c.url.includes('/users/me/calendarList/')).length;
     expect(checks()).toBe(1);
-    await button(w, 'Solo auditar').trigger('click');
+    await option(w, 'Solo auditar');
     await flushPromises();
     expect(checks()).toBe(1);
   });
 
   it('cerrar la lista sin elegir no carga nada', async () => {
     const w = await mountExport();
-    await button(w, 'Cargar en Google Calendar').trigger('click');
+    await option(w, 'Cargar en Google Calendar');
     await flushPromises();
     await w.get('[aria-label="Cerrar"]').trigger('click');
     await flushPromises();
@@ -212,7 +224,7 @@ describe('Exportar: elegir el calendario de destino', () => {
   it('si el calendario elegido ya no está en la cuenta, avisa y pide elegir otro antes de cargar', async () => {
     useSettingsStore().setGcalCalendar({ id: 'borrado@group.calendar.google.com', name: 'Viejo' });
     const w = await mountExport();
-    await button(w, 'Cargar en Google Calendar').trigger('click');
+    await option(w, 'Cargar en Google Calendar');
     await flushPromises();
     expect(pickerRows(w)).toHaveLength(3);
     expect(inserts()).toHaveLength(0);
@@ -226,6 +238,7 @@ describe('Exportar: elegir el calendario de destino', () => {
   it('"Cambiar" vuelve a mostrar la lista: elegir otro lo reemplaza; cerrar deja el que estaba', async () => {
     useSettingsStore().setGcalCalendar({ id: 'dm@group.calendar.google.com', name: 'Deporte Motor' });
     const w = await mountExport();
+    await openOptions(w);
     await w.get('[data-test="gcal-change"]').trigger('click');
     await flushPromises();
     // El actual aparece marcado en la lista.
@@ -235,6 +248,7 @@ describe('Exportar: elegir el calendario de destino', () => {
     expect(useSettingsStore().gcalCalendar?.name).toBe('Deporte Motor');
     expect(w.text()).not.toContain('No se eligió');
 
+    await openOptions(w);
     await w.get('[data-test="gcal-change"]').trigger('click');
     await flushPromises();
     await pickerRows(w)[1]!.trigger('click');

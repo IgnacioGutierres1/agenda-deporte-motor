@@ -12,7 +12,7 @@ App web instalable (PWA) en Android e iOS, con costo $0.
 
 | Sección | Qué muestra |
 |---|---|
-| **Agenda** | Franja de días (y "Finde"). **Por hora** (lo predeterminado): todas las sesiones en una sola lista, en orden de hora, con estrella en las seguidas y el filtro "Las que sigo"; cada sesión terminada muestra su resultado (podio, pole o el más rápido) y lleva directo a él; lo ya terminado se pliega mientras quedan sesiones por correr ("Ya terminaron N · Ver resultados"). **Por evento**: una tarjeta por evento, primero lo que seguís, con **Lo que pasó** arriba (las sesiones terminadas del día o del finde con su resultado). Ícono de calendario de la franja → **Calendario** del mes (`/calendario`): días con carreras marcados por categoría y, al tocar uno, sus eventos y horarios. Ícono de compartir del encabezado → exportar (`.ics`, Google Calendar, suscripción). |
+| **Agenda** | Franja de días (y "Finde"). **Por hora** (lo predeterminado): todas las sesiones en una sola lista, en orden de hora, con estrella en las seguidas y el filtro "Las que sigo"; cada sesión terminada muestra su resultado (podio, pole o el más rápido) y lleva directo a él; lo ya terminado se pliega mientras quedan sesiones por correr ("Ya terminaron N · Ver resultados"). **Por evento**: una tarjeta por evento, primero lo que seguís, con **Lo que pasó** arriba (las sesiones terminadas del día o del finde con su resultado). Ícono de calendario de la franja → **Calendario** del mes (`/calendario`): días con carreras marcados por categoría y, al tocar uno, sus eventos y horarios. Ícono de compartir del encabezado → **Exportar**: primero la suscripción al calendario (lo recomendado, se actualiza sola; general o por categoría seguida) y después las sesiones sueltas, solo las que todavía no se corrieron, con un botón fijo abajo **Exportar N sesiones** (`.ics` o Google Calendar). |
 | **Noticias** | Notas de sitios oficiales y medios especializados (RSS): Para ti / Últimas / Por categoría. Siempre se leen en el sitio original. |
 | **Categorías** | Todas las categorías (incluido el grupo Asia y Oceanía); cada una con Resumen, Calendario, Tabla de campeonato, Resultados, Plantel (pilotos, equipos, números y autos) y Noticias. |
 | **Siguiendo** | Categorías, pilotos y equipos seguidos (se guardan en el dispositivo; las categorías de pilotos y equipos seguidos también van primero en la Agenda y en "Para ti") y recomendaciones "Para vos". Ficha de piloto con país, campeonatos, inscripciones, próximas y últimas carreras. |
@@ -128,14 +128,15 @@ Pegarlo en la app → **Ajustes**. Se guarda solo en ese dispositivo.
 3. **Credenciales → Crear ID de cliente OAuth → Aplicación web**, con origen autorizado
    `https://gridagenda.com` (y `https://<usuario>.github.io` mientras se use la dirección anterior).
 4. Copiar el Client ID en la app → **Ajustes** (o como variable `GOOGLE_CLIENT_ID` del repo).
-5. La primera vez que tocás **Cargar en Google Calendar** (en *Exportar*), la app muestra tus calendarios con
+5. La primera vez que tocás **Cargar en Google Calendar** (en *Exportar* → botón **Exportar N sesiones**), la app muestra tus calendarios con
    permiso de escritura y elegís en cuál cargar; queda guardado en el dispositivo y se cambia con **Cambiar**. Si
    tenés uno llamado **Deporte Motor** aparece primero, como sugerido, pero sirve cualquiera (también el principal):
    la app solo modifica y borra los eventos que creó ella, que llevan una marca propia.
 
 ### 6. Opcional: suscripción al calendario
 
-En **Ajustes** está el link `webcal://…/feeds/deporte-motor.ics` (con el dominio propio,
+Es lo que la app recomienda: va primero en **Exportar** («Suscribirme a todas las categorías»), y en **Ajustes** está
+el link `webcal://…/feeds/deporte-motor.ics` (con el dominio propio,
 `webcal://data.gridagenda.com/feeds/deporte-motor.ics`; las suscripciones hechas con la dirección anterior siguen
 funcionando). Agregarlo una vez en Google Calendar
 (*Otros calendarios → Desde URL*) o en el iPhone (*Ajustes → Calendario → Cuentas → Agregar calendario

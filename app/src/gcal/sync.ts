@@ -72,12 +72,14 @@ export async function auditCalendarRemote(
   calendarId: string,
   expected: ExpectedEvent[],
   period: Period,
+  /** Lo que terminó antes de este momento no se exporta ni se ofrece borrar (ver auditCalendar). */
+  now?: string,
 ): Promise<CalendarAuditResult> {
   const { timeMin, timeMax } = auditRange(period, expected);
   // Se amplía ±4 h para encontrar también eventos corridos (el típico +3 h).
   const pad = (iso: string, h: number) => new Date(new Date(iso).getTime() + h * 3_600_000).toISOString();
   const actual = await api.listEvents(calendarId, pad(timeMin, -4), pad(timeMax, 4));
-  return auditCalendar(expected, actual);
+  return auditCalendar(expected, actual, undefined, now);
 }
 
 export async function applyFixes(

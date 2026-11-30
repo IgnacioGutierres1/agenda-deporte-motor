@@ -137,15 +137,17 @@ describe('Exportar sin Client ID de Google', () => {
   it('oculta "Cargar en Google Calendar" y ofrece la suscripción', async () => {
     const router = makeRouter();
     await router.push('/exportar');
-    const wrapper = mount(ExportView, { global: { plugins: [pinia, router] } });
+    const wrapper = mount(ExportView, { global: { plugins: [pinia, router], stubs: { teleport: true } } });
     await flushPromises();
-    expect(wrapper.text()).not.toContain('Cargar en Google Calendar');
-    expect(wrapper.text()).toContain('no está configurada');
     expect(wrapper.get('.subscribe-card a.btn-primary').attributes('href')).toMatch(/^webcal:\/\/.*deporte-motor\.ics$/);
+    await wrapper.get('[data-test="export-open"]').trigger('click');
+    const options = () => wrapper.get('[data-test="export-options"]').text();
+    expect(options()).toContain('Descargar archivo .ics');
+    expect(options()).not.toContain('Cargar en Google Calendar');
 
     useSettingsStore().$patch({ googleClientId: '123-abc.apps.googleusercontent.com' });
     await flushPromises();
-    expect(wrapper.text()).toContain('Cargar en Google Calendar');
+    expect(options()).toContain('Cargar en Google Calendar');
   });
 });
 

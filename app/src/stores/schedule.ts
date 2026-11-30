@@ -138,10 +138,15 @@ export const useScheduleStore = defineStore('schedule', {
       return pendingEventsInPeriod(state.schedule, this.period, this.visibleSeriesPredicate);
     },
 
-    /** Sesiones del período que se exportan (sin las excluidas). */
+    /** Sesiones del período que se pueden exportar: las que todavía no terminaron (lo ya corrido no sirve en el calendario). */
+    exportableItems(): GridItem[] {
+      return this.items.filter((i) => !i.finished);
+    },
+
+    /** Sesiones que se exportan: las exportables, sin las que el usuario sacó. */
     exportItems(state): GridItem[] {
       const excluded = new Set(state.excludedIds);
-      return this.items.filter((i) => !excluded.has(i.session.id));
+      return this.exportableItems.filter((i) => !excluded.has(i.session.id));
     },
 
     auditRows(state): AuditRow[] {
@@ -244,7 +249,7 @@ export const useScheduleStore = defineStore('schedule', {
     },
 
     setAllExcluded(excluded: boolean) {
-      this.excludedIds = excluded ? this.items.map((i) => i.session.id) : [];
+      this.excludedIds = excluded ? this.exportableItems.map((i) => i.session.id) : [];
     },
 
     /** Olvida exclusiones de sesiones que ya no existen. */

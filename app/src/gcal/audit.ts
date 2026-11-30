@@ -95,10 +95,15 @@ export function formatShift(minutes: number): string {
 
 const norm = (s: string | undefined) => (s ?? '').replace(/\s+/g, ' ').trim();
 
+/**
+ * `now` (ISO UTC): lo que ya terminó no se exporta, así que un evento de la app que terminó antes de ese momento
+ * no cuenta como sobrante (si no, se ofrecería borrar del calendario las sesiones ya corridas).
+ */
 export function auditCalendar(
   expected: ExpectedEvent[],
   actual: CalendarEvent[],
   fallbackZone: string = GCAL_TZ,
+  now?: string,
 ): CalendarAuditResult {
   const live = actual.filter((e) => e.status !== 'cancelled');
   const byId = new Map(live.map((e) => [e.id, e]));
@@ -154,8 +159,14 @@ export function auditCalendar(
   });
 
   const expectedIds = new Set(expected.map((e) => e.body.id));
-  // Sobrantes: solo eventos que creó la app (con su marca). Nunca un evento ajeno, aunque su id se parezca.
-  const extras = live.filter((e) => isAppEvent(e) && !used.has(e.id) && !expectedIds.has(e.id));
+  // Sobrantes: solo eventos que creó la app (con su marca). Nunca un evento ajeno, aunque su id se parezca,
+  // ni uno que ya terminó.
+  const ended = (e: CalendarEvent): boolean => {
+    if (!now) return false;
+    const end = eventInstant(e.end, fallbackZone);
+    return !!end && Date.parse(end) <= Date.parse(now);
+  };
+  const extras = live.filter((e) => isAppEvent(e) && !used.has(e.id) && !expectedIds.has(e.id) && !ended(e));
 
   const counts = { OK: 0, ERROR: 0, DESFASADO: 0, FALTANTE: 0, expected: expected.length, found: 0, extras: extras.length };
   for (const r of rows) {
