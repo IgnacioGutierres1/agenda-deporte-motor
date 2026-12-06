@@ -1,7 +1,7 @@
 {
   "seriesId": "f2",
   "eventId": "66671b8868221497",
-  "updatedAt": "2026-12-05T19:52:42Z",
+  "updatedAt": "2026-12-06T11:24:43Z",
   "sessions": [
     {
       "sessionId": "8219056b2bac4fdc",
@@ -587,6 +587,216 @@
         "kind": "html",
         "method": "directo",
         "fetchedAt": "2026-12-05T19:52:42Z"
+      }
+    },
+    {
+      "sessionId": "dfc75b2b931e95b9",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "22",
+          "driver": "Ugo Ugochukwu",
+          "team": "Van Amersfoort Racing",
+          "laps": 22,
+          "time": "1:11:22.566",
+          "points": 19
+        },
+        {
+          "pos": 2,
+          "number": "15",
+          "driver": "Alexander Dunne",
+          "team": "Rodin Motorsport",
+          "laps": 22,
+          "gap": "+1.488s",
+          "points": 14
+        },
+        {
+          "pos": 3,
+          "number": "7",
+          "driver": "Dino Beganovic",
+          "team": "DAMS Lucas Oil",
+          "laps": 22,
+          "gap": "+2.058s",
+          "points": 12
+        },
+        {
+          "pos": 4,
+          "number": "25",
+          "driver": "John Bennett",
+          "team": "TRIDENT",
+          "laps": 22,
+          "gap": "+3.176s",
+          "points": 10
+        },
+        {
+          "pos": 5,
+          "number": "24",
+          "driver": "Laurens van Hoepen",
+          "team": "TRIDENT",
+          "laps": 22,
+          "gap": "+6.794s",
+          "points": 8
+        },
+        {
+          "pos": 6,
+          "number": "5",
+          "driver": "Noel Leon",
+          "team": "Campos Racing",
+          "laps": 22,
+          "gap": "+8.038s",
+          "points": 6
+        },
+        {
+          "pos": 7,
+          "number": "17",
+          "driver": "Tasanapol Inthraphuvasak",
+          "team": "ART Grand Prix",
+          "laps": 22,
+          "gap": "+12.753s",
+          "points": 4
+        },
+        {
+          "pos": 8,
+          "number": "3",
+          "driver": "Ritomo Miyata",
+          "team": "Hitech",
+          "laps": 22,
+          "gap": "+16.129s",
+          "points": 3
+        },
+        {
+          "pos": 9,
+          "number": "8",
+          "driver": "Sebastian Montoya",
+          "team": "DAMS Lucas Oil",
+          "laps": 22,
+          "gap": "+18.195s",
+          "points": 2
+        },
+        {
+          "pos": 10,
+          "number": "1",
+          "driver": "Freddie Slater",
+          "team": "Invicta Racing",
+          "laps": 22,
+          "gap": "+18.761s",
+          "points": 2
+        },
+        {
+          "pos": 11,
+          "number": "23",
+          "driver": "Rafael Villagomez",
+          "team": "Van Amersfoort Racing",
+          "laps": 22,
+          "gap": "+19.288s",
+          "points": 0
+        },
+        {
+          "pos": 12,
+          "number": "14",
+          "driver": "Martinius Stenshorne",
+          "team": "Rodin Motorsport",
+          "laps": 22,
+          "gap": "+22.607s",
+          "points": 0
+        },
+        {
+          "pos": 13,
+          "number": "2",
+          "driver": "Joshua Dürksen",
+          "team": "Invicta Racing",
+          "laps": 22,
+          "gap": "+26.870s",
+          "points": 0
+        },
+        {
+          "pos": 14,
+          "number": "9",
+          "driver": "Gabriele Mini",
+          "team": "MP Motorsport",
+          "laps": 22,
+          "gap": "+28.549s",
+          "points": 0
+        },
+        {
+          "pos": 15,
+          "number": "11",
+          "driver": "Nicola Lacorte",
+          "team": "PREMA Racing",
+          "laps": 22,
+          "gap": "+37.090s",
+          "points": 0
+        },
+        {
+          "pos": 16,
+          "number": "20",
+          "driver": "Emerson Fittipaldi",
+          "team": "AIX Racing",
+          "laps": 22,
+          "gap": "+42.440s",
+          "points": 0
+        },
+        {
+          "pos": 17,
+          "number": "21",
+          "driver": "Nicolas Pino",
+          "team": "AIX Racing",
+          "laps": 22,
+          "gap": "+43.732s",
+          "points": 0
+        },
+        {
+          "pos": 18,
+          "number": "4",
+          "driver": "Roman Bilinski",
+          "team": "Hitech",
+          "laps": 22,
+          "gap": "+61.393s",
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "16",
+          "driver": "Tuukka Taponen",
+          "team": "ART Grand Prix",
+          "laps": 6,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "10",
+          "driver": "Oliver Goethe",
+          "team": "MP Motorsport",
+          "laps": 3,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "6",
+          "driver": "Nikola Tsolov",
+          "team": "Campos Racing",
+          "laps": 0,
+          "points": 0
+        },
+        {
+          "pos": null,
+          "status": "DNF",
+          "number": "12",
+          "driver": "Mari Boya",
+          "team": "PREMA Racing",
+          "laps": 0,
+          "points": 0
+        }
+      ],
+      "source": {
+        "url": "https://www.fiaformula2.com/en/racing/2026/yas-marina",
+        "title": "FIA Formula 2 — Abu Dhabi Grand Prix: Carrera principal (resultados)",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-12-06T11:24:43Z"
       }
     }
   ]
