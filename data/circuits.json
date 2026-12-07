@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T12:52:47Z",
+  "generatedAt": "2026-12-07T02:15:55Z",
   "circuits": [
     {
       "id": "aberdeen",
@@ -1962,6 +1962,11 @@
       "checkedAt": "2026-11-13T04:56:42Z"
     },
     {
+      "id": "intercity-istanbul-park",
+      "name": "Intercity Istanbul Park",
+      "checkedAt": "2026-12-07T02:15:55Z"
+    },
+    {
       "id": "interlagos",
       "name": "Autódromo José Carlos Pace",
       "wikidata": "Q171387",
@@ -2093,6 +2098,39 @@
       "coordsApprox": true,
       "city": "Jeddah",
       "checkedAt": "2026-11-13T05:27:41Z"
+    },
+    {
+      "id": "jeddah-corniche",
+      "name": "Circuito de la Corniche de Yeda",
+      "wikidata": "Q102141307",
+      "lat": 21.63194,
+      "lon": 39.10444,
+      "city": "Yeda",
+      "lengthM": 6175,
+      "turns": 27,
+      "opened": 2021,
+      "capacity": 50000,
+      "lapRecord": {
+        "time": "1:30.734",
+        "driver": "Lewis Hamilton",
+        "vehicle": "Mercedes W12",
+        "year": 2021,
+        "series": "F1"
+      },
+      "summary": "El circuito de la Corniche de Yeda (en árabe: حلبة كورنيش جدة) es un circuito urbano de carreras ubicado en Yeda, Arabia Saudita. Fue anunciado en diciembre de 2020 y es sede del Gran Premio de Arabia Saudita de Fórmula 1 desde 2021.",
+      "summaryLang": "es",
+      "website": "https://jeddahcircuit.com/",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Circuito_de_la_Corniche_de_Yeda",
+      "map": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jeddah_Formula_E_Layout.png/960px-Jeddah_Formula_E_Layout.png",
+        "width": 960,
+        "height": 380,
+        "credit": "WL2392",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jeddah_Formula_E_Layout.png"
+      },
+      "checkedAt": "2026-12-07T02:15:55Z",
+      "hasTrack": true
     },
     {
       "id": "jerez",
