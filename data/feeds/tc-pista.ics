@@ -4,4 +4,28 @@ PRODID:-//Agenda Deporte Motor//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:TC Pista
+BEGIN:VEVENT
+UID:bdd13bcb25279ab8@agendadeportemotor.local
+DTSTAMP:20261208T035934Z
+DTSTART:20261206T130000Z
+DTEND:20261206T132000Z
+SUMMARY:TC Pista (Roberto José Mouras) - 2° Serie
+DESCRIPTION:Transmisión habitual: Motorplay\, Carburando\nFuente: https://
+ actc.org.ar/tcp/resultados\nDónde verlo:\nMotorplay: https://www.motorpla
+ y.tv/ar\nCarburando: https://www.carburando.com/
+LOCATION:Roberto José Mouras\, Argentina
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6ead299b25e77e76@agendadeportemotor.local
+DTSTAMP:20261208T035934Z
+DTSTART:20261206T153900Z
+DTEND:20261206T161900Z
+SUMMARY:TC Pista (Roberto José Mouras) - Final
+DESCRIPTION:Transmisión habitual: Motorplay\, Carburando\nFuente: https://
+ actc.org.ar/tcp/resultados\nDónde verlo:\nMotorplay: https://www.motorpla
+ y.tv/ar\nCarburando: https://www.carburando.com/
+LOCATION:Roberto José Mouras\, Argentina
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
