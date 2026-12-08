@@ -1,0 +1,24 @@
+{
+  "seriesId": "wrc",
+  "eventId": "125606d448385762",
+  "updatedAt": "2026-12-08T17:40:04Z",
+  "surface": "tierra",
+  "stages": [
+    {
+      "code": "Shakedown",
+      "name": "Shakedown",
+      "kind": "shakedown",
+      "date": "2027-03-18",
+      "startUtc": "2027-03-18T05:01:00Z",
+      "localStartText": "08:01",
+      "sessionId": "8120e8c58ee536a1"
+    }
+  ],
+  "source": {
+    "url": "https://www.wrc.com/en/events/wrc-safari-rally-kenya-2027/itinerary-wrc-safari-rally-kenya-2027",
+    "title": "WRC.com: WRC Safari Rally Kenya 2027",
+    "kind": "api",
+    "method": "directo",
+    "fetchedAt": "2026-12-08T17:40:04Z"
+  }
+}
