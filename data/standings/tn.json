@@ -1,7 +1,7 @@
 {
   "seriesId": "tn",
   "season": 2026,
-  "updatedAt": "2026-12-02T12:52:47Z",
+  "updatedAt": "2026-12-09T19:58:16Z",
   "tables": [
     {
       "title": "Clase 2",
@@ -148,17 +148,17 @@
         },
         {
           "pos": 21,
-          "name": "Collazo, Pablo",
-          "team": "Ale Bucci Racing",
-          "number": "117",
-          "points": 87
-        },
-        {
-          "pos": 22,
           "name": "Evolo, Horacio",
           "team": "Evolo Motorsport",
           "number": "29",
           "points": 87.5
+        },
+        {
+          "pos": 22,
+          "name": "Collazo, Pablo",
+          "team": "Ale Bucci Racing",
+          "number": "117",
+          "points": 87
         },
         {
           "pos": 23,
@@ -260,24 +260,24 @@
         },
         {
           "pos": 37,
+          "name": "Perez, Sebastian",
+          "team": "Diego Perez Competicion",
+          "number": "22",
+          "points": 16.5
+        },
+        {
+          "pos": 38,
           "name": "Gómez Fredes, Fernando",
           "team": "GR Competicion",
           "number": "201",
           "points": 16.5
         },
         {
-          "pos": 38,
+          "pos": 39,
           "name": "Bonomo, Agustin",
           "team": "Bonomo Motorsport",
           "number": "56",
           "points": 15
-        },
-        {
-          "pos": 39,
-          "name": "Grippo, Ignacio",
-          "team": "GR Competicion",
-          "number": "78",
-          "points": 13
         },
         {
           "pos": 40,
@@ -288,10 +288,10 @@
         },
         {
           "pos": 41,
-          "name": "Della Santina, Nahuel",
-          "team": "Giacone Competicion",
-          "number": "119",
-          "points": 10
+          "name": "Grippo, Ignacio",
+          "team": "GR Competicion",
+          "number": "78",
+          "points": 13
         },
         {
           "pos": 42,
@@ -305,41 +305,55 @@
           "name": "Donzino, Maximo",
           "team": "Monti Motorsport",
           "number": "71",
-          "points": 9
+          "points": 10.5
         },
         {
           "pos": 44,
+          "name": "Della Santina, Nahuel",
+          "team": "Giacone Competicion",
+          "number": "119",
+          "points": 10
+        },
+        {
+          "pos": 45,
+          "name": "Grippo, Pablo",
+          "team": "GR Competicion",
+          "number": "75",
+          "points": 9
+        },
+        {
+          "pos": 46,
           "name": "Martinez Minetti, Gaston",
           "team": "GM Racing Team",
           "number": "84",
           "points": 8.5
         },
         {
-          "pos": 45,
-          "name": "Arrate, Jose Luis",
-          "team": "Jorge Piedra Competicion",
-          "number": "73",
-          "points": 6
-        },
-        {
-          "pos": 46,
+          "pos": 47,
           "name": "Farina, Diego",
           "team": "Guindani Racing",
           "number": "116",
           "points": 6
         },
         {
-          "pos": 47,
-          "name": "Kirstein, Damian",
-          "team": "GPA Racing",
-          "number": "28",
-          "points": 3
+          "pos": 48,
+          "name": "Arrate, Jose Luis",
+          "team": "Jorge Piedra Competicion",
+          "number": "73",
+          "points": 6
         },
         {
-          "pos": 48,
+          "pos": 49,
           "name": "Vaira, Cristian",
           "team": "Giacone Competicion",
           "number": "36",
+          "points": 3
+        },
+        {
+          "pos": 50,
+          "name": "Kirstein, Damian",
+          "team": "GPA Racing",
+          "number": "28",
           "points": 3
         }
       ]
@@ -461,17 +475,17 @@
         },
         {
           "pos": 17,
-          "name": "Gassmann, Joel",
-          "team": "Scuderia Philagro JT",
-          "number": "8",
-          "points": 128
-        },
-        {
-          "pos": 18,
           "name": "Yannantuoni, Fabian",
           "team": "Paladini Racing",
           "number": "9",
           "points": 128.5
+        },
+        {
+          "pos": 18,
+          "name": "Gassmann, Joel",
+          "team": "Scuderia Philagro JT",
+          "number": "8",
+          "points": 128
         },
         {
           "pos": 19,
@@ -642,6 +656,6 @@
     "title": "Campeonato Turismo Nacional 2026",
     "kind": "html",
     "method": "directo",
-    "fetchedAt": "2026-12-02T12:52:47Z"
+    "fetchedAt": "2026-12-09T19:58:16Z"
   }
 }
