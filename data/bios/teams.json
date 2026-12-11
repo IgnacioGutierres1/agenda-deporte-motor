@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T19:58:16Z",
+  "generatedAt": "2026-12-11T05:18:11Z",
   "teams": [
     {
       "id": "23xi-racing",
@@ -220,28 +220,6 @@
       },
       "founded": 1990,
       "country": "Francia",
-      "titles": [
-        {
-          "season": 2018,
-          "series": "FIA World Endurance Championship · Clase LMP2 · Temporada 2018-19",
-          "seriesId": "wec"
-        },
-        {
-          "season": 2016,
-          "series": "FIA World Endurance Championship · Clase LMP2",
-          "seriesId": "wec"
-        },
-        {
-          "season": 2014,
-          "series": "European Le Mans Series · Clase LMP2",
-          "seriesId": "elms"
-        },
-        {
-          "season": 2013,
-          "series": "European Le Mans Series · Clase LMP2",
-          "seriesId": "elms"
-        }
-      ],
       "website": "https://www.alpinecars.com/fr/wec-2021/",
       "updatedAt": "2026-11-14T09:00:57Z"
     },
@@ -650,17 +628,6 @@
         "url": "https://en.wikipedia.org/wiki/Brad_Jones_Racing"
       },
       "country": "Australia",
-      "updatedAt": "2026-11-14T09:00:57Z"
-    },
-    {
-      "id": "bretton-racing",
-      "titles": [
-        {
-          "season": 2024,
-          "series": "Asian Le Mans Series · Clase LMP3 · Temporada 2024-25",
-          "seriesId": "alms"
-        }
-      ],
       "updatedAt": "2026-11-14T09:00:57Z"
     },
     {
@@ -2791,6 +2758,21 @@
       "principal": "Olaf Manthey",
       "website": "http://www.manthey-racing.de/",
       "updatedAt": "2026-11-14T09:00:57Z"
+    },
+    {
+      "id": "manthey-the-bend",
+      "wikidata": "Q251831",
+      "summary": {
+        "text": "Manthey Racing es un equipo de automovilismo alemán. Fue fundado en 1996 por el piloto Olaf Manthey, y tiene su sede en Meuspath, cerca del circuito de Nürburgring. Es reconocido por sus éxitos en las 24 Horas de Nürburgring y por ser el equipo oficial de Porsche en el Campeonato Mundial de Resistencia de la FIA (en la clase GT).",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Manthey_Racing"
+      },
+      "founded": 1996,
+      "base": "Meuspath, Alemania",
+      "country": "Alemania",
+      "principal": "Olaf Manthey",
+      "website": "http://www.manthey-racing.de/",
+      "updatedAt": "2026-12-11T05:18:11Z"
     },
     {
       "id": "martos-competicion",

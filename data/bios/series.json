@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T11:30:12Z",
+  "generatedAt": "2026-12-11T05:18:11Z",
   "series": [
     {
       "seriesId": "24h-series",
@@ -504,7 +504,6 @@
           "season": 2024,
           "driver": "Jens Reno Møller / Theodor Jensen",
           "team": "Bretton Racing",
-          "teamId": "bretton-racing",
           "note": "Clase LMP3 · Temporada 2024-25"
         },
         {
@@ -2425,14 +2424,12 @@
           "season": 2014,
           "driver": "Paul-Loup Chatin / Nelson Panciatici / Oliver Webb",
           "team": "Signatech Alpine",
-          "teamId": "alpine-endurance-team",
           "note": "Clase LMP2"
         },
         {
           "season": 2013,
           "driver": "Nelson Panciatici / Pierre Ragues",
           "team": "Signatech Alpine",
-          "teamId": "alpine-endurance-team",
           "note": "Clase LMP2"
         },
         {
@@ -3654,7 +3651,8 @@
           "season": 2025,
           "driver": "Leonardo Fornaroli",
           "team": "Invicta Racing",
-          "teamId": "invicta-racing"
+          "teamId": "invicta-racing",
+          "driverId": "fornaroli-leonardo"
         },
         {
           "season": 2024,
@@ -3773,7 +3771,8 @@
           "season": 2024,
           "driver": "Leonardo Fornaroli",
           "team": "Trident",
-          "teamId": "trident"
+          "teamId": "trident",
+          "driverId": "fornaroli-leonardo"
         },
         {
           "season": 2023,
@@ -5098,7 +5097,6 @@
         {
           "season": 2017,
           "driver": "Alexander Mattschull",
-          "driverId": "alexander-mattschull",
           "team": "Rinaldi Racing",
           "teamId": "rinaldi-racing",
           "note": "Pro-Am Cup"
@@ -9442,6 +9440,14 @@
     },
     {
       "seriesId": "nls",
+      "wikidata": "Q320469",
+      "summary": {
+        "text": "El Campeonato de Resistencia de Nürburgring (en alemán: Nürburgring Langstrecken-Serie o NLS, anteriormente VLN Langstreckenmeisterschaft Nürburgring) es una competición de automovilismo que se disputa en Nürburgring, Alemania desde el año 1977. El Campeonato de Nürburgring de Resistencia es organizado por la Veranstaltergemeinschaft Langstreckenpokal Nürburgring (\"Comunidad de Organizadores de Copas de Nürburgring de Resistencia\", abreviada VLN). Participan desde turismos de serie hasta gran turismos preparados para competición, divididos en numerosas clases semejantes a las usadas en las 24 Horas de Nürburgring.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Campeonato_de_Resistencia_de_N%C3%BCrburgring"
+      },
+      "founded": 1977,
+      "organizer": "VLN e.V.",
       "champions": [
         {
           "season": 2024,
@@ -9735,15 +9741,6 @@
           "vehicle": "Simca Rallye"
         }
       ],
-      "updatedAt": "2026-12-05T11:30:12Z",
-      "wikidata": "Q320469",
-      "summary": {
-        "text": "El Campeonato de Resistencia de Nürburgring (en alemán: Nürburgring Langstrecken-Serie o NLS, anteriormente VLN Langstreckenmeisterschaft Nürburgring) es una competición de automovilismo que se disputa en Nürburgring, Alemania desde el año 1977. El Campeonato de Nürburgring de Resistencia es organizado por la Veranstaltergemeinschaft Langstreckenpokal Nürburgring (\"Comunidad de Organizadores de Copas de Nürburgring de Resistencia\", abreviada VLN). Participan desde turismos de serie hasta gran turismos preparados para competición, divididos en numerosas clases semejantes a las usadas en las 24 Horas de Nürburgring.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Campeonato_de_Resistencia_de_N%C3%BCrburgring"
-      },
-      "founded": 1977,
-      "organizer": "VLN e.V.",
       "records": [
         {
           "label": "Más títulos",
@@ -9769,7 +9766,8 @@
       "championsSource": {
         "url": "https://de.wikipedia.org/wiki/N%C3%BCrburgring_Langstrecken-Serie",
         "title": "Nürburgring Langstrecken-Serie"
-      }
+      },
+      "updatedAt": "2026-12-05T11:30:12Z"
     },
     {
       "seriesId": "porsche-supercup",
@@ -11525,6 +11523,14 @@
     },
     {
       "seriesId": "super-taikyu",
+      "wikidata": "Q16141123",
+      "summary": {
+        "text": "Super Taikyu (スーパー耐久, Super Endurance), formerly known as the Super N1 Taikyu Series prior to 2005 and N1 Endurance Series prior to 1995, and currently named the Eneos Super Taikyu Series Empowered by Bridgestone for sponsorship reasons, is a Japanese endurance racing series that began in 1991. In contrast to the Super GT series, Super Taikyu is a pro-am racing series for commercially available racing vehicles such as GT3, GT4, and TCR cars, and minimally modified production vehicles mainly from the Japanese domestic market.",
+        "lang": "en",
+        "url": "https://en.wikipedia.org/wiki/Super_Taikyu_Series"
+      },
+      "founded": 2008,
+      "organizer": "Super Taikyu Organization (STO)",
       "champions": [
         {
           "season": 2024,
@@ -11613,9 +11619,9 @@
           "season": 2021,
           "driver": "Satoshi Hoshino / Tomonobu Fujii / Tsubasa Kondō",
           "team": "D'station Racing",
+          "teamId": "d-station-racing",
           "vehicle": "Aston Martin AMR Vantage GT3",
-          "note": "Clase ST-X",
-          "teamId": "d-station-racing"
+          "note": "Clase ST-X"
         },
         {
           "season": 2021,
@@ -11696,9 +11702,9 @@
           "season": 2019,
           "driver": "Kenji Hama / Tatsuya Hoshino / Manabu Orido / Kenji Kobayashi / Tsubasa Kondō",
           "team": "D'station Racing",
+          "teamId": "d-station-racing",
           "vehicle": "Porsche 911 GT3 Cup",
-          "note": "Clase ST-1",
-          "teamId": "d-station-racing"
+          "note": "Clase ST-1"
         },
         {
           "season": 2018,
@@ -11725,9 +11731,9 @@
           "season": 2018,
           "driver": "Kenji Hama / Tatsuya Hoshino / Manabu Orido / Kenji Kobayashi / Ryūichirō Tomita / Lee Jung-woo",
           "team": "D'station Racing",
+          "teamId": "d-station-racing",
           "vehicle": "Porsche 911 GT3 Cup",
-          "note": "Clase ST-1",
-          "teamId": "d-station-racing"
+          "note": "Clase ST-1"
         },
         {
           "season": 2017,
@@ -11770,9 +11776,9 @@
           "season": 2016,
           "driver": "Seiji Ara / Satoshi Hoshino / Tatsuya Hoshino / Lee Jung-woo",
           "team": "D'station Racing",
+          "teamId": "d-station-racing",
           "vehicle": "Porsche 911 GT3 Cup",
-          "note": "Clase ST-1",
-          "teamId": "d-station-racing"
+          "note": "Clase ST-1"
         },
         {
           "season": 2015,
@@ -11869,15 +11875,6 @@
           "note": "Clase ST-1"
         }
       ],
-      "updatedAt": "2026-12-05T11:30:12Z",
-      "wikidata": "Q16141123",
-      "summary": {
-        "text": "Super Taikyu (スーパー耐久, Super Endurance), formerly known as the Super N1 Taikyu Series prior to 2005 and N1 Endurance Series prior to 1995, and currently named the Eneos Super Taikyu Series Empowered by Bridgestone for sponsorship reasons, is a Japanese endurance racing series that began in 1991. In contrast to the Super GT series, Super Taikyu is a pro-am racing series for commercially available racing vehicles such as GT3, GT4, and TCR cars, and minimally modified production vehicles mainly from the Japanese domestic market.",
-        "lang": "en",
-        "url": "https://en.wikipedia.org/wiki/Super_Taikyu_Series"
-      },
-      "founded": 2008,
-      "organizer": "Super Taikyu Organization (STO)",
       "records": [
         {
           "label": "Más títulos",
@@ -11903,7 +11900,8 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/Super_Taikyu_Series",
         "title": "Super Taikyu Series"
-      }
+      },
+      "updatedAt": "2026-12-05T11:30:12Z"
     },
     {
       "seriesId": "supercars",
@@ -14938,7 +14936,6 @@
           "season": 2018,
           "driver": "Nicolas Lapierre / André Negrão / Pierre Thiriet",
           "team": "Signatech Alpine Matmut",
-          "teamId": "alpine-endurance-team",
           "note": "Clase LMP2 · Temporada 2018-19"
         },
         {
@@ -14992,7 +14989,6 @@
           "season": 2016,
           "driver": "Nicolas Lapierre / Gustavo Menezes / Stéphane Richelmi",
           "team": "Signatech Alpine",
-          "teamId": "alpine-endurance-team",
           "note": "Clase LMP2"
         },
         {

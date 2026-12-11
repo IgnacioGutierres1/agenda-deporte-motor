@@ -2,6 +2,278 @@
   "version": 1,
   "bios": [
     {
+      "id": "abdulla-al-khelaifi",
+      "wikidata": "Q134993476",
+      "summary": {
+        "text": "Abdulla Ali Al-Khelaifi (born 8 May 1990 in Doha) is a Qatari racing driver who competes in the European Le Mans Series with Team Qatar by Iron Lynx. He previously competed in the 2025 GT World Challenge Europe Endurance Cup with QMMF by Saintéloc Racing.",
+        "lang": "en",
+        "url": "https://en.wikipedia.org/wiki/Abdulla_Al-Khelaifi"
+      },
+      "birthDate": "1990-05-08",
+      "birthPlace": "Doha, Catar",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Al-Khelaifi_Silverstone_2026.jpg/500px-Al-Khelaifi_Silverstone_2026.jpg",
+        "width": 480,
+        "height": 600,
+        "credit": "DriverDatabase1",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Al-Khelaifi_Silverstone_2026.jpg"
+      },
+      "career": [
+        {
+          "season": 2026,
+          "series": "24H Series - 992-AM",
+          "seriesId": "24h-series",
+          "team": "QMMF by HRT Performance",
+          "pos": 8,
+          "points": 80,
+          "races": 2,
+          "wins": 2,
+          "podiums": 2,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "European Le Mans Series - LMGT3",
+          "seriesId": "elms",
+          "team": "Team Qatar by Iron Lynx",
+          "pos": 3,
+          "points": 78,
+          "races": 6,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 4,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "24 Hours of Le Mans - LMGT3",
+          "team": "Team Qatar by Iron Lynx",
+          "pos": 16,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Asian Le Mans Series (GT3)",
+          "seriesId": "alms",
+          "team": "Team Qatar by Iron Lynx",
+          "pos": 1,
+          "points": 35,
+          "races": 2,
+          "wins": 0,
+          "source": "app"
+        },
+        {
+          "season": 2026,
+          "series": "FIA World Endurance Championship",
+          "seriesId": "wec",
+          "team": "Team Qatar by Iron Lynx",
+          "source": "app"
+        },
+        {
+          "season": 2025,
+          "series": "Middle East Trophy - 992",
+          "team": "QMMF by HRT",
+          "pos": 1,
+          "points": 80,
+          "races": 2,
+          "wins": 2,
+          "podiums": 2,
+          "poles": 1,
+          "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "GT World Challenge Europe Endurance Cup",
+          "seriesId": "gtwc-europe",
+          "team": "QMMF by Saintéloc Racing",
+          "points": 0,
+          "races": 5,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "GT World Challenge Europe Endurance Cup - Bronze",
+          "seriesId": "gtwc-europe",
+          "team": "QMMF by Saintéloc Racing",
+          "pos": 22,
+          "points": 18,
+          "races": 5,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "GT World Challenge Europe Sprint Cup",
+          "seriesId": "gtwc-europe",
+          "team": "QMMF by Saintéloc Racing",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "GT World Challenge Europe Sprint Cup - Bronze",
+          "seriesId": "gtwc-europe",
+          "team": "QMMF by Saintéloc Racing",
+          "pos": 21,
+          "points": 3.5,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "Asian Le Mans Series - GT",
+          "seriesId": "alms",
+          "team": "QMMF by GetSpeed",
+          "pos": 13,
+          "points": 27,
+          "races": 6,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "Porsche Carrera Cup Middle East",
+          "team": "QMMF",
+          "pos": 16,
+          "points": 24,
+          "races": 2,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "24H Series - 992 Am",
+          "seriesId": "24h-series",
+          "team": "QMMF by HRT",
+          "pos": 14,
+          "points": 60,
+          "races": 2,
+          "wins": 2,
+          "podiums": 2,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "992 Endurance Cup - Am",
+          "team": "QMMF by HRT",
+          "pos": 1,
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "Gulf 12 Hours - 992 Cup",
+          "team": "QMMF by HRT Performance",
+          "pos": 1,
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "Asian Le Mans Series - GT",
+          "seriesId": "alms",
+          "team": "QMMF by Herberth",
+          "points": 0,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "Porsche Carrera Cup Middle East",
+          "team": "QMMF by HRT Performance",
+          "pos": 16,
+          "points": 29,
+          "races": 2,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "TCR Europe Touring Car Series",
+          "team": "QMMF Racing by PCR Sport",
+          "pos": 38,
+          "points": 0,
+          "races": 12,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "Trofeo de España TCR",
+          "team": "QMMF Racing by PCR Sport",
+          "pos": 17,
+          "points": 60,
+          "races": 2,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "Toyota Racing Development 86 Cup",
+          "pos": 8,
+          "points": 68,
+          "races": 8,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
+        }
+      ],
+      "titles": [
+        {
+          "season": 2025,
+          "series": "Middle East Trophy - 992"
+        },
+        {
+          "season": 2024,
+          "series": "992 Endurance Cup - Am"
+        }
+      ],
+      "updatedAt": "2026-12-11T05:18:11Z"
+    },
+    {
       "id": "kern-lars",
       "wikidata": "Q60478146",
       "summary": {
