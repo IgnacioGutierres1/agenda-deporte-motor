@@ -4,4 +4,19 @@ PRODID:-//Agenda Deporte Motor//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Intercontinental GT Challenge
+BEGIN:VEVENT
+UID:1979f11d6e6e6b5e@agendadeportemotor.local
+DTSTAMP:20261212T134248Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Intercontinental GT Challenge (Meguiar's Bathurst 12 Hour) - Meguia
+ r's Bathurst 12 Hour (horarios a confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión habitual: YouTube GT World\nFuente: https://www
+ .intercontinentalgtchallenge.com/calendar\nDónde verlo:\nYouTube GT World
+ : https://www.youtube.com/@GTWorld
+LOCATION:Meguiar's Bathurst 12 Hour\, Australia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
