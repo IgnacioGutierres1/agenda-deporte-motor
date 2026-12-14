@@ -1895,7 +1895,7 @@
       "id": "max-verstappen",
       "wikidata": "Q2239218",
       "summary": {
-        "text": "Max Emilian Verstappen (pronunciación en neerlandés: /ˈmɑks vɛrˈstɑ.pə(n)/; Hasselt, 30 de septiembre de 1997) es un piloto de automovilismo neerlandés nacido en Bélgica. Ganó el Campeonato Mundial de Karting en 2013 y finalizó tercero en el Campeonato Europeo de Fórmula 3 de la FIA en su debut en monoplazas. Debutó en Fórmula 1 con la escudería Toro Rosso en 2015. Desde 2016 es piloto del equipo Red Bull Racing, con el que se consagró tetracampeón del Campeonato Mundial de Fórmula 1 tras los títulos obtenidos en 2021, 2022, 2023 y 2024. También resultó subcampeón en 2025 y logró dos terceros puestos en 2019 y 2020.",
+        "text": "Max Emilian Verstappen (pronunciación en neerlandés: /ˈmɑks vɛrˈstɑ.pə(n)/; Hasselt, 30 de septiembre de 1997) es un piloto de automovilismo neerlandés nacido en Bélgica. Fue campeón del Campeonato Mundial de Karting en 2013 y tercero en el Campeonato Europeo de Fórmula 3 de la FIA en su debut en monoplazas. Debutó en Fórmula 1 con la escudería Toro Rosso en 2015. Desde 2016 es piloto del equipo Red Bull Racing, con el que se consagró tetracampeón del Campeonato Mundial de Fórmula 1 tras los títulos obtenidos en 2021, 2022, 2023 y 2024. También resultó subcampeón en 2025 y 2026, y tercero en 2019 y 2020.",
         "lang": "es",
         "url": "https://es.wikipedia.org/wiki/Max_Verstappen"
       },
@@ -1913,6 +1913,14 @@
       "career": [
         {
           "season": 2026,
+          "series": "Formula One",
+          "seriesId": "f1",
+          "team": "Oracle Red Bull Racing",
+          "pos": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "Nürburgring Langstrecken-Serie – SP9",
           "seriesId": "nls",
           "team": "Mercedes-AMG Team Verstappen Racing",
@@ -1926,7 +1934,7 @@
           "season": 2026,
           "series": "24 Hours of Nürburgring – SP9",
           "team": "Mercedes-AMG Team Verstappen Racing",
-          "pos": 19,
+          "pos": 18,
           "races": 1,
           "wins": 0,
           "podiums": 0,
@@ -1954,19 +1962,6 @@
           "podiums": 0,
           "poles": 0,
           "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Fórmula 1",
-          "seriesId": "f1",
-          "team": "Red Bull Racing",
-          "pos": 2,
-          "points": 341,
-          "races": 23,
-          "wins": 5,
-          "podiums": 14,
-          "poles": 2,
-          "source": "app"
         },
         {
           "season": 2025,
@@ -2246,7 +2241,7 @@
           "url": "https://www.youtube.com/channel/UC1Aha9aLmlkIbBN-iAttBzw"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-14T09:21:48Z"
     },
     {
       "id": "pumpelly-spencer",
