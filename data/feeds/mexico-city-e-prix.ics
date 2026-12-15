@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Deporte Motor//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mexico City E-Prix
+BEGIN:VEVENT
+UID:070860fd4d38a4d7@agendadeportemotor.local
+DTSTAMP:20261215T052618Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Mexico City E-Prix (Mexico City E-Prix) - Mexico City E-Prix (horar
+ ios a confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión: A confirmar\nFuente: https://www.fia.com/calen
+ dar
+LOCATION:Mexico City E-Prix\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

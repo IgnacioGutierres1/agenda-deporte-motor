@@ -1,0 +1,366 @@
+{
+  "seriesId": "tc-pista-mouras",
+  "eventId": "5dbf6a2f04cd85dd",
+  "updatedAt": "2026-12-15T05:26:18Z",
+  "sessions": [
+    {
+      "sessionId": "20876ee0ba1a5b2a",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "122",
+          "driver": "HAINZE DANTE RUBIERA",
+          "vehicle": "FORD",
+          "laps": 7
+        },
+        {
+          "pos": 2,
+          "number": "145",
+          "driver": "ARRIAS IÑLAKI",
+          "vehicle": "FORD",
+          "laps": 6,
+          "bestLap": "0.616"
+        },
+        {
+          "pos": 3,
+          "number": "63",
+          "driver": "IGNACIO LOVICH",
+          "vehicle": "DODGE",
+          "laps": 8,
+          "bestLap": "0.660"
+        },
+        {
+          "pos": 4,
+          "number": "77",
+          "driver": "IGNACIO VILAS",
+          "vehicle": "DODGE",
+          "laps": 7,
+          "bestLap": "0.666"
+        },
+        {
+          "pos": 5,
+          "number": "199",
+          "driver": "DAMIAN PÉREZ",
+          "vehicle": "DODGE",
+          "laps": 7,
+          "bestLap": "0.729"
+        },
+        {
+          "pos": 6,
+          "number": "44",
+          "driver": "CONDE JUAN JOSE",
+          "vehicle": "CHEVROLET",
+          "laps": 7,
+          "bestLap": "0.910"
+        },
+        {
+          "pos": 7,
+          "number": "111",
+          "driver": "IGNACIO QUINTANA",
+          "vehicle": "TORINO",
+          "laps": 8,
+          "bestLap": "0.927"
+        },
+        {
+          "pos": 8,
+          "number": "47",
+          "driver": "BAUTISTA ROQUETA",
+          "vehicle": "DODGE",
+          "laps": 8,
+          "bestLap": "1.315"
+        },
+        {
+          "pos": 9,
+          "number": "115",
+          "driver": "LUCA DE CARLO",
+          "vehicle": "CHEVROLET",
+          "laps": 7,
+          "bestLap": "1.358"
+        },
+        {
+          "pos": 10,
+          "number": "72",
+          "driver": "IGNACIO DIAZ",
+          "vehicle": "DODGE",
+          "laps": 4,
+          "bestLap": "1.382"
+        },
+        {
+          "pos": 11,
+          "number": "100",
+          "driver": "LEONARDO FORTE",
+          "vehicle": "FORD",
+          "laps": 8,
+          "bestLap": "1.634"
+        },
+        {
+          "pos": 12,
+          "number": "74",
+          "driver": "FACUNDO LUDUEÑA",
+          "vehicle": "CHEVROLET",
+          "laps": 7,
+          "bestLap": "2.727"
+        },
+        {
+          "pos": 13,
+          "number": "148",
+          "driver": "DANIEL FAGGIANO",
+          "vehicle": "DODGE",
+          "laps": 7,
+          "bestLap": "3.029"
+        }
+      ],
+      "source": {
+        "url": "https://tiempos.actc.org.ar/descargar/20261212_114142_1ER_ENTRENAMIENTO.pdf",
+        "title": "1ER ENTRENAMIENTO — Fecha 12 — LA PLATA",
+        "kind": "pdf",
+        "method": "directo",
+        "fetchedAt": "2026-12-15T05:26:18Z"
+      }
+    },
+    {
+      "sessionId": "ca822ff9e31fc839",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "63",
+          "driver": "IGNACIO LOVICH",
+          "vehicle": "DODGE",
+          "laps": 8,
+          "bestLap": "1:28.737"
+        },
+        {
+          "pos": 2,
+          "number": "77",
+          "driver": "IGNACIO VILAS",
+          "vehicle": "DODGE",
+          "laps": 8,
+          "gap": "+0.114",
+          "bestLap": "1:28.851"
+        },
+        {
+          "pos": 3,
+          "number": "122",
+          "driver": "HAINZE DANTE RUBIERA",
+          "vehicle": "FORD",
+          "laps": 9,
+          "gap": "+0.157",
+          "bestLap": "1:28.894"
+        },
+        {
+          "pos": 4,
+          "number": "145",
+          "driver": "ARRIAS IÑLAKI",
+          "vehicle": "FORD",
+          "laps": 8,
+          "gap": "+0.355",
+          "bestLap": "1:29.092"
+        },
+        {
+          "pos": 5,
+          "number": "199",
+          "driver": "DAMIAN PÉREZ",
+          "vehicle": "DODGE",
+          "laps": 7,
+          "gap": "+0.626",
+          "bestLap": "1:29.363"
+        },
+        {
+          "pos": 6,
+          "number": "111",
+          "driver": "IGNACIO QUINTANA",
+          "vehicle": "TORINO",
+          "laps": 8,
+          "gap": "+0.741",
+          "bestLap": "1:29.478"
+        },
+        {
+          "pos": 7,
+          "number": "44",
+          "driver": "CONDE JUAN JOSE",
+          "vehicle": "CHEVROLET",
+          "laps": 9,
+          "gap": "+0.763",
+          "bestLap": "1:29.500"
+        },
+        {
+          "pos": 8,
+          "number": "115",
+          "driver": "LUCA DE CARLO",
+          "vehicle": "CHEVROLET",
+          "laps": 8,
+          "gap": "+0.943",
+          "bestLap": "1:29.680"
+        },
+        {
+          "pos": 9,
+          "number": "47",
+          "driver": "BAUTISTA ROQUETA",
+          "vehicle": "DODGE",
+          "laps": 8,
+          "gap": "+1.066",
+          "bestLap": "1:29.803"
+        },
+        {
+          "pos": 10,
+          "number": "72",
+          "driver": "IGNACIO DIAZ",
+          "vehicle": "DODGE",
+          "laps": 8,
+          "gap": "+1.580",
+          "bestLap": "1:30.317"
+        },
+        {
+          "pos": 11,
+          "number": "100",
+          "driver": "LEONARDO FORTE",
+          "vehicle": "FORD",
+          "laps": 8,
+          "gap": "+1.625",
+          "bestLap": "1:30.362"
+        },
+        {
+          "pos": 12,
+          "number": "74",
+          "driver": "FACUNDO LUDUEÑA",
+          "vehicle": "CHEVROLET",
+          "laps": 8,
+          "gap": "+2.475",
+          "bestLap": "1:31.212"
+        },
+        {
+          "pos": 13,
+          "number": "148",
+          "driver": "DANIEL FAGGIANO",
+          "vehicle": "DODGE",
+          "laps": 7,
+          "gap": "+3.648",
+          "bestLap": "1:32.385"
+        }
+      ],
+      "source": {
+        "url": "https://tiempos.actc.org.ar/descargar/20261212_141922_2DO_ENTRENAMIENTOS.pdf",
+        "title": "2DO ENTRENAMIENTOS — Fecha 12 — LA PLATA",
+        "kind": "pdf",
+        "method": "directo",
+        "fetchedAt": "2026-12-15T05:26:18Z"
+      }
+    },
+    {
+      "sessionId": "cf5839a1ee466e6d",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "122",
+          "driver": "HAINZE DANTE RUBIERA",
+          "vehicle": "FORD",
+          "laps": 5,
+          "time": "7:24.900"
+        },
+        {
+          "pos": 2,
+          "number": "63",
+          "driver": "IGNACIO LOVICH",
+          "vehicle": "DODGE",
+          "laps": 5,
+          "gap": "+5.625"
+        },
+        {
+          "pos": 3,
+          "number": "145",
+          "driver": "ARRIAS IÑLAKI",
+          "vehicle": "FORD",
+          "laps": 5,
+          "gap": "+5.973"
+        },
+        {
+          "pos": 4,
+          "number": "115",
+          "driver": "LUCA DE CARLO",
+          "vehicle": "CHEVROLET",
+          "laps": 5,
+          "gap": "+6.543"
+        },
+        {
+          "pos": 5,
+          "number": "77",
+          "driver": "IGNACIO VILAS",
+          "vehicle": "DODGE",
+          "laps": 5,
+          "gap": "+6.544"
+        },
+        {
+          "pos": 6,
+          "number": "199",
+          "driver": "DAMIAN PÉREZ",
+          "vehicle": "DODGE",
+          "laps": 5,
+          "gap": "+7.211"
+        },
+        {
+          "pos": 7,
+          "number": "44",
+          "driver": "CONDE JUAN JOSE",
+          "vehicle": "CHEVROLET",
+          "laps": 5,
+          "gap": "+7.530"
+        },
+        {
+          "pos": 8,
+          "number": "111",
+          "driver": "IGNACIO QUINTANA",
+          "vehicle": "TORINO",
+          "laps": 5,
+          "gap": "+9.742"
+        },
+        {
+          "pos": 9,
+          "number": "100",
+          "driver": "LEONARDO FORTE",
+          "vehicle": "FORD",
+          "laps": 5,
+          "gap": "+18.969"
+        },
+        {
+          "pos": 10,
+          "number": "148",
+          "driver": "DANIEL FAGGIANO",
+          "vehicle": "DODGE",
+          "laps": 5,
+          "gap": "+21.467"
+        },
+        {
+          "pos": 11,
+          "number": "72",
+          "driver": "IGNACIO DIAZ",
+          "vehicle": "DODGE",
+          "laps": 5,
+          "gap": "+22.831"
+        },
+        {
+          "pos": 12,
+          "number": "47",
+          "driver": "BAUTISTA ROQUETA",
+          "vehicle": "DODGE",
+          "laps": 5,
+          "gap": "+32.293"
+        },
+        {
+          "pos": 13,
+          "number": "74",
+          "driver": "FACUNDO LUDUEÑA",
+          "vehicle": "CHEVROLET",
+          "laps": 5,
+          "gap": "+41.831"
+        }
+      ],
+      "source": {
+        "url": "https://tiempos.actc.org.ar/descargar/20261213_094128_SERIE_UNICA.pdf",
+        "title": "SERIE UNICA — Fecha 12 — LA PLATA",
+        "kind": "pdf",
+        "method": "directo",
+        "fetchedAt": "2026-12-15T05:26:18Z"
+      }
+    }
+  ]
+}

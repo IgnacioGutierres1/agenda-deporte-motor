@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T22:00:04Z",
+  "generatedAt": "2026-12-15T05:24:00Z",
   "items": [
     {
       "seriesId": "fia-gt-world-cup",
@@ -195,7 +195,35 @@
         "title": "CDA - Calendario",
         "kind": "html",
         "method": "directo",
-        "fetchedAt": "2026-12-07T22:00:04Z"
+        "fetchedAt": "2026-12-15T05:24:00Z"
+      }
+    },
+    {
+      "seriesId": "mexico-city-e-prix",
+      "name": "Mexico City E-Prix",
+      "officialUrl": "https://www.fia.com/calendar",
+      "firstSeen": "2026-12-15",
+      "nextEventDate": "2027-01-16",
+      "source": {
+        "url": "https://www.fia.com/calendar",
+        "title": "Calendar | Federation Internationale de l'Automobile",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-12-15T05:24:00Z"
+      }
+    },
+    {
+      "seriesId": "austin-e-prix",
+      "name": "Austin E-Prix",
+      "officialUrl": "https://www.fia.com/calendar",
+      "firstSeen": "2026-12-15",
+      "nextEventDate": "2027-02-06",
+      "source": {
+        "url": "https://www.fia.com/calendar",
+        "title": "Calendar | Federation Internationale de l'Automobile",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-12-15T05:24:00Z"
       }
     }
   ]

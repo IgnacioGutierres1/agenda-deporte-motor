@@ -1,0 +1,268 @@
+{
+  "seriesId": "tc-pickup",
+  "eventId": "b460544302918d9b",
+  "updatedAt": "2026-12-15T05:26:18Z",
+  "sessions": [
+    {
+      "sessionId": "ca85f2ef4e221ef1",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "11",
+          "driver": "Gastón Mazzacane",
+          "vehicle": "FOTON",
+          "laps": 8
+        },
+        {
+          "pos": 2,
+          "number": "147",
+          "driver": "Marco Dianda",
+          "vehicle": "VW",
+          "laps": 9,
+          "bestLap": "0.013"
+        },
+        {
+          "pos": 3,
+          "number": "256",
+          "driver": "Otto Fritzler",
+          "vehicle": "FORD",
+          "laps": 10,
+          "bestLap": "0.375"
+        },
+        {
+          "pos": 4,
+          "number": "68",
+          "driver": "Julian SANTERO",
+          "vehicle": "FORD",
+          "laps": 10,
+          "bestLap": "0.376"
+        },
+        {
+          "pos": 5,
+          "number": "86",
+          "driver": "Ignacio Faín",
+          "vehicle": "FORD",
+          "laps": 7,
+          "bestLap": "0.414"
+        },
+        {
+          "pos": 6,
+          "number": "119",
+          "driver": "Hernán Palazzo",
+          "vehicle": "TOYOTA",
+          "laps": 10,
+          "bestLap": "0.599"
+        },
+        {
+          "pos": 7,
+          "number": "121",
+          "driver": "MARTINEZ OMAR",
+          "vehicle": "TOYOTA",
+          "laps": 7,
+          "bestLap": "1.324"
+        },
+        {
+          "pos": 8,
+          "number": "12",
+          "driver": "Tomás Abdala",
+          "vehicle": "FORD",
+          "laps": 9,
+          "bestLap": "1.413"
+        },
+        {
+          "pos": 9,
+          "number": "112",
+          "driver": "Lucas Valle",
+          "vehicle": "TOYOTA",
+          "laps": 11,
+          "bestLap": "1.907"
+        },
+        {
+          "pos": 10,
+          "number": "13",
+          "driver": "Diego De Carlo",
+          "vehicle": "VW",
+          "laps": 8,
+          "bestLap": "2.844"
+        },
+        {
+          "pos": 11,
+          "number": "50",
+          "driver": "DOSE CHRISTIAN",
+          "vehicle": "CHEVROLET",
+          "laps": 10,
+          "bestLap": "3.888"
+        },
+        {
+          "pos": 12,
+          "number": "41",
+          "driver": "LLAVER BERNARDO",
+          "vehicle": "VW",
+          "laps": 3,
+          "bestLap": "4.264"
+        },
+        {
+          "pos": 13,
+          "number": "1",
+          "driver": "Agustín Canapino",
+          "vehicle": "CHEVROLET",
+          "laps": 4,
+          "bestLap": "5.715"
+        },
+        {
+          "pos": 14,
+          "number": "3",
+          "driver": "Mariano Werner",
+          "vehicle": "FOTON",
+          "laps": 6,
+          "bestLap": "8.209"
+        },
+        {
+          "pos": null,
+          "status": "DNS",
+          "number": "122",
+          "driver": "Andres JAKOS",
+          "vehicle": "TOYOTA"
+        }
+      ],
+      "source": {
+        "url": "https://tiempos.actc.org.ar/descargar/20261212_111731_1ER_ENTRENAMIENTO.pdf",
+        "title": "1ER ENTRENAMIENTO — Fecha 11 — LA PLATA",
+        "kind": "pdf",
+        "method": "directo",
+        "fetchedAt": "2026-12-15T05:26:18Z"
+      }
+    },
+    {
+      "sessionId": "c04206eea17748e2",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "1",
+          "driver": "Agustín Canapino",
+          "vehicle": "CHEVROLET",
+          "laps": 12
+        },
+        {
+          "pos": 2,
+          "number": "68",
+          "driver": "Julian SANTERO",
+          "vehicle": "FORD",
+          "laps": 8,
+          "bestLap": "0.139"
+        },
+        {
+          "pos": 3,
+          "number": "11",
+          "driver": "Gastón Mazzacane",
+          "vehicle": "FOTON",
+          "laps": 5,
+          "bestLap": "0.149"
+        },
+        {
+          "pos": 4,
+          "number": "119",
+          "driver": "Hernán Palazzo",
+          "vehicle": "TOYOTA",
+          "laps": 6,
+          "bestLap": "0.286"
+        },
+        {
+          "pos": 5,
+          "number": "147",
+          "driver": "Marco Dianda",
+          "vehicle": "VW",
+          "laps": 7,
+          "bestLap": "0.296"
+        },
+        {
+          "pos": 6,
+          "number": "86",
+          "driver": "Ignacio Faín",
+          "vehicle": "FORD",
+          "laps": 4,
+          "bestLap": "0.434"
+        },
+        {
+          "pos": 7,
+          "number": "12",
+          "driver": "Tomás Abdala",
+          "vehicle": "FORD",
+          "laps": 6,
+          "bestLap": "0.986"
+        },
+        {
+          "pos": 8,
+          "number": "121",
+          "driver": "MARTINEZ OMAR",
+          "vehicle": "TOYOTA",
+          "laps": 5,
+          "bestLap": "1.325"
+        },
+        {
+          "pos": 9,
+          "number": "13",
+          "driver": "Diego De Carlo",
+          "vehicle": "VW",
+          "laps": 7,
+          "bestLap": "1.549"
+        },
+        {
+          "pos": 10,
+          "number": "122",
+          "driver": "Andres JAKOS",
+          "vehicle": "TOYOTA",
+          "laps": 5,
+          "bestLap": "1.705"
+        },
+        {
+          "pos": 11,
+          "number": "112",
+          "driver": "Lucas Valle",
+          "vehicle": "TOYOTA",
+          "laps": 9,
+          "bestLap": "1.769"
+        },
+        {
+          "pos": 12,
+          "number": "41",
+          "driver": "LLAVER BERNARDO",
+          "vehicle": "VW",
+          "laps": 10,
+          "bestLap": "3.137"
+        },
+        {
+          "pos": 13,
+          "number": "3",
+          "driver": "Mariano Werner",
+          "vehicle": "FOTON",
+          "laps": 5,
+          "bestLap": "6.460"
+        },
+        {
+          "pos": 14,
+          "number": "256",
+          "driver": "Otto Fritzler",
+          "vehicle": "FORD",
+          "laps": 8,
+          "bestLap": "7.457"
+        },
+        {
+          "pos": 15,
+          "number": "50",
+          "driver": "DOSE CHRISTIAN",
+          "vehicle": "CHEVROLET",
+          "laps": 6,
+          "bestLap": "10.214"
+        }
+      ],
+      "source": {
+        "url": "https://tiempos.actc.org.ar/descargar/20261212_130422_2DO_ENTRENAMIENTOS.pdf",
+        "title": "2DO ENTRENAMIENTOS — Fecha 11 — LA PLATA",
+        "kind": "pdf",
+        "method": "directo",
+        "fetchedAt": "2026-12-15T05:26:18Z"
+      }
+    }
+  ]
+}

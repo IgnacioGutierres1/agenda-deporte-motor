@@ -1,0 +1,108 @@
+{
+  "seriesId": "tc-pista-pick-up",
+  "eventId": "a9a1bd996fb1263c",
+  "updatedAt": "2026-12-15T05:26:18Z",
+  "sessions": [
+    {
+      "sessionId": "24d6946326413361",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "107",
+          "driver": "Antonino Sganga",
+          "vehicle": "FORD",
+          "laps": 8,
+          "bestLap": "1:31.932"
+        },
+        {
+          "pos": 2,
+          "number": "129",
+          "driver": "BRUNO BOCCANERA",
+          "vehicle": "FORD",
+          "laps": 11,
+          "gap": "+0.004",
+          "bestLap": "1:31.936"
+        },
+        {
+          "pos": 3,
+          "number": "132",
+          "driver": "Tomás Pellandino",
+          "vehicle": "FORD",
+          "laps": 10,
+          "gap": "+0.275",
+          "bestLap": "1:32.207"
+        },
+        {
+          "pos": 4,
+          "number": "67",
+          "driver": "Santiago Biagi",
+          "vehicle": "TOYOTA",
+          "laps": 11,
+          "gap": "+0.279",
+          "bestLap": "1:32.211"
+        },
+        {
+          "pos": 5,
+          "number": "99",
+          "driver": "ALESSANDRO SALERNO",
+          "vehicle": "RAM",
+          "laps": 14,
+          "gap": "+0.339",
+          "bestLap": "1:32.271"
+        },
+        {
+          "pos": 6,
+          "number": "127",
+          "driver": "Nahuel Cordone",
+          "vehicle": "FORD",
+          "laps": 12,
+          "gap": "+0.534",
+          "bestLap": "1:32.466"
+        },
+        {
+          "pos": 7,
+          "number": "123",
+          "driver": "Nicanor Santilli Pazos",
+          "vehicle": "FOTON",
+          "laps": 11,
+          "gap": "+0.758",
+          "bestLap": "1:32.690"
+        },
+        {
+          "pos": 8,
+          "number": "10",
+          "driver": "Luis Catelli",
+          "vehicle": "TOYOTA",
+          "laps": 12,
+          "gap": "+1.043",
+          "bestLap": "1:32.975"
+        },
+        {
+          "pos": 9,
+          "number": "15",
+          "driver": "José Alberto Goya",
+          "vehicle": "FORD",
+          "laps": 12,
+          "gap": "+1.416",
+          "bestLap": "1:33.348"
+        },
+        {
+          "pos": 10,
+          "number": "14",
+          "driver": "Néstor Omar Goya",
+          "vehicle": "FORD",
+          "laps": 11,
+          "gap": "+1.811",
+          "bestLap": "1:33.743"
+        }
+      ],
+      "source": {
+        "url": "https://tiempos.actc.org.ar/descargar/20261212_104457_1ER_ENTRENAMIENTO.pdf",
+        "title": "1ER ENTRENAMIENTO — Fecha 11 — LA PLATA",
+        "kind": "pdf",
+        "method": "directo",
+        "fetchedAt": "2026-12-15T05:26:18Z"
+      }
+    }
+  ]
+}

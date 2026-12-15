@@ -23,39 +23,42 @@
       "career": [
         {
           "season": 2026,
-          "series": "Turismo Carretera",
-          "seriesId": "tc",
-          "pos": 2,
-          "points": 446,
-          "races": 12,
-          "wins": 1,
-          "podiums": 2,
-          "poles": 0,
-          "source": "app"
-        },
-        {
-          "season": 2026,
-          "series": "TC Pick Up",
-          "seriesId": "tc-pickup",
-          "pos": 1,
-          "points": 643.75,
-          "races": 10,
-          "wins": 3,
-          "podiums": 4,
-          "poles": 1,
-          "source": "app"
-        },
-        {
-          "season": 2026,
-          "series": "Turismo Nacional (Clase 3)",
+          "series": "Turismo Nacional",
           "seriesId": "tn",
           "team": "Salvita Racing",
           "pos": 1,
           "points": 357.5,
           "races": 12,
           "wins": 4,
-          "podiums": 5,
-          "poles": 2,
+          "podiums": 10,
+          "poles": 3,
+          "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Turismo Carretera",
+          "seriesId": "tc",
+          "team": "Canning Motorsports",
+          "pos": 2,
+          "points": 446,
+          "races": 15,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "TC Pick Up",
+          "seriesId": "tc-pickup",
+          "team": "Canning Motorsports",
+          "pos": 1,
+          "points": 643.75,
+          "races": 10,
+          "wins": 3,
+          "podiums": 4,
+          "poles": 1,
           "source": "app"
         },
         {
@@ -990,6 +993,11 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "Turismo Nacional",
+          "seriesId": "tn"
+        },
+        {
           "season": 2025,
           "series": "Turismo Carretera",
           "seriesId": "tc"
@@ -1086,7 +1094,7 @@
           "url": "https://www.facebook.com/AgustinCanapinoSitioOficial"
         }
       ],
-      "updatedAt": "2026-11-14T08:47:06Z"
+      "updatedAt": "2026-12-15T05:26:18Z"
     },
     {
       "id": "antoine-leclerc",

@@ -1,0 +1,165 @@
+{
+  "seriesId": "tc-mouras",
+  "eventId": "a6ab6f47ac1f357f",
+  "updatedAt": "2026-12-15T05:26:18Z",
+  "sessions": [
+    {
+      "sessionId": "727c80b5db944f95",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "26",
+          "driver": "VALENTINO ALAUX",
+          "vehicle": "DODGE",
+          "laps": 6
+        },
+        {
+          "pos": 2,
+          "number": "139",
+          "driver": "SANTIAGO ARRIGONI",
+          "vehicle": "DODGE",
+          "laps": 7,
+          "bestLap": "0.115"
+        },
+        {
+          "pos": 3,
+          "number": "176",
+          "driver": "NICOLÁS JAIME",
+          "vehicle": "DODGE",
+          "laps": 9,
+          "bestLap": "0.238"
+        },
+        {
+          "pos": 4,
+          "number": "88",
+          "driver": "MANCUSO ESTEBAN",
+          "vehicle": "DODGE",
+          "laps": 8,
+          "bestLap": "0.693"
+        },
+        {
+          "pos": 5,
+          "number": "118",
+          "driver": "FABRIZIO MAGGINI",
+          "vehicle": "CHEVROLET",
+          "laps": 7,
+          "bestLap": "0.786"
+        },
+        {
+          "pos": 6,
+          "number": "221",
+          "driver": "ESTEBAN LUNA",
+          "vehicle": "FORD",
+          "laps": 8,
+          "bestLap": "1.039"
+        },
+        {
+          "pos": 7,
+          "number": "23",
+          "driver": "ALEJANDRO MARTÍNEZ",
+          "vehicle": "DODGE",
+          "laps": 8,
+          "bestLap": "1.049"
+        },
+        {
+          "pos": 8,
+          "number": "58",
+          "driver": "ALDO ORTIZ",
+          "vehicle": "DODGE",
+          "laps": 9,
+          "bestLap": "1.288"
+        }
+      ],
+      "source": {
+        "url": "https://tiempos.actc.org.ar/descargar/20261212_120848_1ER_ENTRENAMIENTO.pdf",
+        "title": "1ER ENTRENAMIENTO — Fecha 12 — LA PLATA",
+        "kind": "pdf",
+        "method": "directo",
+        "fetchedAt": "2026-12-15T05:26:18Z"
+      }
+    },
+    {
+      "sessionId": "9ab4743cfd82c656",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "26",
+          "driver": "VALENTINO ALAUX",
+          "vehicle": "DODGE",
+          "laps": 7,
+          "bestLap": "1:27.745"
+        },
+        {
+          "pos": 2,
+          "number": "176",
+          "driver": "NICOLÁS JAIME",
+          "vehicle": "DODGE",
+          "laps": 7,
+          "gap": "+0.303",
+          "bestLap": "1:28.048"
+        },
+        {
+          "pos": 3,
+          "number": "139",
+          "driver": "SANTIAGO ARRIGONI",
+          "vehicle": "DODGE",
+          "laps": 6,
+          "gap": "+0.308",
+          "bestLap": "1:28.053"
+        },
+        {
+          "pos": 4,
+          "number": "23",
+          "driver": "ALEJANDRO MARTÍNEZ",
+          "vehicle": "DODGE",
+          "laps": 8,
+          "gap": "+0.973",
+          "bestLap": "1:28.718"
+        },
+        {
+          "pos": 5,
+          "number": "88",
+          "driver": "MANCUSO ESTEBAN",
+          "vehicle": "DODGE",
+          "laps": 7,
+          "gap": "+1.101",
+          "bestLap": "1:28.846"
+        },
+        {
+          "pos": 6,
+          "number": "221",
+          "driver": "ESTEBAN LUNA",
+          "vehicle": "FORD",
+          "laps": 9,
+          "gap": "+1.173",
+          "bestLap": "1:28.918"
+        },
+        {
+          "pos": 7,
+          "number": "58",
+          "driver": "ALDO ORTIZ",
+          "vehicle": "DODGE",
+          "laps": 8,
+          "gap": "+1.760",
+          "bestLap": "1:29.505"
+        },
+        {
+          "pos": 8,
+          "number": "118",
+          "driver": "FABRIZIO MAGGINI",
+          "vehicle": "CHEVROLET",
+          "laps": 7,
+          "gap": "+1.824",
+          "bestLap": "1:29.569"
+        }
+      ],
+      "source": {
+        "url": "https://tiempos.actc.org.ar/descargar/20261212_144100_2DO_ENTRENAMIENTOS.pdf",
+        "title": "2DO ENTRENAMIENTOS — Fecha 12 — LA PLATA",
+        "kind": "pdf",
+        "method": "directo",
+        "fetchedAt": "2026-12-15T05:26:18Z"
+      }
+    }
+  ]
+}

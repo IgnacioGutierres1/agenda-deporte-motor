@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T09:21:48Z",
+  "generatedAt": "2026-12-15T05:26:18Z",
   "series": [
     {
       "seriesId": "24h-series",
@@ -2518,6 +2518,22 @@
     },
     {
       "seriesId": "f1",
+      "wikidata": "Q1968",
+      "summary": {
+        "text": "El Campeonato Mundial de Fórmula 1 de la FIA, más conocido como Fórmula 1, F1 o Fórmula Uno, es la principal competición de automovilismo internacional y el campeonato de deportes de motor más popular y prestigioso del mundo. La entidad que la dirige es la Federación Internacional del Automóvil (FIA). Desde septiembre de 2016, tras la adquisición de Formula One Group, la empresa estadounidense Liberty Media es la responsable de gestionar y operar el campeonato.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/330px-Formula_One_logo.svg.png",
+        "width": 320,
+        "height": 80,
+        "credit": "Liberty Media",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:Formula_One_logo.svg"
+      },
+      "founded": 1950,
+      "organizer": "FIA",
       "champions": [
         {
           "season": 2026,
@@ -3515,23 +3531,6 @@
           "vehicle": "Alfa Romeo"
         }
       ],
-      "updatedAt": "2026-12-14T09:21:48Z",
-      "wikidata": "Q1968",
-      "summary": {
-        "text": "El Campeonato Mundial de Fórmula 1 de la FIA, más conocido como Fórmula 1, F1 o Fórmula Uno, es la principal competición de automovilismo internacional y el campeonato de deportes de motor más popular y prestigioso del mundo. La entidad que la dirige es la Federación Internacional del Automóvil (FIA). Desde septiembre de 2016, tras la adquisición de Formula One Group, la empresa estadounidense Liberty Media es la responsable de gestionar y operar el campeonato.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/330px-Formula_One_logo.svg.png",
-        "width": 320,
-        "height": 80,
-        "credit": "Liberty Media",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:Formula_One_logo.svg"
-      },
-      "founded": 1950,
-      "organizer": "FIA",
       "records": [
         {
           "label": "Más títulos",
@@ -3557,10 +3556,27 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
         "title": "List of Formula One World Drivers' Champions"
-      }
+      },
+      "updatedAt": "2026-12-14T09:21:48Z"
     },
     {
       "seriesId": "f1-academy",
+      "wikidata": "Q115763387",
+      "summary": {
+        "text": "La F1 Academy es una competición de automovilismo de velocidad femenino de monoplazas, fundada por la Federación Internacional del Automóvil y la Fórmula 1.\n\nLa categoría otorga a las cinco primeras clasificadas de la clasificación puntos para la superlicencia de la FIA, 10, 7, 5, 3 y 1 puntos respectivamente.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/F1_Academy"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/F1_Academy_horizontal_logo_%282026%29.svg/330px-F1_Academy_horizontal_logo_%282026%29.svg.png",
+        "width": 320,
+        "height": 27,
+        "credit": "F1 Academy",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:F1_Academy_horizontal_logo_(2026).svg"
+      },
+      "founded": 2022,
+      "organizer": "Formula One Group",
       "champions": [
         {
           "season": 2026,
@@ -3588,23 +3604,6 @@
           "teamId": "prema-racing"
         }
       ],
-      "updatedAt": "2026-12-14T09:21:48Z",
-      "wikidata": "Q115763387",
-      "summary": {
-        "text": "La F1 Academy es una competición de automovilismo de velocidad femenino de monoplazas, fundada por la Federación Internacional del Automóvil y la Fórmula 1.\n\nLa categoría otorga a las cinco primeras clasificadas de la clasificación puntos para la superlicencia de la FIA, 10, 7, 5, 3 y 1 puntos respectivamente.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/F1_Academy"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/F1_Academy_horizontal_logo_%282026%29.svg/330px-F1_Academy_horizontal_logo_%282026%29.svg.png",
-        "width": 320,
-        "height": 27,
-        "credit": "F1 Academy",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:F1_Academy_horizontal_logo_(2026).svg"
-      },
-      "founded": 2022,
-      "organizer": "Formula One Group",
       "records": [
         {
           "label": "Más títulos de equipos",
@@ -3626,10 +3625,27 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/F1_Academy",
         "title": "F1 Academy"
-      }
+      },
+      "updatedAt": "2026-12-14T09:21:48Z"
     },
     {
       "seriesId": "f2",
+      "wikidata": "Q29383721",
+      "summary": {
+        "text": "El Campeonato de Fórmula 2 de la FIA es una competición de automovilismo de velocidad creada en el año 2017 tras renombrar a la competición que hasta entonces ocupaba su lugar, la GP2 Series. Es el campeonato que más puntos otorga para la Superlicencia de la FIA, incluidos los requeridos para correr en Fórmula 1 para los tres primeros clasificados: 40.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%B3rmula_2_de_la_FIA"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/FIA_Formula_2_Championship_logo_%282026%29.svg/330px-FIA_Formula_2_Championship_logo_%282026%29.svg.png",
+        "width": 320,
+        "height": 183,
+        "credit": "Formula Motorsport Limited",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:FIA_Formula_2_Championship_logo_(2026).svg"
+      },
+      "founded": 2017,
+      "organizer": "FIA",
       "champions": [
         {
           "season": 2026,
@@ -3700,23 +3716,6 @@
           "teamId": "prema-racing"
         }
       ],
-      "updatedAt": "2026-12-14T09:21:48Z",
-      "wikidata": "Q29383721",
-      "summary": {
-        "text": "El Campeonato de Fórmula 2 de la FIA es una competición de automovilismo de velocidad creada en el año 2017 tras renombrar a la competición que hasta entonces ocupaba su lugar, la GP2 Series. Es el campeonato que más puntos otorga para la Superlicencia de la FIA, incluidos los requeridos para correr en Fórmula 1 para los tres primeros clasificados: 40.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%B3rmula_2_de_la_FIA"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/FIA_Formula_2_Championship_logo_%282026%29.svg/330px-FIA_Formula_2_Championship_logo_%282026%29.svg.png",
-        "width": 320,
-        "height": 183,
-        "credit": "Formula Motorsport Limited",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:FIA_Formula_2_Championship_logo_(2026).svg"
-      },
-      "founded": 2017,
-      "organizer": "FIA",
       "records": [
         {
           "label": "Más títulos de equipos",
@@ -3738,10 +3737,27 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/FIA_Formula_2_Championship",
         "title": "FIA Formula 2 Championship"
-      }
+      },
+      "updatedAt": "2026-12-14T09:21:48Z"
     },
     {
       "seriesId": "f3",
+      "wikidata": "Q50612772",
+      "summary": {
+        "text": "El Campeonato de Fórmula 3 de la FIA es un campeonato de automovilismo disputado por monoplazas, organizado bajo el reglamento de Fórmula 3 de la Federación Internacional del Automóvil (FIA). Fue creado a partir de la fusión de la GP3 Series y el Campeonato Europeo de Fórmula 3 de la FIA. Tuvo su primera temporada en 2019, y está colocado por debajo del Campeonato de Fórmula 2 de la FIA y de Fórmula 1. Las carreras son disputadas con monoplazas Dallara, en apoyo de los Grandes Premios de F1. Es uno de los campeonatos que más puntos otorga para la Superlicencia de la FIA: incluyendo 30, 25 y 20 a los tres primeros clasificados, respectivamente.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%B3rmula_3_de_la_FIA"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/FIA_Formula_3_Championship_logo_%282026%29.svg/330px-FIA_Formula_3_Championship_logo_%282026%29.svg.png",
+        "width": 320,
+        "height": 183,
+        "credit": "Formula Motorsport Limited",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:FIA_Formula_3_Championship_logo_(2026).svg"
+      },
+      "founded": 2019,
+      "organizer": "FIA",
       "champions": [
         {
           "season": 2026,
@@ -3799,23 +3815,6 @@
           "teamId": "prema-racing"
         }
       ],
-      "updatedAt": "2026-12-14T09:21:48Z",
-      "wikidata": "Q50612772",
-      "summary": {
-        "text": "El Campeonato de Fórmula 3 de la FIA es un campeonato de automovilismo disputado por monoplazas, organizado bajo el reglamento de Fórmula 3 de la Federación Internacional del Automóvil (FIA). Fue creado a partir de la fusión de la GP3 Series y el Campeonato Europeo de Fórmula 3 de la FIA. Tuvo su primera temporada en 2019, y está colocado por debajo del Campeonato de Fórmula 2 de la FIA y de Fórmula 1. Las carreras son disputadas con monoplazas Dallara, en apoyo de los Grandes Premios de F1. Es uno de los campeonatos que más puntos otorga para la Superlicencia de la FIA: incluyendo 30, 25 y 20 a los tres primeros clasificados, respectivamente.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%B3rmula_3_de_la_FIA"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/FIA_Formula_3_Championship_logo_%282026%29.svg/330px-FIA_Formula_3_Championship_logo_%282026%29.svg.png",
-        "width": 320,
-        "height": 183,
-        "credit": "Formula Motorsport Limited",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:FIA_Formula_3_Championship_logo_(2026).svg"
-      },
-      "founded": 2019,
-      "organizer": "FIA",
       "records": [
         {
           "label": "Más títulos de equipos",
@@ -3837,7 +3836,8 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/FIA_Formula_3_Championship",
         "title": "FIA Formula 3 Championship"
-      }
+      },
+      "updatedAt": "2026-12-14T09:21:48Z"
     },
     {
       "seriesId": "gt-open",
@@ -5743,14 +5743,6 @@
     },
     {
       "seriesId": "indy-nxt",
-      "wikidata": "Q1062688",
-      "summary": {
-        "text": "La Indy NXT (anteriormente conocida como Indy Lights) es un campeonato de automovilismo disputada en América del Norte desde el año 1986. Es una categoría rival de la Fórmula Atlantic en la formación de pilotos de monoplazas.\n\nLlamada originalmente American Racing Series, la competencia era organizada por la CART para promover pilotos jóvenes. Los chasis eran provistos por March Engineering hasta 1992, y Lola Racing Cars desde entonces. A su vez, los motores eran V6 de origen Buick. Como consecuencia de los problemas financieros de la CART, la categoría se disolvió luego de finalizada la temporada 2001.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Indy_NXT"
-      },
-      "founded": 1986,
-      "organizer": "IndyCar",
       "champions": [
         {
           "season": 2026,
@@ -6008,6 +6000,15 @@
           "vehicle": "March 86A"
         }
       ],
+      "updatedAt": "2026-12-15T05:26:18Z",
+      "wikidata": "Q1062688",
+      "summary": {
+        "text": "La Indy NXT (anteriormente conocida como Indy Lights) es un campeonato de automovilismo disputada en América del Norte desde el año 1986. Es una categoría rival de la Fórmula Atlantic en la formación de pilotos de monoplazas.\n\nLlamada originalmente American Racing Series, la competencia era organizada por la CART para promover pilotos jóvenes. Los chasis eran provistos por March Engineering hasta 1992, y Lola Racing Cars desde entonces. A su vez, los motores eran V6 de origen Buick. Como consecuencia de los problemas financieros de la CART, la categoría se disolvió luego de finalizada la temporada 2001.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Indy_NXT"
+      },
+      "founded": 1986,
+      "organizer": "IndyCar",
       "records": [
         {
           "label": "Más títulos de equipos",
@@ -6029,27 +6030,10 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/Indy_NXT",
         "title": "Indy NXT"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "indycar",
-      "wikidata": "Q832052",
-      "summary": {
-        "text": "La IndyCar Series es la categoría de carreras de monoplazas más importante de los Estados Unidos. Se desarrolló inicialmente en el año 1996 bajo el nombre de Indy Racing League. Surgió por las discrepancias políticas y el pleito con la organización CART. A partir de 1996 se convirtió en una competición alternativa e independiente que podía competir frente a la categoría hermana para disputar carreras en circuitos de tipo óvalo, al menos en sus inicios. En 2008, cuando la Champ Car (anteriormente CART) quedó en bancarrota y se fusionó con la IndyCar, el campeonato se enriqueció con la inclusión de nuevas competiciones tanto en circuitos permanentes como callejeros.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/IndyCar_Series"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/IndyCar_Series_textlogo.svg/330px-IndyCar_Series_textlogo.svg.png",
-        "width": 320,
-        "height": 82,
-        "credit": "™/®INDYCAR LLC",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:IndyCar_Series_textlogo.svg"
-      },
-      "founded": 1996,
-      "organizer": "IndyCar",
       "champions": [
         {
           "season": 2026,
@@ -6272,6 +6256,23 @@
           "note": "Temporada 1996-97"
         }
       ],
+      "updatedAt": "2026-12-15T05:26:18Z",
+      "wikidata": "Q832052",
+      "summary": {
+        "text": "La IndyCar Series es la categoría de carreras de monoplazas más importante de los Estados Unidos. Se desarrolló inicialmente en el año 1996 bajo el nombre de Indy Racing League. Surgió por las discrepancias políticas y el pleito con la organización CART. A partir de 1996 se convirtió en una competición alternativa e independiente que podía competir frente a la categoría hermana para disputar carreras en circuitos de tipo óvalo, al menos en sus inicios. En 2008, cuando la Champ Car (anteriormente CART) quedó en bancarrota y se fusionó con la IndyCar, el campeonato se enriqueció con la inclusión de nuevas competiciones tanto en circuitos permanentes como callejeros.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/IndyCar_Series"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/IndyCar_Series_textlogo.svg/330px-IndyCar_Series_textlogo.svg.png",
+        "width": 320,
+        "height": 82,
+        "credit": "™/®INDYCAR LLC",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:IndyCar_Series_textlogo.svg"
+      },
+      "founded": 1996,
+      "organizer": "IndyCar",
       "records": [
         {
           "label": "Más títulos",
@@ -6297,8 +6298,7 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_American_open-wheel_racing_national_champions",
         "title": "List of American open-wheel racing national champions"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "macau-gp",
@@ -6776,23 +6776,13 @@
     },
     {
       "seriesId": "moto2",
-      "wikidata": "Q2300257",
-      "summary": {
-        "text": "Moto2 es la categoría intermedia del Campeonato Mundial de Motociclismo, considerado el certamen internacional más importante en el ámbito de la velocidad. Esta categoría de motor tricilíndrico de 765cc, derivado de la Triumph Street Triple, sustituyó a la de 250cc de dos tiempos en el año 2010 y su organización viene determinada por la Federación Internacional de Motociclismo, al igual que ocurre con las otras categorías del campeonato: MotoGP y Moto3. A partir de 2019 el motor Honda de 600cc es sustituido por el tricilíndrico de la marca Triumph de 765cc.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Moto2"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Moto2_logo_%282024%29.svg/330px-Moto2_logo_%282024%29.svg.png",
-        "width": 320,
-        "height": 59,
-        "credit": "™/®MotoGP Sports Entertainment Group/Fédération Internationale de Motocyclisme, designed by Pentagram",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:Moto2_logo_(2024).svg"
-      },
-      "founded": 1949,
-      "organizer": "FIM / Dorna Sports",
       "champions": [
+        {
+          "season": 2026,
+          "driver": "Manuel González",
+          "driverId": "gonzalez-manuel",
+          "vehicle": "Kalex"
+        },
         {
           "season": 2025,
           "driver": "Diogo Moreira",
@@ -7253,6 +7243,23 @@
           "note": "Categoría 250 cc"
         }
       ],
+      "updatedAt": "2026-12-15T05:26:18Z",
+      "wikidata": "Q2300257",
+      "summary": {
+        "text": "Moto2 es la categoría intermedia del Campeonato Mundial de Motociclismo, considerado como el certamen internacional más importante en el ámbito de la velocidad sobre dos ruedas. Esta categoría sustituye en el año 2010 a la clásica de 250cc, y su organización viene determinada por la Federación Internacional de Motociclismo (FIM), al igual que ocurre con el resto de categorías del campeonato mundial: MotoGP y Moto3.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Moto2"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Moto2_logo_%282024%29.svg/330px-Moto2_logo_%282024%29.svg.png",
+        "width": 320,
+        "height": 59,
+        "credit": "™/®MotoGP Sports Entertainment Group/Fédération Internationale de Motocyclisme, designed by Pentagram",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:Moto2_logo_(2024).svg"
+      },
+      "founded": 1949,
+      "organizer": "FIM / Dorna Sports",
       "records": [
         {
           "label": "Más títulos",
@@ -7268,37 +7275,20 @@
         },
         {
           "label": "Campeón vigente",
-          "value": "Diogo Moreira (2025)"
+          "value": "Manuel González (2026)"
         },
         {
           "label": "Campeones distintos",
-          "value": "53"
+          "value": "54"
         }
       ],
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_250cc%2FMoto2_World_Riders'_Champions",
         "title": "List of 250cc/Moto2 World Riders' Champions"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "moto3",
-      "wikidata": "Q524610",
-      "summary": {
-        "text": "Moto3 es la categoría de menor cilindrada del Campeonato Mundial de Motociclismo, considerado como el certamen internacional más importante en el ámbito de la velocidad sobre dos ruedas. Esta categoría sustituye en el año 2012 a la de 125cc y su organización viene determinada por la Federación Internacional de Motociclismo (FIM), al igual que ocurre con el resto de categorías del campeonato: MotoGP y Moto2.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Moto3"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Moto3_logo_%282024%29.svg/330px-Moto3_logo_%282024%29.svg.png",
-        "width": 320,
-        "height": 59,
-        "credit": "™/®MotoGP Sports Entertainment Group/Fédération Internationale de Motocyclisme, designed by Pentagram",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:Moto3_logo_(2024).svg"
-      },
-      "founded": 1949,
-      "organizer": "FIM / Dorna Sports",
       "champions": [
         {
           "season": 2026,
@@ -7766,6 +7756,23 @@
           "note": "Categoría 125 cc"
         }
       ],
+      "updatedAt": "2026-12-15T05:26:18Z",
+      "wikidata": "Q524610",
+      "summary": {
+        "text": "Moto3 es la categoría de menor cilindrada del Campeonato Mundial de Motociclismo, considerado como el certamen internacional más importante en el ámbito de la velocidad sobre dos ruedas. Esta categoría sustituye en el año 2012 a la clásica de 125cc, y su organización viene determinada por la Federación Internacional de Motociclismo (FIM), al igual que ocurre con el resto de categorías del campeonato mundial: MotoGP y Moto2.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Moto3"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Moto3_logo_%282024%29.svg/330px-Moto3_logo_%282024%29.svg.png",
+        "width": 320,
+        "height": 59,
+        "credit": "™/®MotoGP Sports Entertainment Group/Fédération Internationale de Motocyclisme, designed by Pentagram",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:Moto3_logo_(2024).svg"
+      },
+      "founded": 1949,
+      "organizer": "FIM / Dorna Sports",
       "records": [
         {
           "label": "Más títulos",
@@ -7791,11 +7798,26 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_125cc%2FMoto3_World_Riders'_Champions",
         "title": "List of 125cc/Moto3 World Riders' Champions"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "motogp",
+      "wikidata": "Q10858737",
+      "summary": {
+        "text": "MotoGP es la máxima categoría del Campeonato Mundial de Motociclismo, considerado el certamen internacional más importante en el ámbito del motociclismo de velocidad. Su organización viene determinada por la Federación Internacional de Motociclismo (FIM), al igual que ocurre con las otras categorías del campeonato: Moto2 y Moto3.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/MotoGP"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/MotoGP_logo_%282024%29.svg/330px-MotoGP_logo_%282024%29.svg.png",
+        "width": 320,
+        "height": 51,
+        "credit": "™/®MotoGP Sports Entertainment Group/Fédération Internationale de Motocyclisme, designed by Pentagram",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:MotoGP_logo_(2024).svg"
+      },
+      "founded": 1949,
+      "organizer": "FIM / Dorna Sports",
       "champions": [
         {
           "season": 2026,
@@ -8261,23 +8283,6 @@
           "note": "Categoría 500 cc"
         }
       ],
-      "updatedAt": "2026-12-14T09:21:48Z",
-      "wikidata": "Q10858737",
-      "summary": {
-        "text": "MotoGP es la máxima categoría del Campeonato Mundial de Motociclismo, considerado el certamen internacional más importante en el ámbito del motociclismo de velocidad. Su organización viene determinada por la Federación Internacional de Motociclismo (FIM), al igual que ocurre con las otras categorías del campeonato: Moto2 y Moto3.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/MotoGP"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/MotoGP_logo_%282024%29.svg/330px-MotoGP_logo_%282024%29.svg.png",
-        "width": 320,
-        "height": 51,
-        "credit": "™/®MotoGP Sports Entertainment Group/Fédération Internationale de Motocyclisme, designed by Pentagram",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:MotoGP_logo_(2024).svg"
-      },
-      "founded": 1949,
-      "organizer": "FIM / Dorna Sports",
       "records": [
         {
           "label": "Más títulos",
@@ -8303,26 +8308,11 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_500cc%2FMotoGP_World_Riders'_Champions",
         "title": "List of 500cc/MotoGP World Riders' Champions"
-      }
+      },
+      "updatedAt": "2026-12-14T09:21:48Z"
     },
     {
       "seriesId": "nascar-cup",
-      "wikidata": "Q2707177",
-      "summary": {
-        "text": "La NASCAR Cup Series es un campeonato de automovilismo regulado por NASCAR (National Association for Stock Car Auto Racing), que se disputa en Estados Unidos desde el año 1949. Se trata del campeonato de stock cars más popular del mundo y del campeonato más popular de Estados Unidos junto a la IndyCar Series.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/NASCAR_Cup_Series"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/NASCAR_Cup_Series_logo.svg/330px-NASCAR_Cup_Series_logo.svg.png",
-        "width": 320,
-        "height": 160,
-        "credit": "NASCAR Cup Series",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:NASCAR_Cup_Series_logo.svg"
-      },
-      "founded": 1949,
-      "organizer": "NASCAR",
       "champions": [
         {
           "season": 2026,
@@ -8846,6 +8836,23 @@
           "vehicle": "Oldsmobile"
         }
       ],
+      "updatedAt": "2026-12-15T05:26:18Z",
+      "wikidata": "Q2707177",
+      "summary": {
+        "text": "La NASCAR Cup Series es un campeonato de automovilismo regulado por NASCAR (National Association for Stock Car Auto Racing), que se disputa en Estados Unidos desde el año 1949. Se trata del campeonato de stock cars más popular del mundo y del campeonato más popular de Estados Unidos junto a la IndyCar Series.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/NASCAR_Cup_Series"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/NASCAR_Cup_Series_logo.svg/330px-NASCAR_Cup_Series_logo.svg.png",
+        "width": 320,
+        "height": 160,
+        "credit": "NASCAR Cup Series",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:NASCAR_Cup_Series_logo.svg"
+      },
+      "founded": 1949,
+      "organizer": "NASCAR",
       "records": [
         {
           "label": "Más títulos",
@@ -8875,8 +8882,7 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_NASCAR_Cup_Series_champions",
         "title": "List of NASCAR Cup Series champions"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "nascar-truck",
@@ -9101,22 +9107,6 @@
     },
     {
       "seriesId": "nascar-xfinity",
-      "wikidata": "Q645499",
-      "summary": {
-        "text": "La NASCAR O'Reilly Auto Parts Series (NOAPS) es un campeonato de stock cars sancionado por NASCAR, que se disputa principalmente en óvalos de Estados Unidos desde 1950. Es la segunda división más importante de NASCAR, por debajo de la NASCAR Cup Series y por encima de la NASCAR Truck Series.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/NASCAR_O'Reilly_Auto_Parts_Series"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/NASCAR_OAP_SERIES_Logo.svg/330px-NASCAR_OAP_SERIES_Logo.svg.png",
-        "width": 320,
-        "height": 154,
-        "credit": "National Association for Stock Car Auto Racing, LLC (NASCAR)",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:NASCAR_OAP_SERIES_Logo.svg"
-      },
-      "founded": 1982,
-      "organizer": "NASCAR",
       "champions": [
         {
           "season": 2026,
@@ -9418,6 +9408,23 @@
           "vehicle": "Pontiac"
         }
       ],
+      "updatedAt": "2026-12-15T05:26:18Z",
+      "wikidata": "Q645499",
+      "summary": {
+        "text": "La NASCAR O'Reilly Auto Parts Series (NOAPS) es un campeonato de stock cars sancionado por NASCAR, que se disputa principalmente en óvalos de Estados Unidos desde 1950. Es la segunda división más importante de NASCAR, por debajo de la NASCAR Cup Series y por encima de la NASCAR Truck Series.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/NASCAR_O'Reilly_Auto_Parts_Series"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/NASCAR_OAP_SERIES_Logo.svg/330px-NASCAR_OAP_SERIES_Logo.svg.png",
+        "width": 320,
+        "height": 154,
+        "credit": "National Association for Stock Car Auto Racing, LLC (NASCAR)",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:NASCAR_OAP_SERIES_Logo.svg"
+      },
+      "founded": 1982,
+      "organizer": "NASCAR",
       "records": [
         {
           "label": "Más títulos",
@@ -9447,8 +9454,7 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_NASCAR_O'Reilly_Auto_Parts_Series_champions",
         "title": "List of NASCAR O'Reilly Auto Parts Series champions"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "nls",
@@ -9783,6 +9789,22 @@
     },
     {
       "seriesId": "porsche-supercup",
+      "wikidata": "Q1277220",
+      "summary": {
+        "text": "La Porsche Supercup (por motivos publicitarios Porsche Mobil 1 Supercup, y conocida como Porsche Michelin Supercup antes de 2007) es una serie internacional organizada por Porsche AG, habitual soporte del Campeonato Mundial de Fórmula 1.\n\nLos pilotos de la Porsche Supercup compiten en idénticos coches Porsche 911 GT3 Cup basados en el Porsche 911 Carrera. En promedio, 24 coches toman parte de cada carrera. Los circuitos más visitados por la serie son europeos, aunque también han sido incluidos en el calendario circuitos en Baréin, Emiratos Árabes Unidos y Estados Unidos.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Porsche_Supercup"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Porsche_Mobil_1_Supercup_logo.svg/330px-Porsche_Mobil_1_Supercup_logo.svg.png",
+        "width": 320,
+        "height": 89,
+        "credit": "Porsche Mobil 1 Supercup",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:Porsche_Mobil_1_Supercup_logo.svg"
+      },
+      "founded": 1993,
+      "organizer": "Porsche Motorsport",
       "champions": [
         {
           "season": 2026,
@@ -9971,23 +9993,6 @@
           "vehicle": "Porsche 911 (964) Cup"
         }
       ],
-      "updatedAt": "2026-12-14T09:21:48Z",
-      "wikidata": "Q1277220",
-      "summary": {
-        "text": "La Porsche Supercup (por motivos publicitarios Porsche Mobil 1 Supercup, y conocida como Porsche Michelin Supercup antes de 2007) es una serie internacional organizada por Porsche AG, habitual soporte del Campeonato Mundial de Fórmula 1.\n\nLos pilotos de la Porsche Supercup compiten en idénticos coches Porsche 911 GT3 Cup basados en el Porsche 911 Carrera. En promedio, 24 coches toman parte de cada carrera. Los circuitos más visitados por la serie son europeos, aunque también han sido incluidos en el calendario circuitos en Baréin, Emiratos Árabes Unidos y Estados Unidos.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Porsche_Supercup"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Porsche_Mobil_1_Supercup_logo.svg/330px-Porsche_Mobil_1_Supercup_logo.svg.png",
-        "width": 320,
-        "height": 89,
-        "credit": "Porsche Mobil 1 Supercup",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:Porsche_Mobil_1_Supercup_logo.svg"
-      },
-      "founded": 1993,
-      "organizer": "Porsche Motorsport",
       "records": [
         {
           "label": "Más títulos",
@@ -10009,7 +10014,8 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/Porsche_Supercup",
         "title": "Porsche Supercup"
-      }
+      },
+      "updatedAt": "2026-12-14T09:21:48Z"
     },
     {
       "seriesId": "score-baja",
