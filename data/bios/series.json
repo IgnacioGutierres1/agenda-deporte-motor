@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T05:26:18Z",
+  "generatedAt": "2026-12-15T09:30:10Z",
   "series": [
     {
       "seriesId": "24h-series",
@@ -1952,22 +1952,6 @@
     },
     {
       "seriesId": "dtm",
-      "wikidata": "Q217000",
-      "summary": {
-        "text": "El Deutsche Tourenwagen Masters, conocido habitualmente por sus siglas DTM, es un campeonato de automovilismo originario de Alemania que se disputa desde el año 2000. Constituye la continuación moderna del antiguo Deutsche Tourenwagen Meisterschaft, celebrado entre 1984 y 1996.\n\nA lo largo de su historia, el campeonato ha utilizado diferentes reglamentos técnicos. Durante sus primeras décadas, participaron principalmente vehículos de competición con carrocerías inspiradas en automóviles de producción. Desde la temporada 2021, utiliza automóviles homologados bajo el reglamento GT3, lo que permitió la incorporación de un mayor número de fabricantes.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Deutsche_Tourenwagen_Masters"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Deutsche_Tourenwagen_Masters_-_Logo_2025.png/330px-Deutsche_Tourenwagen_Masters_-_Logo_2025.png",
-        "width": 320,
-        "height": 130,
-        "credit": "UnitedSenses GmbH / German Touring Car Motorracing Event GmbH / Allgemeiner Deutscher Automobil-Club e.V.",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:Deutsche_Tourenwagen_Masters_-_Logo_2025.png"
-      },
-      "founded": 2000,
-      "organizer": "ADAC",
       "champions": [
         {
           "season": 2026,
@@ -2152,6 +2136,23 @@
           "vehicle": "Mercedes-Benz"
         }
       ],
+      "updatedAt": "2026-12-15T09:30:10Z",
+      "wikidata": "Q217000",
+      "summary": {
+        "text": "El Deutsche Tourenwagen Masters, conocido habitualmente por sus siglas DTM, es un campeonato de automovilismo originario de Alemania que se disputa desde el año 2000. Constituye la continuación moderna del antiguo Deutsche Tourenwagen Meisterschaft, celebrado entre 1984 y 1996.\n\nA lo largo de su historia, el campeonato ha utilizado diferentes reglamentos técnicos. Durante sus primeras décadas, participaron principalmente vehículos de competición con carrocerías inspiradas en automóviles de producción. Desde la temporada 2021, utiliza automóviles homologados bajo el reglamento GT3, lo que permitió la incorporación de un mayor número de fabricantes.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Deutsche_Tourenwagen_Masters"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Deutsche_Tourenwagen_Masters_-_Logo_2025.png/330px-Deutsche_Tourenwagen_Masters_-_Logo_2025.png",
+        "width": 320,
+        "height": 130,
+        "credit": "UnitedSenses GmbH / German Touring Car Motorracing Event GmbH / Allgemeiner Deutscher Automobil-Club e.V.",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:Deutsche_Tourenwagen_Masters_-_Logo_2025.png"
+      },
+      "founded": 2000,
+      "organizer": "ADAC",
       "records": [
         {
           "label": "Más títulos",
@@ -2177,8 +2178,7 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/Deutsche_Tourenwagen_Masters",
         "title": "Deutsche Tourenwagen Masters"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "elms",
@@ -4146,14 +4146,6 @@
     },
     {
       "seriesId": "gtwc-america",
-      "wikidata": "Q2517189",
-      "summary": {
-        "text": "GT World Challenge America is a North American auto racing series launched in 1990 by the Sports Car Club of America. It has been managed by the SRO Motorsports Group since 2018, and has been sanctioned by the United States Auto Club since 2017.\n\nThe GT World Challenge America is currently exclusive for GT3 class racecars since 2019. Each weekend features a single three-hour race beginning in 2026.",
-        "lang": "en",
-        "url": "https://en.wikipedia.org/wiki/GT_World_Challenge_America"
-      },
-      "founded": 2019,
-      "organizer": "SRO Motorsports Group",
       "champions": [
         {
           "season": 2026,
@@ -4317,6 +4309,15 @@
           "note": "Clase Am"
         }
       ],
+      "updatedAt": "2026-12-15T09:30:10Z",
+      "wikidata": "Q2517189",
+      "summary": {
+        "text": "GT World Challenge America is a North American auto racing series launched in 1990 by the Sports Car Club of America. It has been managed by the SRO Motorsports Group since 2018, and has been sanctioned by the United States Auto Club since 2017.\n\nThe GT World Challenge America is currently exclusive for GT3 class racecars since 2019. Each weekend features a single three-hour race beginning in 2026.",
+        "lang": "en",
+        "url": "https://en.wikipedia.org/wiki/GT_World_Challenge_America"
+      },
+      "founded": 2019,
+      "organizer": "SRO Motorsports Group",
       "records": [
         {
           "label": "Más títulos",
@@ -4342,19 +4343,10 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/GT_World_Challenge_America",
         "title": "GT World Challenge America"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "gtwc-asia",
-      "wikidata": "Q55639331",
-      "summary": {
-        "text": "The GT World Challenge Asia (formerly Blancpain GT Series Asia and Blancpain GT World Challenge Asia) is a GT series motor racing competition promoted by the Stéphane Ratel Organisation and organized by Team Asia One GT Management.\n\nFrom its inception in 2017 to 2023, GT World Challenge Asia was a multi-class championship featuring GT3 and GT4 cars. In 2024, the series adopted the same GT3-only format as the other GT World Challenge series on other continents.",
-        "lang": "en",
-        "url": "https://en.wikipedia.org/wiki/GT_World_Challenge_Asia"
-      },
-      "founded": 2017,
-      "organizer": "SRO Motorsports Group",
       "champions": [
         {
           "season": 2026,
@@ -4566,6 +4558,15 @@
           "note": "GT4 general"
         }
       ],
+      "updatedAt": "2026-12-15T09:30:10Z",
+      "wikidata": "Q55639331",
+      "summary": {
+        "text": "The GT World Challenge Asia (formerly Blancpain GT Series Asia and Blancpain GT World Challenge Asia) is a GT series motor racing competition promoted by the Stéphane Ratel Organisation and organized by Team Asia One GT Management.\n\nFrom its inception in 2017 to 2023, GT World Challenge Asia was a multi-class championship featuring GT3 and GT4 cars. In 2024, the series adopted the same GT3-only format as the other GT World Challenge series on other continents.",
+        "lang": "en",
+        "url": "https://en.wikipedia.org/wiki/GT_World_Challenge_Asia"
+      },
+      "founded": 2017,
+      "organizer": "SRO Motorsports Group",
       "records": [
         {
           "label": "Más títulos",
@@ -4587,20 +4588,23 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/GT_World_Challenge_Asia",
         "title": "GT World Challenge Asia"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "gtwc-australia",
-      "wikidata": "Q3630012",
-      "summary": {
-        "text": "The GT World Challenge Australia, formerly known as the Australian GT Championship, is a Motorsport Australia-sanctioned national title for drivers of GT cars, held annually from 1960 to 1963, from 1982 to 1985 and from 2005. Each championship up to and including the 1963 title was contested over a single race and those after that year over a series of races. The categories which have contested the championship have not always been well defined and often have become a home for cars orphaned by category collapse or a sudden change in regulation. As of 2026, the series uses the international GT3 rules.",
-        "lang": "en",
-        "url": "https://en.wikipedia.org/wiki/GT_World_Challenge_Australia"
-      },
-      "founded": 1960,
-      "organizer": "SRO Motorsports Group / Australian Racing Group",
       "champions": [
+        {
+          "season": 2026,
+          "driver": "Brad Schumacher",
+          "driverId": "brad-schumacher",
+          "note": "Clase GT3 Pro-Am/Outright"
+        },
+        {
+          "season": 2026,
+          "driver": "Paul Stokell",
+          "driverId": "paul-stokell",
+          "note": "GT Trophy"
+        },
         {
           "season": 2025,
           "driver": "Brad Schumacher / Broc Feeney",
@@ -4831,6 +4835,15 @@
           "vehicle": "Lotus Elite"
         }
       ],
+      "updatedAt": "2026-12-15T09:30:10Z",
+      "wikidata": "Q3630012",
+      "summary": {
+        "text": "The GT World Challenge Australia, formerly known as the Australian GT Championship, is a Motorsport Australia-sanctioned national title for drivers of GT cars, held annually from 1960 to 1963, from 1982 to 1985 and from 2005. Each championship up to and including the 1963 title was contested over a single race and those after that year over a series of races. The categories which have contested the championship have not always been well defined and often have become a home for cars orphaned by category collapse or a sudden change in regulation. As of 2026, the series uses the international GT3 rules.",
+        "lang": "en",
+        "url": "https://en.wikipedia.org/wiki/GT_World_Challenge_Australia"
+      },
+      "founded": 1960,
+      "organizer": "SRO Motorsports Group / Australian Racing Group",
       "records": [
         {
           "label": "Más títulos",
@@ -4842,29 +4855,20 @@
         },
         {
           "label": "Campeón vigente",
-          "value": "Brad Schumacher / Broc Feeney (2025)"
+          "value": "Brad Schumacher (2026)"
         },
         {
           "label": "Campeones distintos",
-          "value": "21"
+          "value": "22"
         }
       ],
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/GT_World_Challenge_Australia",
         "title": "GT World Challenge Australia"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "gtwc-europe",
-      "wikidata": "Q20806997",
-      "summary": {
-        "text": "El GT World Challenge Europe, antes Blancpain GT Series, es una serie de campeonatos de automovilismo de velocidad que se disputan en Europa desde el año 2011. Participan gran turismos de los reglamentos GT3. Lo organizan la Stéphane Ratel Organisation y el Real Automóvil Club de Bélgica, y tiene patrocinio titular de la marca de relojes Blancpain.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/GT_World_Challenge_Europe"
-      },
-      "founded": 2014,
-      "organizer": "SRO Motorsports Group",
       "champions": [
         {
           "season": 2026,
@@ -4889,8 +4893,7 @@
         },
         {
           "season": 2026,
-          "driver": "Dennis Marschall",
-          "driverId": "dennis-marschall",
+          "driver": "Marvin Dienst / Rinat Salikhov",
           "team": "Kessel Racing",
           "teamId": "kessel-racing",
           "note": "Bronze Cup"
@@ -5150,6 +5153,15 @@
           "vehicle": "Audi R8 LMS Ultra"
         }
       ],
+      "updatedAt": "2026-12-15T09:30:10Z",
+      "wikidata": "Q20806997",
+      "summary": {
+        "text": "El GT World Challenge Europe, antes Blancpain GT Series, es una serie de campeonatos de automovilismo de velocidad que se disputan en Europa desde el año 2011. Participan gran turismos de los reglamentos GT3. Lo organizan la Stéphane Ratel Organisation y el Real Automóvil Club de Bélgica, y tiene patrocinio titular de la marca de relojes Blancpain.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/GT_World_Challenge_Europe"
+      },
+      "founded": 2014,
+      "organizer": "SRO Motorsports Group",
       "records": [
         {
           "label": "Más títulos",
@@ -5175,8 +5187,7 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/GT_World_Challenge_Europe",
         "title": "GT World Challenge Europe"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "igtc",
@@ -5743,6 +5754,14 @@
     },
     {
       "seriesId": "indy-nxt",
+      "wikidata": "Q1062688",
+      "summary": {
+        "text": "La Indy NXT (anteriormente conocida como Indy Lights) es un campeonato de automovilismo disputada en América del Norte desde el año 1986. Es una categoría rival de la Fórmula Atlantic en la formación de pilotos de monoplazas.\n\nLlamada originalmente American Racing Series, la competencia era organizada por la CART para promover pilotos jóvenes. Los chasis eran provistos por March Engineering hasta 1992, y Lola Racing Cars desde entonces. A su vez, los motores eran V6 de origen Buick. Como consecuencia de los problemas financieros de la CART, la categoría se disolvió luego de finalizada la temporada 2001.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Indy_NXT"
+      },
+      "founded": 1986,
+      "organizer": "IndyCar",
       "champions": [
         {
           "season": 2026,
@@ -6000,15 +6019,6 @@
           "vehicle": "March 86A"
         }
       ],
-      "updatedAt": "2026-12-15T05:26:18Z",
-      "wikidata": "Q1062688",
-      "summary": {
-        "text": "La Indy NXT (anteriormente conocida como Indy Lights) es un campeonato de automovilismo disputada en América del Norte desde el año 1986. Es una categoría rival de la Fórmula Atlantic en la formación de pilotos de monoplazas.\n\nLlamada originalmente American Racing Series, la competencia era organizada por la CART para promover pilotos jóvenes. Los chasis eran provistos por March Engineering hasta 1992, y Lola Racing Cars desde entonces. A su vez, los motores eran V6 de origen Buick. Como consecuencia de los problemas financieros de la CART, la categoría se disolvió luego de finalizada la temporada 2001.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Indy_NXT"
-      },
-      "founded": 1986,
-      "organizer": "IndyCar",
       "records": [
         {
           "label": "Más títulos de equipos",
@@ -6030,10 +6040,27 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/Indy_NXT",
         "title": "Indy NXT"
-      }
+      },
+      "updatedAt": "2026-12-15T05:26:18Z"
     },
     {
       "seriesId": "indycar",
+      "wikidata": "Q832052",
+      "summary": {
+        "text": "La IndyCar Series es la categoría de carreras de monoplazas más importante de los Estados Unidos. Se desarrolló inicialmente en el año 1996 bajo el nombre de Indy Racing League. Surgió por las discrepancias políticas y el pleito con la organización CART. A partir de 1996 se convirtió en una competición alternativa e independiente que podía competir frente a la categoría hermana para disputar carreras en circuitos de tipo óvalo, al menos en sus inicios. En 2008, cuando la Champ Car (anteriormente CART) quedó en bancarrota y se fusionó con la IndyCar, el campeonato se enriqueció con la inclusión de nuevas competiciones tanto en circuitos permanentes como callejeros.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/IndyCar_Series"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/IndyCar_Series_textlogo.svg/330px-IndyCar_Series_textlogo.svg.png",
+        "width": 320,
+        "height": 82,
+        "credit": "™/®INDYCAR LLC",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:IndyCar_Series_textlogo.svg"
+      },
+      "founded": 1996,
+      "organizer": "IndyCar",
       "champions": [
         {
           "season": 2026,
@@ -6256,23 +6283,6 @@
           "note": "Temporada 1996-97"
         }
       ],
-      "updatedAt": "2026-12-15T05:26:18Z",
-      "wikidata": "Q832052",
-      "summary": {
-        "text": "La IndyCar Series es la categoría de carreras de monoplazas más importante de los Estados Unidos. Se desarrolló inicialmente en el año 1996 bajo el nombre de Indy Racing League. Surgió por las discrepancias políticas y el pleito con la organización CART. A partir de 1996 se convirtió en una competición alternativa e independiente que podía competir frente a la categoría hermana para disputar carreras en circuitos de tipo óvalo, al menos en sus inicios. En 2008, cuando la Champ Car (anteriormente CART) quedó en bancarrota y se fusionó con la IndyCar, el campeonato se enriqueció con la inclusión de nuevas competiciones tanto en circuitos permanentes como callejeros.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/IndyCar_Series"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/IndyCar_Series_textlogo.svg/330px-IndyCar_Series_textlogo.svg.png",
-        "width": 320,
-        "height": 82,
-        "credit": "™/®INDYCAR LLC",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:IndyCar_Series_textlogo.svg"
-      },
-      "founded": 1996,
-      "organizer": "IndyCar",
       "records": [
         {
           "label": "Más títulos",
@@ -6298,7 +6308,8 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_American_open-wheel_racing_national_champions",
         "title": "List of American open-wheel racing national champions"
-      }
+      },
+      "updatedAt": "2026-12-15T05:26:18Z"
     },
     {
       "seriesId": "macau-gp",
@@ -6776,6 +6787,22 @@
     },
     {
       "seriesId": "moto2",
+      "wikidata": "Q2300257",
+      "summary": {
+        "text": "Moto2 es la categoría intermedia del Campeonato Mundial de Motociclismo, considerado como el certamen internacional más importante en el ámbito de la velocidad sobre dos ruedas. Esta categoría sustituye en el año 2010 a la clásica de 250cc, y su organización viene determinada por la Federación Internacional de Motociclismo (FIM), al igual que ocurre con el resto de categorías del campeonato mundial: MotoGP y Moto3.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Moto2"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Moto2_logo_%282024%29.svg/330px-Moto2_logo_%282024%29.svg.png",
+        "width": 320,
+        "height": 59,
+        "credit": "™/®MotoGP Sports Entertainment Group/Fédération Internationale de Motocyclisme, designed by Pentagram",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:Moto2_logo_(2024).svg"
+      },
+      "founded": 1949,
+      "organizer": "FIM / Dorna Sports",
       "champions": [
         {
           "season": 2026,
@@ -7243,23 +7270,6 @@
           "note": "Categoría 250 cc"
         }
       ],
-      "updatedAt": "2026-12-15T05:26:18Z",
-      "wikidata": "Q2300257",
-      "summary": {
-        "text": "Moto2 es la categoría intermedia del Campeonato Mundial de Motociclismo, considerado como el certamen internacional más importante en el ámbito de la velocidad sobre dos ruedas. Esta categoría sustituye en el año 2010 a la clásica de 250cc, y su organización viene determinada por la Federación Internacional de Motociclismo (FIM), al igual que ocurre con el resto de categorías del campeonato mundial: MotoGP y Moto3.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Moto2"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Moto2_logo_%282024%29.svg/330px-Moto2_logo_%282024%29.svg.png",
-        "width": 320,
-        "height": 59,
-        "credit": "™/®MotoGP Sports Entertainment Group/Fédération Internationale de Motocyclisme, designed by Pentagram",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:Moto2_logo_(2024).svg"
-      },
-      "founded": 1949,
-      "organizer": "FIM / Dorna Sports",
       "records": [
         {
           "label": "Más títulos",
@@ -7285,10 +7295,27 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_250cc%2FMoto2_World_Riders'_Champions",
         "title": "List of 250cc/Moto2 World Riders' Champions"
-      }
+      },
+      "updatedAt": "2026-12-15T05:26:18Z"
     },
     {
       "seriesId": "moto3",
+      "wikidata": "Q524610",
+      "summary": {
+        "text": "Moto3 es la categoría de menor cilindrada del Campeonato Mundial de Motociclismo, considerado como el certamen internacional más importante en el ámbito de la velocidad sobre dos ruedas. Esta categoría sustituye en el año 2012 a la clásica de 125cc, y su organización viene determinada por la Federación Internacional de Motociclismo (FIM), al igual que ocurre con el resto de categorías del campeonato mundial: MotoGP y Moto2.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Moto3"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Moto3_logo_%282024%29.svg/330px-Moto3_logo_%282024%29.svg.png",
+        "width": 320,
+        "height": 59,
+        "credit": "™/®MotoGP Sports Entertainment Group/Fédération Internationale de Motocyclisme, designed by Pentagram",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:Moto3_logo_(2024).svg"
+      },
+      "founded": 1949,
+      "organizer": "FIM / Dorna Sports",
       "champions": [
         {
           "season": 2026,
@@ -7756,23 +7783,6 @@
           "note": "Categoría 125 cc"
         }
       ],
-      "updatedAt": "2026-12-15T05:26:18Z",
-      "wikidata": "Q524610",
-      "summary": {
-        "text": "Moto3 es la categoría de menor cilindrada del Campeonato Mundial de Motociclismo, considerado como el certamen internacional más importante en el ámbito de la velocidad sobre dos ruedas. Esta categoría sustituye en el año 2012 a la clásica de 125cc, y su organización viene determinada por la Federación Internacional de Motociclismo (FIM), al igual que ocurre con el resto de categorías del campeonato mundial: MotoGP y Moto2.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Moto3"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Moto3_logo_%282024%29.svg/330px-Moto3_logo_%282024%29.svg.png",
-        "width": 320,
-        "height": 59,
-        "credit": "™/®MotoGP Sports Entertainment Group/Fédération Internationale de Motocyclisme, designed by Pentagram",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:Moto3_logo_(2024).svg"
-      },
-      "founded": 1949,
-      "organizer": "FIM / Dorna Sports",
       "records": [
         {
           "label": "Más títulos",
@@ -7798,7 +7808,8 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_125cc%2FMoto3_World_Riders'_Champions",
         "title": "List of 125cc/Moto3 World Riders' Champions"
-      }
+      },
+      "updatedAt": "2026-12-15T05:26:18Z"
     },
     {
       "seriesId": "motogp",
@@ -8313,6 +8324,22 @@
     },
     {
       "seriesId": "nascar-cup",
+      "wikidata": "Q2707177",
+      "summary": {
+        "text": "La NASCAR Cup Series es un campeonato de automovilismo regulado por NASCAR (National Association for Stock Car Auto Racing), que se disputa en Estados Unidos desde el año 1949. Se trata del campeonato de stock cars más popular del mundo y del campeonato más popular de Estados Unidos junto a la IndyCar Series.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/NASCAR_Cup_Series"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/NASCAR_Cup_Series_logo.svg/330px-NASCAR_Cup_Series_logo.svg.png",
+        "width": 320,
+        "height": 160,
+        "credit": "NASCAR Cup Series",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:NASCAR_Cup_Series_logo.svg"
+      },
+      "founded": 1949,
+      "organizer": "NASCAR",
       "champions": [
         {
           "season": 2026,
@@ -8836,23 +8863,6 @@
           "vehicle": "Oldsmobile"
         }
       ],
-      "updatedAt": "2026-12-15T05:26:18Z",
-      "wikidata": "Q2707177",
-      "summary": {
-        "text": "La NASCAR Cup Series es un campeonato de automovilismo regulado por NASCAR (National Association for Stock Car Auto Racing), que se disputa en Estados Unidos desde el año 1949. Se trata del campeonato de stock cars más popular del mundo y del campeonato más popular de Estados Unidos junto a la IndyCar Series.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/NASCAR_Cup_Series"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/NASCAR_Cup_Series_logo.svg/330px-NASCAR_Cup_Series_logo.svg.png",
-        "width": 320,
-        "height": 160,
-        "credit": "NASCAR Cup Series",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:NASCAR_Cup_Series_logo.svg"
-      },
-      "founded": 1949,
-      "organizer": "NASCAR",
       "records": [
         {
           "label": "Más títulos",
@@ -8882,26 +8892,11 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_NASCAR_Cup_Series_champions",
         "title": "List of NASCAR Cup Series champions"
-      }
+      },
+      "updatedAt": "2026-12-15T05:26:18Z"
     },
     {
       "seriesId": "nascar-truck",
-      "wikidata": "Q255911",
-      "summary": {
-        "text": "La NASCAR Craftsman Truck Series es una categoría de automovilismo de velocidad organizada por la NASCAR desde el año 1995, que se corre con pickups de calle modificadas. Es una de las tres divisiones nacionales de la NASCAR, junto con la NASCAR Xfinity Series y la NASCAR Cup Series.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/NASCAR_Craftsman_Truck_Series"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/NASCAR_Craftsman_Truck_Series_logo.svg/330px-NASCAR_Craftsman_Truck_Series_logo.svg.png",
-        "width": 320,
-        "height": 154,
-        "credit": "https://www.nascar.com/",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:NASCAR_Craftsman_Truck_Series_logo.svg"
-      },
-      "founded": 1995,
-      "organizer": "NASCAR",
       "champions": [
         {
           "season": 2026,
@@ -9077,6 +9072,23 @@
           "vehicle": "Chevrolet"
         }
       ],
+      "updatedAt": "2026-12-15T09:30:10Z",
+      "wikidata": "Q255911",
+      "summary": {
+        "text": "La NASCAR Craftsman Truck Series es una categoría de automovilismo de velocidad organizada por la NASCAR desde el año 1995, que se corre con pickups de calle modificadas. Es una de las tres divisiones nacionales de la NASCAR, junto con la NASCAR Xfinity Series y la NASCAR Cup Series.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/NASCAR_Craftsman_Truck_Series"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/NASCAR_Craftsman_Truck_Series_logo.svg/330px-NASCAR_Craftsman_Truck_Series_logo.svg.png",
+        "width": 320,
+        "height": 154,
+        "credit": "https://www.nascar.com/",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:NASCAR_Craftsman_Truck_Series_logo.svg"
+      },
+      "founded": 1995,
+      "organizer": "NASCAR",
       "records": [
         {
           "label": "Más títulos",
@@ -9102,11 +9114,26 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_NASCAR_Truck_Series_champions",
         "title": "List of NASCAR Truck Series champions"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "nascar-xfinity",
+      "wikidata": "Q645499",
+      "summary": {
+        "text": "La NASCAR O'Reilly Auto Parts Series (NOAPS) es un campeonato de stock cars sancionado por NASCAR, que se disputa principalmente en óvalos de Estados Unidos desde 1950. Es la segunda división más importante de NASCAR, por debajo de la NASCAR Cup Series y por encima de la NASCAR Truck Series.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/NASCAR_O'Reilly_Auto_Parts_Series"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/NASCAR_OAP_SERIES_Logo.svg/330px-NASCAR_OAP_SERIES_Logo.svg.png",
+        "width": 320,
+        "height": 154,
+        "credit": "National Association for Stock Car Auto Racing, LLC (NASCAR)",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:NASCAR_OAP_SERIES_Logo.svg"
+      },
+      "founded": 1982,
+      "organizer": "NASCAR",
       "champions": [
         {
           "season": 2026,
@@ -9408,23 +9435,6 @@
           "vehicle": "Pontiac"
         }
       ],
-      "updatedAt": "2026-12-15T05:26:18Z",
-      "wikidata": "Q645499",
-      "summary": {
-        "text": "La NASCAR O'Reilly Auto Parts Series (NOAPS) es un campeonato de stock cars sancionado por NASCAR, que se disputa principalmente en óvalos de Estados Unidos desde 1950. Es la segunda división más importante de NASCAR, por debajo de la NASCAR Cup Series y por encima de la NASCAR Truck Series.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/NASCAR_O'Reilly_Auto_Parts_Series"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/NASCAR_OAP_SERIES_Logo.svg/330px-NASCAR_OAP_SERIES_Logo.svg.png",
-        "width": 320,
-        "height": 154,
-        "credit": "National Association for Stock Car Auto Racing, LLC (NASCAR)",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:NASCAR_OAP_SERIES_Logo.svg"
-      },
-      "founded": 1982,
-      "organizer": "NASCAR",
       "records": [
         {
           "label": "Más títulos",
@@ -9454,7 +9464,8 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_NASCAR_O'Reilly_Auto_Parts_Series_champions",
         "title": "List of NASCAR O'Reilly Auto Parts Series champions"
-      }
+      },
+      "updatedAt": "2026-12-15T05:26:18Z"
     },
     {
       "seriesId": "nls",
