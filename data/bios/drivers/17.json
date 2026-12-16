@@ -25,7 +25,7 @@
           "season": 2026,
           "series": "Turismo Carretera",
           "seriesId": "tc",
-          "pos": 25,
+          "pos": 24,
           "points": 229.25,
           "races": 11,
           "wins": 0,
@@ -246,6 +246,32 @@
         },
         {
           "season": 2026,
+          "series": "Intercontinental GT Challenge",
+          "seriesId": "igtc",
+          "team": "Mercedes-AMG Team Verstappen Racing",
+          "pos": 26,
+          "points": 8,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Intercontinental GT Challenge",
+          "seriesId": "igtc",
+          "team": "75 Express",
+          "pos": 26,
+          "points": 8,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "FIA World Endurance Championship - Hypercar",
           "seriesId": "wec",
           "team": "Alpine Endurance Team",
@@ -256,16 +282,6 @@
           "podiums": 2,
           "poles": 1,
           "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Intercontinental GT Challenge",
-          "seriesId": "igtc",
-          "pos": 26,
-          "points": 8,
-          "races": 1,
-          "wins": 0,
-          "source": "app"
         },
         {
           "season": 2026,
@@ -306,6 +322,45 @@
           "seriesId": "imsa",
           "team": "75 Express",
           "points": 182,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "Intercontinental GT Challenge",
+          "seriesId": "igtc",
+          "team": "75 Express",
+          "pos": 23,
+          "points": 15,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "Intercontinental GT Challenge",
+          "seriesId": "igtc",
+          "team": "Mercedes-AMG Team Lone Star Racing",
+          "pos": 23,
+          "points": 15,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "Intercontinental GT Challenge",
+          "seriesId": "igtc",
+          "team": "Mercedes-AMG Team GetSpeed",
+          "pos": 23,
+          "points": 15,
           "races": 1,
           "wins": 0,
           "podiums": 0,
@@ -1401,7 +1456,7 @@
           "url": "https://www.instagram.com/jules_gounon/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-16T23:45:36Z"
     }
   ]
 }

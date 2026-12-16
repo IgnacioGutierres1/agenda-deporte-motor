@@ -821,6 +821,19 @@
         },
         {
           "season": 2026,
+          "series": "FIA World Endurance Championship - Hypercar",
+          "seriesId": "wec",
+          "team": "Ferrari AF Corse",
+          "pos": 9,
+          "points": 72,
+          "races": 8,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "GT World Challenge Europe Endurance Cup",
           "seriesId": "gtwc-europe",
           "team": "AF Corse",
@@ -831,16 +844,6 @@
           "podiums": 1,
           "poles": 1,
           "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "FIA World Endurance Championship (Hypercar)",
-          "seriesId": "wec",
-          "pos": 9,
-          "points": 72,
-          "races": 8,
-          "wins": 1,
-          "source": "app"
         },
         {
           "season": 2026,
@@ -1431,7 +1434,7 @@
           "url": "http://nicklasnielsen.com/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-16T23:45:36Z"
     }
   ]
 }

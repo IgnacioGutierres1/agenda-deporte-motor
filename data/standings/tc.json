@@ -1,7 +1,7 @@
 {
   "seriesId": "tc",
   "season": 2026,
-  "updatedAt": "2026-12-09T19:58:16Z",
+  "updatedAt": "2026-12-16T23:45:36Z",
   "tables": [
     {
       "title": "Pilotos",
@@ -10,7 +10,7 @@
           "pos": 1,
           "name": "Julián SANTERO",
           "number": "68",
-          "points": 483
+          "points": 583
         },
         {
           "pos": 2,
@@ -116,15 +116,15 @@
         },
         {
           "pos": 19,
-          "name": "Juan Martín TRUCCO",
-          "number": "6",
+          "name": "Emiliano SPATARO",
+          "number": "27",
           "points": 278.25
         },
         {
           "pos": 20,
-          "name": "Emiliano SPATARO",
-          "number": "27",
-          "points": 278.25
+          "name": "Juan Martín TRUCCO",
+          "number": "6",
+          "points": 277.75
         },
         {
           "pos": 21,
@@ -140,20 +140,20 @@
         },
         {
           "pos": 23,
-          "name": "Tobías MARTÍNEZ",
-          "number": "107",
-          "points": 230.25
-        },
-        {
-          "pos": 24,
           "name": "Nicolás BONELLI",
           "number": "63",
           "points": 229.5
         },
         {
-          "pos": 25,
+          "pos": 24,
           "name": "Germán TODINO",
           "number": "4",
+          "points": 229.25
+        },
+        {
+          "pos": 25,
+          "name": "Tobías MARTÍNEZ",
+          "number": "107",
           "points": 229.25
         },
         {
@@ -196,7 +196,7 @@
           "pos": 32,
           "name": "Marcos QUIJADA",
           "number": "197",
-          "points": 181.5
+          "points": 182
         },
         {
           "pos": 33,
@@ -292,7 +292,7 @@
           "pos": 48,
           "name": "Joaquín OCHOA",
           "number": "154",
-          "points": 62
+          "points": 65
         },
         {
           "pos": 49,
@@ -394,6 +394,6 @@
     "title": "Campeonato TC 2026",
     "kind": "html",
     "method": "directo",
-    "fetchedAt": "2026-12-09T19:58:16Z"
+    "fetchedAt": "2026-12-16T23:45:36Z"
   }
 }

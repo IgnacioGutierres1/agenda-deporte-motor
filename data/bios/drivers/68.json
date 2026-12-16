@@ -2243,7 +2243,7 @@
       "id": "hodenius-lin",
       "wikidata": "Q135174776",
       "summary": {
-        "text": "Lin Boy Dieter Hodenius (born 1 August 2006) is a Dutch racing driver who last competed in the LMGT3 class of the FIA World Endurance Championship for Iron Lynx as a Mercedes-AMG junior.",
+        "text": "Lin Boy Dieter Hodenius (born 1 August 2006) is a Dutch racing driver who competes in the LMGT3 class of the FIA World Endurance Championship for Iron Lynx and in the GTD class of the IMSA SportsCar Championship for Lone Star Racing as a Mercedes-AMG junior.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Lin_Hodenius"
       },
@@ -2256,6 +2256,13 @@
           "series": "IMSA SportsCar Championship – GTD",
           "seriesId": "imsa",
           "team": "Lone Star Racing",
+          "source": "wikipedia"
+        },
+        {
+          "season": 2027,
+          "series": "FIA World Endurance Championship – LMGT3",
+          "seriesId": "wec",
+          "team": "Iron Lynx",
           "source": "wikipedia"
         },
         {
@@ -2275,6 +2282,11 @@
           "season": 2026,
           "series": "Nürburgring Langstrecken-Serie – VT2-RWD",
           "seriesId": "nls",
+          "points": 3,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -2537,7 +2549,7 @@
           "series": "Porsche Sprint Challenge Southern Europe – Sport Pro-Am"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-16T23:45:36Z"
     },
     {
       "id": "joel-kelso",
