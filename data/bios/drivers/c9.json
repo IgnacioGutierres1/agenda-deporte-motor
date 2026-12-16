@@ -667,6 +667,19 @@
       "career": [
         {
           "season": 2026,
+          "series": "IMSA SportsCar Championship - LMP2",
+          "seriesId": "imsa",
+          "team": "Inter Europol Competition",
+          "pos": 33,
+          "points": 325,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "IndyCar Series",
           "seriesId": "indycar",
           "team": "Arrow McLaren",
@@ -677,17 +690,6 @@
           "podiums": 0,
           "poles": 0,
           "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "IMSA WeatherTech SportsCar Championship (LMP2)",
-          "seriesId": "imsa",
-          "team": "Inter Europol Competition",
-          "pos": 33,
-          "points": 325,
-          "races": 1,
-          "wins": 0,
-          "source": "app"
         },
         {
           "season": 2025,
@@ -809,10 +811,6 @@
           "series": "24 Horas de Le Mans - LMP2",
           "team": "United Autosports",
           "pos": 1,
-          "races": 1,
-          "wins": 1,
-          "podiums": 1,
-          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1077,7 +1075,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-16T05:34:12Z"
     },
     {
       "id": "robert-virves",
