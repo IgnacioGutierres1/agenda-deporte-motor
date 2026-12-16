@@ -360,11 +360,11 @@
           "series": "FIA World Endurance Championship - LMGT3",
           "seriesId": "wec",
           "team": "TF Sport",
-          "pos": 3,
-          "points": 50,
-          "races": 1,
+          "pos": 4,
+          "points": 85,
+          "races": 6,
           "wins": 1,
-          "podiums": 1,
+          "podiums": 2,
           "poles": 0,
           "source": "wikipedia"
         },
@@ -385,6 +385,12 @@
           "series": "FIA World Endurance Championship - LMGT3",
           "seriesId": "wec",
           "team": "TF Sport",
+          "pos": 6,
+          "points": 78,
+          "races": 8,
+          "wins": 1,
+          "podiums": 1,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -392,6 +398,12 @@
           "series": "IMSA SportsCar Championship - LMP2",
           "seriesId": "imsa",
           "team": "PR1/Mathiasen Motorsports",
+          "pos": 45,
+          "points": 332,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -399,6 +411,12 @@
           "series": "IMSA SportsCar Championship - GTD Pro",
           "seriesId": "imsa",
           "team": "Trackhouse by TF Sport",
+          "pos": 35,
+          "points": 243,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -432,6 +450,12 @@
           "series": "FIA World Endurance Championship - LMGT3",
           "seriesId": "wec",
           "team": "Proton Competition",
+          "pos": 35,
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1015,7 +1039,7 @@
           "series": "Dodge Viper Cup"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-16T16:42:06Z"
     },
     {
       "id": "dean-thompson",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T09:21:48Z",
+  "generatedAt": "2026-12-16T16:42:06Z",
   "teams": [
     {
       "id": "23xi-racing",
@@ -1065,6 +1065,11 @@
     {
       "id": "docomo-team-dandelion-racing",
       "titles": [
+        {
+          "season": 2026,
+          "series": "Super Formula",
+          "seriesId": "super-formula"
+        },
         {
           "season": 2020,
           "series": "Super Formula",
@@ -3745,6 +3750,11 @@
       "country": "Australia",
       "titles": [
         {
+          "season": 2026,
+          "series": "Repco Supercars Championship",
+          "seriesId": "supercars"
+        },
+        {
           "season": 2024,
           "series": "Repco Supercars Championship",
           "seriesId": "supercars"
@@ -4521,6 +4531,16 @@
           "season": 2023,
           "series": "International GT Open · Clase Am",
           "seriesId": "gt-open"
+        },
+        {
+          "season": 2018,
+          "series": "Gran Premio de Macao",
+          "seriesId": "macau-gp"
+        },
+        {
+          "season": 2017,
+          "series": "Gran Premio de Macao",
+          "seriesId": "macau-gp"
         }
       ],
       "website": "http://www.motopark.com/",

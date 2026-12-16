@@ -26,11 +26,24 @@
           "series": "FIA World Endurance Championship - LMGT3",
           "seriesId": "wec",
           "team": "Team WRT",
-          "pos": 6,
-          "points": 66,
-          "races": 7,
+          "pos": 5,
+          "points": 78,
+          "races": 8,
           "wins": 1,
           "podiums": 3,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Intercontinental GT Challenge",
+          "seriesId": "igtc",
+          "team": "Team WRT",
+          "pos": 27,
+          "points": 6,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
           "poles": 0,
           "source": "wikipedia"
         },
@@ -74,14 +87,6 @@
           "points": 96,
           "races": 2,
           "wins": 1,
-          "source": "app"
-        },
-        {
-          "season": 2026,
-          "series": "Intercontinental GT Challenge",
-          "seriesId": "igtc",
-          "pos": 27,
-          "points": 6,
           "source": "app"
         },
         {
@@ -477,7 +482,7 @@
           "series": "Lamborghini Super Trofeo North America - Am"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-16T16:42:06Z"
     },
     {
       "id": "franco-manny",

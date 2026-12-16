@@ -5,7 +5,7 @@
       "id": "ben-tuck",
       "wikidata": "Q126403175",
       "summary": {
-        "text": "Ben William Matthew Robert Tuck (born 3 March 1997 in Sandy) is a British racing driver who last competed for Proton Competition in the LMGT3 class of the FIA World Endurance Championship.\n\nA two-time Dubai 24 Hour winner, Tuck is managed by sports car racing legend Oliver Gavin.",
+        "text": "Ben William Matthew Robert Tuck (born 3 March 1997 in Sandy) is a British racing driver who competes for Proton Competition in the LMGT3 class of the FIA World Endurance Championship.\n\nA two-time Dubai 24 Hour winner, Tuck is managed by sports car racing legend Oliver Gavin.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Ben_Tuck"
       },
@@ -21,6 +21,13 @@
         "page": "https://commons.wikimedia.org/wiki/File:Ben_Tuck_SP25.jpg"
       },
       "career": [
+        {
+          "season": 2027,
+          "series": "FIA World Endurance Championship – LMGT3",
+          "seriesId": "wec",
+          "team": "Proton Competition",
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "FIA World Endurance Championship – LMGT3",
@@ -90,6 +97,11 @@
           "season": 2026,
           "series": "Porsche Endurance Trophy Nürburgring Cup – Cup3",
           "team": "Schmickler Performance powered by Ravenol",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -566,7 +578,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-16T16:42:06Z"
     },
     {
       "id": "di-jose-luis-palma",

@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T05:34:12Z",
+  "generatedAt": "2026-12-16T16:42:06Z",
   "series": [
     {
       "seriesId": "24h-series",
+      "wikidata": "Q2815226",
+      "summary": {
+        "text": "The 24H Series is a sports car racing and touring car racing series developed by Creventic and with approval from the Fédération Internationale de l'Automobile (FIA). It features GT3-spec cars, GT4-spec cars, sports cars, touring cars and 24H-Specials, like silhouette cars. The calendar consists only of 24-hour and 12-hour races. 2015 was the first season with drivers battling for championship points and titles. It also marked the first season with official FIA International Series’ status.",
+        "lang": "en",
+        "url": "https://en.wikipedia.org/wiki/24H_Series"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/24_H_SERIES_logo.jpg/330px-24_H_SERIES_logo.jpg",
+        "width": 320,
+        "height": 320,
+        "credit": "24h series",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:24_H_SERIES_logo.jpg"
+      },
+      "founded": 2008,
+      "organizer": "Creventic",
       "champions": [
         {
           "season": 2025,
@@ -417,23 +433,6 @@
           "note": "Clase D1"
         }
       ],
-      "updatedAt": "2026-12-16T05:34:12Z",
-      "wikidata": "Q2815226",
-      "summary": {
-        "text": "The 24H Series is a sports car racing and touring car racing series developed by Creventic and with approval from the Fédération Internationale de l'Automobile (FIA). It features GT3-spec cars, GT4-spec cars, sports cars, touring cars and 24H-Specials, like silhouette cars. The calendar consists only of 24-hour and 12-hour races. 2015 was the first season with drivers battling for championship points and titles. It also marked the first season with official FIA International Series’ status.",
-        "lang": "en",
-        "url": "https://en.wikipedia.org/wiki/24H_Series"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/24_H_SERIES_logo.jpg/330px-24_H_SERIES_logo.jpg",
-        "width": 320,
-        "height": 320,
-        "credit": "24h series",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:24_H_SERIES_logo.jpg"
-      },
-      "founded": 2008,
-      "organizer": "Creventic",
       "records": [
         {
           "label": "Primer campeón",
@@ -451,26 +450,11 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/24H_Series",
         "title": "24H Series"
-      }
+      },
+      "updatedAt": "2026-12-16T05:34:12Z"
     },
     {
       "seriesId": "alms",
-      "wikidata": "Q2603957",
-      "summary": {
-        "text": "La Asian Le Mans Series (AsLMS) es un campeonato asiático de carreras de resistencia para sport prototipos y gran turismos organizado por el Automobile Club de l'Ouest (ACO). Disputado desde 2009, forma parte de la familia de competiciones inspiradas en las 24 Horas de Le Mans, junto con el European Le Mans Series y el IMSA SportsCar Championship, heredero del antiguo American Le Mans Series.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Asian_Le_Mans_Series"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Asian_Le_Mans_Series_Earlier_Logo.jpg/330px-Asian_Le_Mans_Series_Earlier_Logo.jpg",
-        "width": 320,
-        "height": 112,
-        "credit": "Kobokem2021",
-        "license": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Asian_Le_Mans_Series_Earlier_Logo.jpg"
-      },
-      "founded": 2009,
-      "organizer": "ACO",
       "champions": [
         {
           "season": 2025,
@@ -854,6 +838,23 @@
           "note": "Clase GT2"
         }
       ],
+      "updatedAt": "2026-12-16T16:42:06Z",
+      "wikidata": "Q2603957",
+      "summary": {
+        "text": "La Asian Le Mans Series (AsLMS o ALMS) es un campeonato asiático de carreras de resistencia para sport prototipos y gran turismos organizado por el Automobile Club de l'Ouest (ACO), Asian Le Mans Endurance Management (ALMEM) y SRO Motorsports Group. Disputado desde 2009, forma parte de la familia de competiciones inspiradas en las 24 Horas de Le Mans, junto con European Le Mans Series y la extinta American Le Mans Series.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Asian_Le_Mans_Series"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Asian_Le_Mans_Series_Earlier_Logo.jpg/330px-Asian_Le_Mans_Series_Earlier_Logo.jpg",
+        "width": 320,
+        "height": 112,
+        "credit": "Kobokem2021",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Asian_Le_Mans_Series_Earlier_Logo.jpg"
+      },
+      "founded": 2009,
+      "organizer": "ACO",
       "records": [
         {
           "label": "Más títulos",
@@ -879,8 +880,7 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/Asian_Le_Mans_Series",
         "title": "Asian Le Mans Series"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "dakar",
@@ -2182,6 +2182,22 @@
     },
     {
       "seriesId": "elms",
+      "wikidata": "Q1376760",
+      "summary": {
+        "text": "La European Le Mans Series (en 2004 y 2005: Le Mans Endurance Series; entre 2006 y 2010: Le Mans Series) es un campeonato de automovilismo que se ha disputado con sport prototipos y gran turismos en el año 2001 (bajo la denominación European Le Mans Series), y luego desde 2004. Fue creada por el empresario estadounidense Don Panoz con el apoyo del Automobile Club de l'Ouest, para continuar con el proyecto iniciado en América del Norte, la American Le Mans Series, y se puede decir que esta última categoría es hermana. El campeón y subcampeón de la categoría recibe como premio la invitación de correr las 24 Horas de Le Mans.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/European_Le_Mans_Series"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/European_Le_Mans_Series_Logo_2018.png/330px-European_Le_Mans_Series_Logo_2018.png",
+        "width": 320,
+        "height": 128,
+        "credit": "Autor desconocido",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:European_Le_Mans_Series_Logo_2018.png"
+      },
+      "founded": 2004,
+      "organizer": "ACO",
       "champions": [
         {
           "season": 2026,
@@ -2472,23 +2488,6 @@
           "note": "Clase LMP2"
         }
       ],
-      "updatedAt": "2026-12-16T05:34:12Z",
-      "wikidata": "Q1376760",
-      "summary": {
-        "text": "La European Le Mans Series (en 2004 y 2005: Le Mans Endurance Series; entre 2006 y 2010: Le Mans Series) es un campeonato de automovilismo que se ha disputado con sport prototipos y gran turismos en el año 2001 (bajo la denominación European Le Mans Series), y luego desde 2004. Fue creada por el empresario estadounidense Don Panoz con el apoyo del Automobile Club de l'Ouest, para continuar con el proyecto iniciado en América del Norte, la American Le Mans Series, y se puede decir que esta última categoría es hermana. El campeón y subcampeón de la categoría recibe como premio la invitación de correr las 24 Horas de Le Mans.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/European_Le_Mans_Series"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/European_Le_Mans_Series_Logo_2018.png/330px-European_Le_Mans_Series_Logo_2018.png",
-        "width": 320,
-        "height": 128,
-        "credit": "Autor desconocido",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:European_Le_Mans_Series_Logo_2018.png"
-      },
-      "founded": 2004,
-      "organizer": "ACO",
       "records": [
         {
           "label": "Más títulos",
@@ -2514,7 +2513,8 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_European_Le_Mans_Series_champions",
         "title": "List of European Le Mans Series champions"
-      }
+      },
+      "updatedAt": "2026-12-16T05:34:12Z"
     },
     {
       "seriesId": "f1",
@@ -3841,6 +3841,14 @@
     },
     {
       "seriesId": "gt-open",
+      "wikidata": "Q1573132",
+      "summary": {
+        "text": "International GT Open es un campeonato de gran turismos que se disputa en Europa desde el año 2006, organizado por la organización española de GT Sport. Surgió como una ampliación del Campeonato de España de GT, con quien ha compartido algunas fechas. El Campeonato de España de Fórmula 3, actual Eurofórmula Open, que es organizado por la misma empresa, ha servido en varias ocasiones como telonero y apoyo del GT Open.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/International_GT_Open"
+      },
+      "founded": 2006,
+      "organizer": "GT Sport Organización",
       "champions": [
         {
           "season": 2026,
@@ -4108,15 +4116,6 @@
           "team": "Playteam SaraFree"
         }
       ],
-      "updatedAt": "2026-12-16T05:34:12Z",
-      "wikidata": "Q1573132",
-      "summary": {
-        "text": "International GT Open es un campeonato de gran turismos que se disputa en Europa desde el año 2006, organizado por la organización española de GT Sport. Surgió como una ampliación del Campeonato de España de GT, con quien ha compartido algunas fechas. El Campeonato de España de Fórmula 3, actual Eurofórmula Open, que es organizado por la misma empresa, ha servido en varias ocasiones como telonero y apoyo del GT Open.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/International_GT_Open"
-      },
-      "founded": 2006,
-      "organizer": "GT Sport Organización",
       "records": [
         {
           "label": "Más títulos",
@@ -4142,7 +4141,8 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/International_GT_Open",
         "title": "International GT Open"
-      }
+      },
+      "updatedAt": "2026-12-16T05:34:12Z"
     },
     {
       "seriesId": "gtwc-america",
@@ -5191,6 +5191,14 @@
     },
     {
       "seriesId": "igtc",
+      "wikidata": "Q27990696",
+      "summary": {
+        "text": "La Intercontinental GT Challenge (IGTC) es un campeonato internacional de automovilismo de resistencia organizado por la Stéphane Ratel Organisation (SRO) desde 2016. El campeonato está reservado a vehículos Gran Turismo que cumplen las especificaciones técnicas de la categoría FIA GT3 y se disputa en diferentes circuitos de varios continentes.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Intercontinental_GT_Challenge"
+      },
+      "founded": 2016,
+      "organizer": "SRO Motorsports Group",
       "champions": [
         {
           "season": 2026,
@@ -5307,15 +5315,6 @@
           "note": "Independent Cup"
         }
       ],
-      "updatedAt": "2026-12-16T05:34:12Z",
-      "wikidata": "Q27990696",
-      "summary": {
-        "text": "La Intercontinental GT Challenge (IGTC) es un campeonato internacional de automovilismo de resistencia organizado por la Stéphane Ratel Organisation (SRO) desde 2016. El campeonato está reservado a vehículos Gran Turismo que cumplen las especificaciones técnicas de la categoría FIA GT3 y se disputa en diferentes circuitos de varios continentes.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Intercontinental_GT_Challenge"
-      },
-      "founded": 2016,
-      "organizer": "SRO Motorsports Group",
       "records": [
         {
           "label": "Primer campeón",
@@ -5333,10 +5332,27 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/Intercontinental_GT_Challenge",
         "title": "Intercontinental GT Challenge"
-      }
+      },
+      "updatedAt": "2026-12-16T05:34:12Z"
     },
     {
       "seriesId": "imsa",
+      "wikidata": "Q7889178",
+      "summary": {
+        "text": "El IMSA SportsCar Championship, actualmente conocido como IMSA WeatherTech SportsCar Championship bajo patrocinio, es un campeonato de automovilismo para sport prototipos y gran turismos que se disputa en América del Norte desde el año 2014. Organizado por la International Motor Sports Association (IMSA), surgió de la fusión de la American Le Mans Series y la Grand-Am Rolex Sports Car Series, dos campeonatos que habían coexistido desde 1999, luego de que el Campeonato IMSA GT dejara de disputarse tras 1998. Por ello, se denominó inicialmente United SportsCar Championship, aunque la palabra «United» se quitó para la temporada 2016.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/IMSA_SportsCar_Championship"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/IMSA_SportsCar_Championship_logo.svg/330px-IMSA_SportsCar_Championship_logo.svg.png",
+        "width": 320,
+        "height": 178,
+        "credit": "™/® International Motor Sports Association",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:IMSA_SportsCar_Championship_logo.svg"
+      },
+      "founded": 2014,
+      "organizer": "IMSA",
       "champions": [
         {
           "season": 2026,
@@ -5708,23 +5724,6 @@
           "note": "Clase GTD"
         }
       ],
-      "updatedAt": "2026-12-16T05:34:12Z",
-      "wikidata": "Q7889178",
-      "summary": {
-        "text": "El IMSA SportsCar Championship, actualmente conocido como IMSA WeatherTech SportsCar Championship bajo patrocinio, es un campeonato de automovilismo para sport prototipos y gran turismos que se disputa en América del Norte desde el año 2014. Organizado por la International Motor Sports Association (IMSA), surgió de la fusión de la American Le Mans Series y la Grand-Am Rolex Sports Car Series, dos campeonatos que habían coexistido desde 1999, luego de que el Campeonato IMSA GT dejara de disputarse tras 1998. Por ello, se denominó inicialmente United SportsCar Championship, aunque la palabra «United» se quitó para la temporada 2016.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/IMSA_SportsCar_Championship"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/IMSA_SportsCar_Championship_logo.svg/330px-IMSA_SportsCar_Championship_logo.svg.png",
-        "width": 320,
-        "height": 178,
-        "credit": "™/® International Motor Sports Association",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:IMSA_SportsCar_Championship_logo.svg"
-      },
-      "founded": 2014,
-      "organizer": "IMSA",
       "records": [
         {
           "label": "Más títulos",
@@ -5750,7 +5749,8 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/IMSA_SportsCar_Championship",
         "title": "IMSA SportsCar Championship"
-      }
+      },
+      "updatedAt": "2026-12-16T05:34:12Z"
     },
     {
       "seriesId": "indy-nxt",
@@ -6313,15 +6313,13 @@
     },
     {
       "seriesId": "macau-gp",
-      "wikidata": "Q1346003",
-      "summary": {
-        "text": "El Gran Premio de Macao es una carrera de automovilismo que se corre en el Circuito da Guia, cerca de la Colina da Guia, Macao (China). La carrera se celebra desde el año 1954, inicialmente con automóvil deportivos. Actualmente se corre con monoplazas de Fórmula 3, junto con numerosas carreras de soporte, como turismos, GT y motociclismo.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Gran_Premio_de_Macao"
-      },
-      "founded": 1954,
-      "organizer": "Comité Organizador del Gran Premio de Macao",
       "champions": [
+        {
+          "season": 2026,
+          "driver": "Kean Nakamura-Berta",
+          "team": "SJM Theodore Racing",
+          "vehicle": "Tatuus F3 T-326 - Toyota"
+        },
         {
           "season": 2025,
           "driver": "Théophile Naël",
@@ -6374,12 +6372,14 @@
           "season": 2018,
           "driver": "Dan Ticktum",
           "team": "Motopark Academy",
+          "teamId": "team-motopark",
           "vehicle": "Dallara F318 - Volkswagen"
         },
         {
           "season": 2017,
           "driver": "Dan Ticktum",
           "team": "Motopark with VEB",
+          "teamId": "team-motopark",
           "vehicle": "Dallara F317 - Volkswagen"
         },
         {
@@ -6757,6 +6757,15 @@
           "vehicle": "Triumph TR2"
         }
       ],
+      "updatedAt": "2026-12-16T16:42:06Z",
+      "wikidata": "Q1346003",
+      "summary": {
+        "text": "El Gran Premio de Macao es una carrera de automovilismo que se corre en el Circuito da Guia, cerca de la Colina da Guia, Macao (China). La carrera se celebra desde el año 1954, inicialmente con automóvil deportivos. Actualmente se corre con monoplazas de Fórmula 3, junto con numerosas carreras de soporte, como turismos, GT y motociclismo.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Gran_Premio_de_Macao"
+      },
+      "founded": 1954,
+      "organizer": "Comité Organizador del Gran Premio de Macao",
       "records": [
         {
           "label": "Más victorias",
@@ -6772,18 +6781,17 @@
         },
         {
           "label": "Último ganador",
-          "value": "Théophile Naël (2025)"
+          "value": "Kean Nakamura-Berta (2026)"
         },
         {
           "label": "Ganadores distintos",
-          "value": "59"
+          "value": "60"
         }
       ],
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_Macau_Grand_Prix_winners",
         "title": "List of Macau Grand Prix winners"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "moto2",
@@ -10762,23 +10770,15 @@
     },
     {
       "seriesId": "super-formula",
-      "wikidata": "Q11313836",
-      "summary": {
-        "text": "El Campeonato de Super Fórmula Japonesa es la máxima competición de automovilismo de monoplazas que se disputa en Japón. Actualmente se utilizan chasis Dallara, y cada equipo puede optar entre los motores Honda y Toyota.\n\nEl certamen fue variando de denominación a lo largo de las décadas: Fórmula 2000 Japonesa en su debut en 1973, Fórmula 2 Japonesa en 1978, Fórmula 3000 Japonesa en 1987, Fórmula Nippon en 1996, y finalmente Campeonato de Super Fórmula Japonesa en 2013.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Campeonato_de_Super_F%C3%B3rmula_Japonesa"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Super_Formula_logo.svg/330px-Super_Formula_logo.svg.png",
-        "width": 320,
-        "height": 100,
-        "credit": "Super Formula",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:Super_Formula_logo.svg"
-      },
-      "founded": 1973,
-      "organizer": "Japan Race Promotion (JRP)",
       "champions": [
+        {
+          "season": 2026,
+          "driver": "Kakunoshin Ohta",
+          "driverId": "kakunoshin-ohta",
+          "team": "Docomo Team Dandelion Racing",
+          "teamId": "docomo-team-dandelion-racing",
+          "vehicle": "Dallara SF23 Honda HR-417E"
+        },
         {
           "season": 2025,
           "driver": "Ayumu Iwasa",
@@ -11151,6 +11151,23 @@
           "vehicle": "March 722 BMW M12/6"
         }
       ],
+      "updatedAt": "2026-12-16T16:42:06Z",
+      "wikidata": "Q11313836",
+      "summary": {
+        "text": "El Campeonato de Super Fórmula Japonesa es la máxima competición de automovilismo de monoplazas que se disputa en Japón. Actualmente se utilizan chasis Dallara, y cada equipo puede optar entre los motores Honda y Toyota.\n\nEl certamen fue variando de denominación a lo largo de las décadas: Fórmula 2000 Japonesa en su debut en 1973, Fórmula 2 Japonesa en 1978, Fórmula 3000 Japonesa en 1987, Fórmula Nippon en 1996, y finalmente Campeonato de Super Fórmula Japonesa en 2013.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Campeonato_de_Super_F%C3%B3rmula_Japonesa"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Super_Formula_logo.svg/330px-Super_Formula_logo.svg.png",
+        "width": 320,
+        "height": 100,
+        "credit": "Super Formula",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:Super_Formula_logo.svg"
+      },
+      "founded": 1973,
+      "organizer": "Japan Race Promotion (JRP)",
       "records": [
         {
           "label": "Más títulos",
@@ -11166,29 +11183,20 @@
         },
         {
           "label": "Campeón vigente",
-          "value": "Ayumu Iwasa (2025)"
+          "value": "Kakunoshin Ohta (2026)"
         },
         {
           "label": "Campeones distintos",
-          "value": "38"
+          "value": "39"
         }
       ],
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/Super_Formula_Championship",
         "title": "Super Formula Championship"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "super-gt",
-      "wikidata": "Q1379527",
-      "summary": {
-        "text": "El Super GT (estilizado como SUPER GT) es un campeonato de automóviles Gran Turismo que se disputa principalmente en Japón desde 1993. Originalmente denominado Campeonato Japonés de Gran Turismo (全日本GT選手権, Zen Nihon GT Senshuken) y conocido comúnmente como JGTC o All Japan Grand Touring Car Championship, la competición fue renombrada como Super GT en 2005 tras su expansión internacional.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Super_GT_Japon%C3%A9s"
-      },
-      "founded": 2005,
-      "organizer": "GT Association (GTA)",
       "champions": [
         {
           "season": 2026,
@@ -11522,6 +11530,15 @@
           "note": "Clase GT300"
         }
       ],
+      "updatedAt": "2026-12-16T16:42:06Z",
+      "wikidata": "Q1379527",
+      "summary": {
+        "text": "El Super GT (estilizado como SUPER GT) es un campeonato de automóviles Gran Turismo que se disputa principalmente en Japón desde 1993. Originalmente denominado Campeonato Japonés de Gran Turismo (全日本GT選手権, Zen Nihon GT Senshuken) y conocido comúnmente como JGTC o All Japan Grand Touring Car Championship, la competición fue renombrada como Super GT en 2005 tras su expansión internacional.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Super_GT_Japon%C3%A9s"
+      },
+      "founded": 2005,
+      "organizer": "GT Association (GTA)",
       "records": [
         {
           "label": "Más títulos",
@@ -11547,8 +11564,7 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/Super_GT",
         "title": "Super GT"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "super-taikyu",
@@ -11934,15 +11950,15 @@
     },
     {
       "seriesId": "supercars",
-      "wikidata": "Q647527",
-      "summary": {
-        "text": "El Supercars Championship (hasta 1998: Campeonato Australiano de Turismos; desde 1999 hasta 2016: V8 Supercars) es un certamen de automovilismo de velocidad disputado principalmente en Australia y Nueva Zelanda con automóviles de turismo desde el año 1960. Ha dado lugar durante décadas a la batalla entre las marcas Ford y Holden, ambas con alto nivel de ventas y una tradicional rivalidad en Australia.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Supercars_Championship"
-      },
-      "founded": 1960,
-      "organizer": "Supercars Australia",
       "champions": [
+        {
+          "season": 2026,
+          "driver": "Broc Feeney",
+          "driverId": "broc-feeney",
+          "team": "Triple Eight Race Engineering",
+          "teamId": "red-bull-ampol-racing",
+          "vehicle": "Ford Mustang S650"
+        },
         {
           "season": 2025,
           "driver": "Chaz Mostert",
@@ -12357,6 +12373,7 @@
         {
           "season": 1962,
           "driver": "Bob Jane",
+          "team": "Autoland P/L",
           "vehicle": "Jaguar Mark 2 3.8"
         },
         {
@@ -12372,6 +12389,15 @@
           "vehicle": "Jaguar Mark 1 3.4"
         }
       ],
+      "updatedAt": "2026-12-16T16:42:06Z",
+      "wikidata": "Q647527",
+      "summary": {
+        "text": "El Supercars Championship (hasta 1998: Campeonato Australiano de Turismos; desde 1999 hasta 2016: V8 Supercars) es un certamen de automovilismo de velocidad disputado principalmente en Australia y Nueva Zelanda con automóviles de turismo desde el año 1960. Ha dado lugar durante décadas a la batalla entre las marcas Ford y Holden, ambas con alto nivel de ventas y una tradicional rivalidad en Australia.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Supercars_Championship"
+      },
+      "founded": 1960,
+      "organizer": "Supercars Australia",
       "records": [
         {
           "label": "Más títulos",
@@ -12379,7 +12405,7 @@
         },
         {
           "label": "Más títulos de equipos",
-          "value": "Triple Eight Race Engineering (11)"
+          "value": "Triple Eight Race Engineering (12)"
         },
         {
           "label": "Primer campeón",
@@ -12387,18 +12413,17 @@
         },
         {
           "label": "Campeón vigente",
-          "value": "Chaz Mostert (2025)"
+          "value": "Broc Feeney (2026)"
         },
         {
           "label": "Campeones distintos",
-          "value": "28"
+          "value": "29"
         }
       ],
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_Australian_Touring_Car_and_V8_Supercar_champions",
         "title": "List of Australian Touring Car and V8 Supercar champions"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "tc",
@@ -14782,6 +14807,22 @@
     },
     {
       "seriesId": "wec",
+      "wikidata": "Q945048",
+      "summary": {
+        "text": "El Campeonato Mundial de Resistencia de la FIA (oficialmente FIA World Endurance Championship, abreviado WEC) es la principal competición internacional de carreras de resistencia y uno de los campeonatos de deportes de motor más prestigiosos del mundo. La entidad que lo sanciona es la Federación Internacional del Automóvil (FIA), mientras que su organización está a cargo del Automobile Club de l'Ouest (ACO). El campeonato fue establecido en 2012 como sucesor de la Copa Intercontinental Le Mans y representa la recuperación del estatus de campeonato mundial para las carreras de resistencia, ausente desde la desaparición del Campeonato Mundial de Sport Prototipos en 1992.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Resistencia_de_la_FIA"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/WEC_Logo.svg/330px-WEC_Logo.svg.png",
+        "width": 320,
+        "height": 132,
+        "credit": "Fringio",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:WEC_Logo.svg"
+      },
+      "founded": 2012,
+      "organizer": "FIA / ACO",
       "champions": [
         {
           "season": 2026,
@@ -15100,23 +15141,6 @@
           "vehicle": "Audi"
         }
       ],
-      "updatedAt": "2026-12-16T05:34:12Z",
-      "wikidata": "Q945048",
-      "summary": {
-        "text": "El Campeonato Mundial de Resistencia de la FIA (oficialmente FIA World Endurance Championship, abreviado WEC) es la principal competición internacional de carreras de resistencia y uno de los campeonatos de deportes de motor más prestigiosos del mundo. La entidad que lo sanciona es la Federación Internacional del Automóvil (FIA), mientras que su organización está a cargo del Automobile Club de l'Ouest (ACO). El campeonato fue establecido en 2012 como sucesor de la Copa Intercontinental Le Mans y representa la recuperación del estatus de campeonato mundial para las carreras de resistencia, ausente desde la desaparición del Campeonato Mundial de Sport Prototipos en 1992.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Resistencia_de_la_FIA"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/WEC_Logo.svg/330px-WEC_Logo.svg.png",
-        "width": 320,
-        "height": 132,
-        "credit": "Fringio",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:WEC_Logo.svg"
-      },
-      "founded": 2012,
-      "organizer": "FIA / ACO",
       "records": [
         {
           "label": "Más títulos",
@@ -15146,18 +15170,11 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_FIA_World_Endurance_champions",
         "title": "List of FIA World Endurance champions"
-      }
+      },
+      "updatedAt": "2026-12-16T05:34:12Z"
     },
     {
       "seriesId": "wrc",
-      "wikidata": "Q7852",
-      "summary": {
-        "text": "El Campeonato Mundial de Rally (FIA World Rally Championship en inglés, abreviado WRC) es una competición internacional de rally, organizada por la Federación Internacional del Automóvil, y que se disputa anualmente desde 1973.\n\nEl campeonato se compone actualmente de 14 eventos (rallyes) que se disputan en carreteras cerradas al tráfico sobre diversas superficies, que van desde la grava y asfalto al barro, la nieve y el hielo. Cada rally suele tener tres días de duración y se divide de 15 a 25 tramos, que se compiten contrarreloj con largada individual. El ganador de la carrera es quien finaliza la carrera con el menor tiempo acumulado en los tramos cronometrados.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Rally"
-      },
-      "founded": 1973,
-      "organizer": "FIA",
       "champions": [
         {
           "season": 2026,
@@ -15423,6 +15440,15 @@
           "vehicle": "Lancia Stratos HF"
         }
       ],
+      "updatedAt": "2026-12-16T16:42:06Z",
+      "wikidata": "Q7852",
+      "summary": {
+        "text": "El Campeonato Mundial de Rally (FIA World Rally Championship en inglés, abreviado WRC) es una competición internacional de rally, organizada por la Federación Internacional del Automóvil, y que se disputa anualmente desde 1973.\n\nEl campeonato se compone actualmente de 14 eventos (rallyes) que se disputan en carreteras cerradas al tráfico sobre diversas superficies, que van desde la grava y asfalto al barro, la nieve y el hielo. Cada rally suele tener tres días de duración y se divide de 15 a 25 tramos, que se compiten contrarreloj con largada individual. El ganador de la carrera es quien finaliza la carrera con el menor tiempo acumulado en los tramos cronometrados.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Rally"
+      },
+      "founded": 1973,
+      "organizer": "FIA",
       "records": [
         {
           "label": "Más títulos",
@@ -15444,8 +15470,7 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/List_of_World_Rally_Championship_Drivers'_champions",
         "title": "List of World Rally Championship Drivers' champions"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     }
   ]
 }
