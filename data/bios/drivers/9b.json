@@ -24,9 +24,9 @@
           "series": "Moto2",
           "seriesId": "moto2",
           "team": "Idemitsu Honda Team Asia",
-          "pos": 24,
+          "pos": 25,
           "points": 17,
-          "races": 19,
+          "races": 21,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -95,7 +95,7 @@
           "url": "https://x.com/Taiyofurusato72"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T04:40:37Z"
     },
     {
       "id": "henry-martin",
@@ -2401,7 +2401,7 @@
       "id": "robichon-zacharie",
       "wikidata": "Q112117238",
       "summary": {
-        "text": "Zacharie Richard Robichon (born May 31, 1992) is a Canadian sportscar racer, who competes in the IMSA SportsCar Championship for Heart of Racing and in the FIA World Endurance Championship with Proton Competition.",
+        "text": "Zacharie Richard Robichon (born May 31, 1992) is a Canadian sportscar racer, who competes in the IMSA SportsCar Championship and the FIA World Endurance Championship with Heart of Racing Team.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Zacharie_Robichon"
       },
@@ -2432,14 +2432,16 @@
         },
         {
           "season": 2026,
-          "series": "FIA World Endurance Championship (LMGT3)",
+          "series": "FIA World Endurance Championship - LMGT3",
           "seriesId": "wec",
           "team": "Heart of Racing Team",
           "pos": 10,
           "points": 64,
           "races": 8,
-          "wins": 0,
-          "source": "app"
+          "wins": 1,
+          "podiums": 3,
+          "poles": 1,
+          "source": "wikipedia"
         },
         {
           "season": 2026,
@@ -2476,6 +2478,18 @@
           "wins": 0,
           "podiums": 1,
           "poles": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "GT World Challenge America - Pro-Am",
+          "seriesId": "gtwc-america",
+          "team": "Heart of Racing Team",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -2734,7 +2748,7 @@
           "url": "https://www.facebook.com/ZacharieRobichon"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T04:40:37Z"
     }
   ]
 }

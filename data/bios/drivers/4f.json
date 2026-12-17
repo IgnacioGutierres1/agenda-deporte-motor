@@ -921,7 +921,7 @@
       "id": "priaulx-sebastian",
       "wikidata": "Q110098812",
       "summary": {
-        "text": "Sebastian \"Seb\" Priaulx (born 18 January 2001) is a British racing driver from Guernsey who competes for Ford Multimatic Motorsports in the IMSA SportsCar Championship. He previously drove for AO Racing in the 2024 IMSA SportsCar Championship.",
+        "text": "Sebastian \"Seb\" Priaulx (born 18 January 2001) is a British racing driver from Guernsey who is set to compete in the FIA World Endurance Championship and in the IMSA SportsCar Championship for Ford. He previously competed in the LMGT3 class of the FIA World Endurance Championship for Proton Competition.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Sebastian_Priaulx"
       },
@@ -937,6 +937,17 @@
         "page": "https://commons.wikimedia.org/wiki/File:Scott_Maxwell_And_Sebastian_Priaulx.png"
       },
       "career": [
+        {
+          "season": 2027,
+          "series": "FIA World Endurance Championship - Hypercar",
+          "seriesId": "wec",
+          "team": "Ford Racing",
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "IMSA SportsCar Championship - GTD Pro",
@@ -1268,7 +1279,7 @@
           "series": "Ginetta Junior Winter Series"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T04:40:37Z"
     }
   ]
 }

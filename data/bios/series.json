@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T23:45:36Z",
+  "generatedAt": "2026-12-17T04:40:37Z",
   "series": [
     {
       "seriesId": "24h-series",
@@ -884,6 +884,14 @@
     },
     {
       "seriesId": "dakar",
+      "wikidata": "Q181336",
+      "summary": {
+        "text": "El Rally Dakar, anteriormente Rally París-Dakar, es una competición anual de rally raid organizada por ASO a partir del 26 de diciembre de 1978 y disputada durante las primeras semanas de enero o, en algunas ediciones, comenzada la última semana de diciembre para terminar al siguiente año. Es considerado uno de los rallies más duros y el más famoso del mundo.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Rally_Dakar"
+      },
+      "founded": 1979,
+      "organizer": "Amaury Sport Organisation (ASO)",
       "champions": [
         {
           "season": 2026,
@@ -1918,15 +1926,6 @@
           "note": "Motos"
         }
       ],
-      "updatedAt": "2026-12-16T23:45:36Z",
-      "wikidata": "Q181336",
-      "summary": {
-        "text": "El Rally Dakar, anteriormente Rally París-Dakar, es una competición anual de rally raid organizada por ASO a partir del 26 de diciembre de 1978 y disputada durante las primeras semanas de enero o, en algunas ediciones, comenzada la última semana de diciembre para terminar al siguiente año. Es considerado uno de los rallies más duros y el más famoso del mundo.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Rally_Dakar"
-      },
-      "founded": 1979,
-      "organizer": "Amaury Sport Organisation (ASO)",
       "records": [
         {
           "label": "Más victorias",
@@ -1948,7 +1947,8 @@
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/Dakar_Rally",
         "title": "Dakar Rally"
-      }
+      },
+      "updatedAt": "2026-12-16T23:45:36Z"
     },
     {
       "seriesId": "dtm",
@@ -10038,15 +10038,19 @@
     },
     {
       "seriesId": "score-baja",
-      "wikidata": "Q1137061",
-      "summary": {
-        "text": "SCORE International (Southern California Off Road Enthusiasts) es un organismo sancionador de carreras todoterreno en el deporte de las carreras desérticas y es famoso por las Baja 500, San Felipe 250 y el evento insignia del Comité; la Baja 1000. Para la temporada 2016, la temporada SCORE consistirá en cuatro carreras; todas celebradas en México por primera vez. Fundada por Mickey Thompson en 1973, SCORE International fue comprada a Sal Fish a finales de 2012 y está dirigida por su actual presidente y director de carreras José A. Grijalva, y el gerente general Juan Tintos.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/SCORE_International"
-      },
-      "founded": 1967,
-      "organizer": "SCORE International",
       "champions": [
+        {
+          "season": 2026,
+          "driver": "Bryce Menzies Andy McMillin",
+          "vehicle": "Ford TT",
+          "note": "Baja 1000 · general de autos"
+        },
+        {
+          "season": 2026,
+          "driver": "Tyler Lynn / Carter Klein / Sam Pretscherer",
+          "vehicle": "Honda CRF450X",
+          "note": "Baja 1000 · general de motos y cuatriciclos"
+        },
         {
           "season": 2025,
           "driver": "Christopher Polvoorde Bryce Menzies",
@@ -10728,7 +10732,7 @@
         {
           "season": 1968,
           "driver": "Larry Berquist / Gary Preston",
-          "vehicle": "Honda 325cc CL350 Scrambler",
+          "vehicle": "Honda 325cc Honda CL350 Scrambler",
           "note": "Baja 1000 · general de motos y cuatriciclos"
         },
         {
@@ -10744,6 +10748,15 @@
           "note": "Baja 1000 · general de motos y cuatriciclos"
         }
       ],
+      "updatedAt": "2026-12-17T04:40:37Z",
+      "wikidata": "Q1137061",
+      "summary": {
+        "text": "SCORE International (Southern California Off Road Enthusiasts) es un organismo sancionador de carreras todoterreno en el deporte de las carreras desérticas y es famoso por las Baja 500, San Felipe 250 y el evento insignia del Comité; la Baja 1000. Para la temporada 2016, la temporada SCORE consistirá en cuatro carreras; todas celebradas en México por primera vez. Fundada por Mickey Thompson en 1973, SCORE International fue comprada a Sal Fish a finales de 2012 y está dirigida por su actual presidente y director de carreras José A. Grijalva, y el gerente general Juan Tintos.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/SCORE_International"
+      },
+      "founded": 1967,
+      "organizer": "SCORE International",
       "records": [
         {
           "label": "Más victorias",
@@ -10755,18 +10768,17 @@
         },
         {
           "label": "Último ganador",
-          "value": "Christopher Polvoorde Bryce Menzies (2025)"
+          "value": "Bryce Menzies Andy McMillin (2026)"
         },
         {
           "label": "Ganadores distintos",
-          "value": "41"
+          "value": "42"
         }
       ],
       "championsSource": {
         "url": "https://en.wikipedia.org/wiki/Baja_1000",
         "title": "Baja 1000"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "super-formula",
@@ -12427,6 +12439,14 @@
     },
     {
       "seriesId": "tc",
+      "wikidata": "Q858732",
+      "summary": {
+        "text": "El Turismo Carretera (también conocido por su sigla TC) es un campeonato argentino de automovilismo para automóviles de turismo. Es considerado la categoría más antigua y tradicional del automovilismo en el país, y una de las de mayor convocatoria popular.\n\nFue creado en 1937 bajo la denominación de Campeonato Argentino de Velocidad, organizado por el Automóvil Club Argentino, y adoptó oficialmente el nombre de Turismo Carretera en 1939.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Turismo_Carretera"
+      },
+      "founded": 1937,
+      "organizer": "ACTC",
       "champions": [
         {
           "season": 2026,
@@ -12880,15 +12900,6 @@
           "vehicle": "Ford V8"
         }
       ],
-      "updatedAt": "2026-12-16T23:45:36Z",
-      "wikidata": "Q858732",
-      "summary": {
-        "text": "El Turismo Carretera (también conocido por su sigla TC) es un campeonato argentino de automovilismo para automóviles de turismo. Es considerado la categoría más antigua y tradicional del automovilismo en el país, y una de las de mayor convocatoria popular.\n\nFue creado en 1937 bajo la denominación de Campeonato Argentino de Velocidad, organizado por el Automóvil Club Argentino, y adoptó oficialmente el nombre de Turismo Carretera en 1939.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Turismo_Carretera"
-      },
-      "founded": 1937,
-      "organizer": "ACTC",
       "records": [
         {
           "label": "Más títulos",
@@ -12914,10 +12925,19 @@
       "championsSource": {
         "url": "https://es.wikipedia.org/wiki/Turismo_Carretera",
         "title": "Turismo Carretera"
-      }
+      },
+      "updatedAt": "2026-12-16T23:45:36Z"
     },
     {
       "seriesId": "tc-mouras",
+      "wikidata": "Q6137470",
+      "summary": {
+        "text": "El TC Mouras es un campeonato argentino de automovilismo regenteada por la Asociación Corredores de Turismo Carretera. Esta categoría fue fundada en 2004 como consecuencia de una división en el TC Pista, siendo bautizada como TC Pista División Top Race en su año de inauguración y ubicada como categoría telonera del Top Race. Tras el campeonato inicial, ganado por Luis Esteban Hernández, la ACTC recategorizó al TC Pista B como una categoría escuela para aquellos pilotos que deseen competir a nivel nacional en el TC Pista, siendo organizadas sus competencias mayoritariamente en el Autódromo Roberto Mouras de la Ciudad de La Plata.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/TC_Mouras"
+      },
+      "founded": 2004,
+      "organizer": "ACTC",
       "champions": [
         {
           "season": 2025,
@@ -13039,15 +13059,6 @@
           "vehicle": "Ford Falcon"
         }
       ],
-      "updatedAt": "2026-12-16T23:45:36Z",
-      "wikidata": "Q6137470",
-      "summary": {
-        "text": "El TC Mouras es un campeonato argentino de automovilismo regenteada por la Asociación Corredores de Turismo Carretera. Esta categoría fue fundada en 2004 como consecuencia de una división en el TC Pista, siendo bautizada como TC Pista División Top Race en su año de inauguración y ubicada como categoría telonera del Top Race. Tras el campeonato inicial, ganado por Luis Esteban Hernández, la ACTC recategorizó al TC Pista B como una categoría escuela para aquellos pilotos que deseen competir a nivel nacional en el TC Pista, siendo organizadas sus competencias mayoritariamente en el Autódromo Roberto Mouras de la Ciudad de La Plata.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/TC_Mouras"
-      },
-      "founded": 2004,
-      "organizer": "ACTC",
       "records": [
         {
           "label": "Más títulos",
@@ -13069,10 +13080,19 @@
       "championsSource": {
         "url": "https://es.wikipedia.org/wiki/TC_Mouras",
         "title": "TC Mouras"
-      }
+      },
+      "updatedAt": "2026-12-16T23:45:36Z"
     },
     {
       "seriesId": "tc-pickup",
+      "wikidata": "Q56703842",
+      "summary": {
+        "text": "TC Pick Up (código ACTC: TCPK) es un campeonato argentino de automovilismo. Fue creada por iniciativa del entonces presidente de la Asociación Corredores de Turismo Carretera, Hugo Mazzacane, quien en octubre de 2017 manifestó la intención de crear una nueva categoría de automovilismo, pero especializada en camionetas Pick Up.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/TC_Pick_Up"
+      },
+      "founded": 2018,
+      "organizer": "ACTC",
       "champions": [
         {
           "season": 2025,
@@ -13131,15 +13151,6 @@
           "vehicle": "Volkswagen Amarok"
         }
       ],
-      "updatedAt": "2026-12-16T23:45:36Z",
-      "wikidata": "Q56703842",
-      "summary": {
-        "text": "TC Pick Up (código ACTC: TCPK) es un campeonato argentino de automovilismo. Fue creada por iniciativa del entonces presidente de la Asociación Corredores de Turismo Carretera, Hugo Mazzacane, quien en octubre de 2017 manifestó la intención de crear una nueva categoría de automovilismo, pero especializada en camionetas Pick Up.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/TC_Pick_Up"
-      },
-      "founded": 2018,
-      "organizer": "ACTC",
       "records": [
         {
           "label": "Más títulos",
@@ -13165,10 +13176,19 @@
       "championsSource": {
         "url": "https://es.wikipedia.org/wiki/TC_Pick_Up",
         "title": "TC Pick Up"
-      }
+      },
+      "updatedAt": "2026-12-16T23:45:36Z"
     },
     {
       "seriesId": "tc-pista",
+      "wikidata": "Q6137472",
+      "summary": {
+        "text": "El TC Pista (siglas de ACTC: TCP) es un campeonato argentino de automovilismo de velocidad creada por la Asociación Corredores de Turismo Carretera en el año 1995. Su fin era preparar pilotos provenientes de categorías zonales que deseen competir en el Turismo Carretera. Además permitió absorber aquellos pilotos que no cabían en la parrilla del TC cuando pasaron de utilizarse circuitos ruteros a autódromos permanentes. Esta divisional, posee el mismo reglamento que la divisional mayor, pero difiere en la preparación de sus autos, siendo estos de menor potencia. A Rubén Muñiz le cupo el honor de ser su primer campeón a bordo de un Ford Falcon.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/TC_Pista"
+      },
+      "founded": 1995,
+      "organizer": "ACTC",
       "champions": [
         {
           "season": 2026,
@@ -13344,15 +13364,6 @@
           "vehicle": "Ford Falcon"
         }
       ],
-      "updatedAt": "2026-12-16T23:45:36Z",
-      "wikidata": "Q6137472",
-      "summary": {
-        "text": "El TC Pista (siglas de ACTC: TCP) es un campeonato argentino de automovilismo de velocidad creada por la Asociación Corredores de Turismo Carretera en el año 1995. Su fin era preparar pilotos provenientes de categorías zonales que deseen competir en el Turismo Carretera. Además permitió absorber aquellos pilotos que no cabían en la parrilla del TC cuando pasaron de utilizarse circuitos ruteros a autódromos permanentes. Esta divisional, posee el mismo reglamento que la divisional mayor, pero difiere en la preparación de sus autos, siendo estos de menor potencia. A Rubén Muñiz le cupo el honor de ser su primer campeón a bordo de un Ford Falcon.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/TC_Pista"
-      },
-      "founded": 1995,
-      "organizer": "ACTC",
       "records": [
         {
           "label": "Más títulos de marcas",
@@ -13374,26 +13385,20 @@
       "championsSource": {
         "url": "https://es.wikipedia.org/wiki/TC_Pista",
         "title": "TC Pista"
-      }
+      },
+      "updatedAt": "2026-12-16T23:45:36Z"
     },
     {
       "seriesId": "tc2000",
-      "wikidata": "Q3272469",
-      "summary": {
-        "text": "El Turismo Competición 2000, comúnmente llamado TC2000, es un campeonato de automovilismo de velocidad que se disputa con automóviles de turismo en Argentina desde el año 1979, reformulada en 2012 a Súper TC2000 y volviendo a llamarse «TC2000» en 2022.\n\nEra reconocido como una de los principales campeonatos de automóviles de turismo en América Latina. Contaba con equipos oficiales de las filiales nacionales de Renault, Chevrolet, Honda, Ford y Toyota, entre otros, con sus respectivos modelos de calle modificados adecuadamente para la competición automovilística, y con pilotos de primer nivel a nivel nacional y algunos extranjeros.",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Turismo_Competici%C3%B3n_2000"
-      },
-      "logo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/TC2000_logo_2022.webp/330px-TC2000_logo_2022.webp",
-        "width": 320,
-        "height": 160,
-        "credit": "Tango Sports Team",
-        "license": "Dominio público",
-        "page": "https://commons.wikimedia.org/wiki/File:TC2000_logo_2022.webp"
-      },
-      "founded": 1979,
       "champions": [
+        {
+          "season": 2026,
+          "driver": "Matías Rossi",
+          "driverId": "matias-rossi",
+          "team": "Toyota Gazoo Racing YPF Infinia",
+          "teamId": "toyota-gazoo-racing-ypf-infinia",
+          "vehicle": "Toyota Corolla Cross GR-S"
+        },
         {
           "season": 2025,
           "driver": "Matías Rossi",
@@ -13633,6 +13638,22 @@
           "vehicle": "Peugeot 504"
         }
       ],
+      "updatedAt": "2026-12-17T04:40:37Z",
+      "wikidata": "Q3272469",
+      "summary": {
+        "text": "El Turismo Competición 2000, comúnmente llamado TC2000, es un campeonato de automovilismo de velocidad que se disputa con automóviles de turismo en Argentina desde el año 1979, reformulada en 2012 a Súper TC2000 y volviendo a llamarse «TC2000» en 2022.\n\nEra reconocido como una de los principales campeonatos de automóviles de turismo en América Latina. Contaba con equipos oficiales de las filiales nacionales de Renault, Chevrolet, Honda, Ford y Toyota, entre otros, con sus respectivos modelos de calle modificados adecuadamente para la competición automovilística, y con pilotos de primer nivel a nivel nacional y algunos extranjeros.",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Turismo_Competici%C3%B3n_2000"
+      },
+      "logo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/TC2000_logo_2022.webp/330px-TC2000_logo_2022.webp",
+        "width": 320,
+        "height": 160,
+        "credit": "Tango Sports Team",
+        "license": "Dominio público",
+        "page": "https://commons.wikimedia.org/wiki/File:TC2000_logo_2022.webp"
+      },
+      "founded": 1979,
       "records": [
         {
           "label": "Más títulos",
@@ -13648,7 +13669,7 @@
         },
         {
           "label": "Campeón vigente",
-          "value": "Matías Rossi (2025)"
+          "value": "Matías Rossi (2026)"
         },
         {
           "label": "Campeones distintos",
@@ -13658,11 +13679,18 @@
       "championsSource": {
         "url": "https://es.wikipedia.org/wiki/Turismo_Competici%C3%B3n_2000",
         "title": "Turismo Competición 2000"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "tn",
+      "wikidata": "Q57603965",
+      "summary": {
+        "text": "El Turismo Nacional (desde 2025 y por motivos legales, TN APAT), es un campeonato argentino de automovilismo de velocidad que se desarrolla desde el año 1961, con antecedentes sin puntaje desde el año 1956, hasta la instauración oficial del campeonato. Originalmente la categoría estaba regida por la Comisión Deportiva Automovilística (CDA) del Automóvil Club Argentino, pero desde 2024 la misma está regida y fiscalizada por la Asociación Corredores de Turismo Carretera (ACTC), mientras que la administración legal y deportiva de la categoría, y la organización de los eventos y campeonatos corre por cuenta de su propia Asociación, conocida como la Asociación de Pilotos de Automóviles de…",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Turismo_Nacional"
+      },
+      "founded": 1983,
+      "organizer": "APAT",
       "champions": [
         {
           "season": 2026,
@@ -14220,15 +14248,6 @@
           "note": "Clase 2"
         }
       ],
-      "updatedAt": "2026-12-16T23:45:36Z",
-      "wikidata": "Q57603965",
-      "summary": {
-        "text": "El Turismo Nacional (desde 2025 y por motivos legales, TN APAT), es un campeonato argentino de automovilismo de velocidad que se desarrolla desde el año 1961, con antecedentes sin puntaje desde el año 1956, hasta la instauración oficial del campeonato. Originalmente la categoría estaba regida por la Comisión Deportiva Automovilística (CDA) del Automóvil Club Argentino, pero desde 2024 la misma está regida y fiscalizada por la Asociación Corredores de Turismo Carretera (ACTC), mientras que la administración legal y deportiva de la categoría, y la organización de los eventos y campeonatos corre por cuenta de su propia Asociación, conocida como la Asociación de Pilotos de Automóviles de…",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Turismo_Nacional"
-      },
-      "founded": 1983,
-      "organizer": "APAT",
       "records": [
         {
           "label": "Más títulos",
@@ -14250,19 +14269,31 @@
       "championsSource": {
         "url": "https://es.wikipedia.org/wiki/Turismo_Nacional",
         "title": "Turismo Nacional"
-      }
+      },
+      "updatedAt": "2026-12-16T23:45:36Z"
     },
     {
       "seriesId": "turismo-pista",
-      "wikidata": "Q28663339",
-      "summary": {
-        "text": "El Turismo Pista es una categoría argentina de automovilismo de velocidad. Originalmente creada en 1987 como escisión de la categoría zonal Fórmula 07, pasó por múltiples cambios institucionales hasta su reformulación como categoría nacional a partir de 2001, gracias al reconocimiento adquirido por parte del Automóvil Club Argentino. Originalmente la categoría estaba regida por la Comisión Deportiva Automovilística (CDA) del ACA, pero desde 2024 la misma está regida y fiscalizada por la Asociación Corredores de Turismo Carretera (ACTC), mientras que su administración legal y deportiva corre por cuenta de su propia Asociación, conocida como la Asociación de Pilotos del Turismo Pista (APTP).",
-        "lang": "es",
-        "url": "https://es.wikipedia.org/wiki/Turismo_Pista"
-      },
-      "founded": 1992,
-      "organizer": "APTP",
       "champions": [
+        {
+          "season": 2026,
+          "driver": "Matías Canapino",
+          "driverId": "canapino-matias",
+          "vehicle": "Chevrolet Onix GEM",
+          "note": "Clase 3"
+        },
+        {
+          "season": 2026,
+          "driver": "Juan Cruz Paulides",
+          "vehicle": "Fiat Uno Way",
+          "note": "Clase 2"
+        },
+        {
+          "season": 2026,
+          "driver": "Joaquín Cortina",
+          "vehicle": "Fiat Uno Fire",
+          "note": "Clase 1"
+        },
         {
           "season": 2025,
           "driver": "Tomás Vitar",
@@ -14807,6 +14838,15 @@
           "note": "Clase 1"
         }
       ],
+      "updatedAt": "2026-12-17T04:40:37Z",
+      "wikidata": "Q28663339",
+      "summary": {
+        "text": "El Turismo Pista es una categoría argentina de automovilismo de velocidad. Originalmente creada en 1987 como escisión de la categoría zonal Fórmula 07, pasó por múltiples cambios institucionales hasta su reformulación como categoría nacional a partir de 2001, gracias al reconocimiento adquirido por parte del Automóvil Club Argentino. Originalmente la categoría estaba regida por la Comisión Deportiva Automovilística (CDA) del ACA, pero desde 2024 la misma está regida y fiscalizada por la Asociación Corredores de Turismo Carretera (ACTC), mientras que su administración legal y deportiva corre por cuenta de su propia Asociación, conocida como la Asociación de Pilotos del Turismo Pista (APTP).",
+        "lang": "es",
+        "url": "https://es.wikipedia.org/wiki/Turismo_Pista"
+      },
+      "founded": 1992,
+      "organizer": "APTP",
       "records": [
         {
           "label": "Más títulos",
@@ -14818,18 +14858,17 @@
         },
         {
           "label": "Campeón vigente",
-          "value": "Tomás Vitar (2025)"
+          "value": "Matías Canapino (2026)"
         },
         {
           "label": "Campeones distintos",
-          "value": "26"
+          "value": "27"
         }
       ],
       "championsSource": {
         "url": "https://es.wikipedia.org/wiki/Turismo_Pista",
         "title": "Turismo Pista"
-      },
-      "updatedAt": "2026-11-14T09:03:30Z"
+      }
     },
     {
       "seriesId": "wec",
