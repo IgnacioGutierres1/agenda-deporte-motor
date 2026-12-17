@@ -201,6 +201,7 @@
         "url": "https://es.wikipedia.org/wiki/Brando_Badoer"
       },
       "birthDate": "2006-09-15",
+      "birthPlace": "Montebelluna, Italia",
       "nationality": "Italia",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/FREC_2024_Mogyor%C3%B3d_Podium_Race_1_%282%29_%28cropped%29_%28Brando_Badoer%29.jpg",
@@ -363,7 +364,7 @@
           "url": "https://www.brandobadoer.com/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T19:30:44Z"
     },
     {
       "id": "bessone-figgo",
@@ -567,16 +568,23 @@
       },
       "career": [
         {
+          "season": 2027,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "MP Motorsport",
+          "source": "wikipedia"
+        },
+        {
           "season": 2026,
           "series": "FIA Formula 2 Championship",
           "seriesId": "f2",
           "team": "Rodin Motorsport",
-          "pos": 3,
-          "points": 48,
-          "races": 8,
-          "wins": 1,
-          "podiums": 2,
-          "poles": 0,
+          "pos": 7,
+          "points": 118,
+          "races": 28,
+          "wins": 2,
+          "podiums": 5,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -751,7 +759,7 @@
           "url": "https://www.facebook.com/MartiniusStenshorneOfficial"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T19:30:44Z"
     }
   ]
 }

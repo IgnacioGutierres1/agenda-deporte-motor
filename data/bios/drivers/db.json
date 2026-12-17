@@ -1929,7 +1929,7 @@
       "id": "nikola-tsolov",
       "wikidata": "Q111797244",
       "summary": {
-        "text": "Nikola Dimitrov Tsolov (en búlgaro: Никола Цолов; Sofía; 21 de diciembre de 2006) es un piloto de automovilismo búlgaro. Fue miembro de la Academia Alpine entre 2022 y 2024, resultando campeón del Campeonato de España de F4 en su debut en monoplazas. En 2023 y 2024 compitió en el Campeonato de Fórmula 3 de la FIA con ART Grand Prix. En 2025 disputó la temporada con Campos Racing e ingresó en el Equipo Júnior de Red Bull, logrando el subcampeonato. En 2026 dio el salto al Campeonato de Fórmula 2 de la FIA con el equipo español.",
+        "text": "Nikola Dimitrov Tsolov (en búlgaro: Никола Цолов; Sofía; 21 de diciembre de 2006) es un piloto de automovilismo búlgaro. Fue miembro de la Academia Alpine entre 2022 y 2024, resultando campeón del Campeonato de España de F4 en su debut en monoplazas. En 2023 y 2024 compitió en el Campeonato de Fórmula 3 de la FIA con ART Grand Prix. En 2025 disputó la temporada con Campos Racing e ingresó en el Equipo Júnior de Red Bull, logrando el subcampeonato. En 2026 dio el salto al Campeonato de Fórmula 2 de la FIA, resultando subcampeón como debutante con el equipo español.",
         "lang": "es",
         "url": "https://es.wikipedia.org/wiki/Nikola_Tsolov"
       },
@@ -1946,15 +1946,29 @@
       },
       "career": [
         {
+          "season": 2027,
+          "series": "Formula One",
+          "seriesId": "f1",
+          "team": "Oracle Red Bull Racing",
+          "source": "wikipedia"
+        },
+        {
+          "season": 2027,
+          "series": "Formula One",
+          "seriesId": "f1",
+          "team": "Visa Cash App Racing Bulls F1 Team",
+          "source": "wikipedia"
+        },
+        {
           "season": 2026,
           "series": "FIA Formula 2 Championship",
           "seriesId": "f2",
           "team": "Campos Racing",
           "pos": 2,
-          "points": 200,
-          "races": 25,
+          "points": 220,
+          "races": 29,
           "wins": 6,
-          "podiums": 9,
+          "podiums": 10,
           "poles": 0,
           "source": "wikipedia"
         },
@@ -2114,7 +2128,7 @@
           "url": "https://www.tiktok.com/@nikolatsolov"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T19:30:44Z"
     }
   ]
 }

@@ -1042,8 +1042,15 @@
       },
       "career": [
         {
+          "season": 2027,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "ART Grand Prix",
+          "source": "wikipedia"
+        },
+        {
           "season": 2026,
-          "series": "Trofeo de Fórmula Regional de Medio Oriente",
+          "series": "Formula Regional Middle East Trophy",
           "team": "ART Grand Prix",
           "pos": 28,
           "points": 0,
@@ -1055,25 +1062,20 @@
         },
         {
           "season": 2026,
-          "series": "Campeonato de Fórmula 2 de la FIA",
-          "team": "ART Grand Prix",
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "FIA Fórmula 2",
+          "series": "FIA Formula 2 Championship",
           "seriesId": "f2",
+          "team": "ART Grand Prix",
           "pos": 12,
           "points": 77,
           "races": 27,
           "wins": 0,
           "podiums": 1,
           "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
-          "series": "Eurocup-3 - Winter Series",
+          "series": "Eurocup-3 Spanish Winter Championship",
           "team": "Griffin Core by Campos",
           "pos": 16,
           "points": 12,
@@ -1085,7 +1087,8 @@
         },
         {
           "season": 2025,
-          "series": "Campeonato de Fórmula 3 de la FIA",
+          "series": "FIA Formula 3 Championship",
+          "seriesId": "f3",
           "team": "Campos Racing",
           "pos": 7,
           "points": 74,
@@ -1097,15 +1100,20 @@
         },
         {
           "season": 2025,
-          "series": "Gran Premio de Macao",
+          "series": "Macau Grand Prix",
           "seriesId": "macau-gp",
           "team": "Trident Motorsport",
           "pos": 16,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
           "season": 2025,
-          "series": "Campeonato de Fórmula 2 de la FIA",
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
           "team": "Trident",
           "pos": 26,
           "points": 0,
@@ -1117,7 +1125,7 @@
         },
         {
           "season": 2024,
-          "series": "Campeonato de Fórmula Regional de Medio Oriente",
+          "series": "Formula Regional Middle East Championship",
           "team": "PHM AIX Racing",
           "pos": 9,
           "points": 86,
@@ -1129,23 +1137,12 @@
         },
         {
           "season": 2024,
-          "series": "Campeonato de Fórmula 3 de la FIA",
-          "team": "PHM AIX Racing",
-          "pos": 24,
-          "points": 9,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2024,
-          "series": "Campeonato de Fórmula 3 de la FIA",
+          "series": "FIA Formula 3 Championship",
+          "seriesId": "f3",
           "team": "AIX Racing",
           "pos": 24,
           "points": 9,
-          "races": 16,
+          "races": 20,
           "wins": 0,
           "podiums": 1,
           "poles": 0,
@@ -1153,7 +1150,7 @@
         },
         {
           "season": 2023,
-          "series": "Campeonato de Fórmula Regional de Medio Oriente",
+          "series": "Formula Regional Middle East Championship",
           "team": "Pinnacle VAR",
           "pos": 19,
           "points": 19,
@@ -1188,7 +1185,7 @@
         },
         {
           "season": 2022,
-          "series": "Campeonato de EAU de Fórmula 4",
+          "series": "Formula 4 UAE Championship",
           "team": "MP Motorsport",
           "pos": 7,
           "points": 163,
@@ -1200,7 +1197,7 @@
         },
         {
           "season": 2022,
-          "series": "Campeonato de España de F4",
+          "series": "F4 Spanish Championship",
           "team": "MP Motorsport",
           "pos": 9,
           "points": 63,
@@ -1248,7 +1245,7 @@
         },
         {
           "season": 2021,
-          "series": "Campeonato de EAU de Fórmula 4",
+          "series": "Formula 4 UAE Championship",
           "team": "Xcel Motorsport",
           "pos": 5,
           "points": 154,
@@ -1260,7 +1257,7 @@
         },
         {
           "season": 2021,
-          "series": "Campeonato de F4 Británica",
+          "series": "F4 British Championship",
           "team": "Carlin",
           "pos": 10,
           "points": 123,
@@ -1272,7 +1269,7 @@
         },
         {
           "season": 2021,
-          "series": "Campeonato Francés de F4",
+          "series": "French F4 Championship",
           "team": "FFSA Academy",
           "points": 0,
           "races": 3,
@@ -1282,7 +1279,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T19:30:44Z"
     },
     {
       "id": "kazuki-oki",

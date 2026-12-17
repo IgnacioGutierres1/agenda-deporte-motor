@@ -1311,15 +1311,27 @@
       },
       "career": [
         {
+          "season": 2027,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "Rodin Motorsport",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
           "season": 2026,
           "series": "FIA Formula 2 Championship",
           "seriesId": "f2",
           "team": "Campos Racing",
           "pos": 5,
-          "points": 94,
-          "races": 18,
+          "points": 168,
+          "races": 29,
           "wins": 3,
-          "podiums": 4,
+          "podiums": 7,
           "poles": 1,
           "source": "wikipedia"
         },
@@ -1531,7 +1543,7 @@
           "series": "NACAM Formula 4 Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T19:30:44Z"
     }
   ]
 }

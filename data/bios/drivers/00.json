@@ -1464,11 +1464,12 @@
       "id": "lacorte-nicola",
       "wikidata": "Q124040318",
       "summary": {
-        "text": "Nicola Lacorte (born 1 June 2007) is an Italian racing driver who is set to compete in the Hypercar class of the Asian Le Mans Series for Cetilar Racing. He previously competed in the FIA Formula 3 Championship for DAMS Lucas Oil.\n\nLacorte is the son of pharmaceutical entrepreneur and amateur sports car racer Roberto Lacorte, the owner of Cetilar Racing. He is a former member of the Alpine Academy, and a race-winner in the Italian F4 Championship.",
+        "text": "Nicola Lacorte (born 1 June 2007) is an Italian racing driver who competes in the FIA Formula 2 Championship with Prema and in the Hypercar class of the Asian Le Mans Series for Cetilar Racing.\n\nHe previously competed in the FIA Formula 3 Championship for DAMS Lucas Oil. Lacorte is the son of pharmaceutical entrepreneur and amateur sports car racer Roberto Lacorte, the owner of Cetilar Racing. He is a former member of the Alpine Academy, and a race-winner in the Italian F4 Championship.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Nicola_Lacorte"
       },
       "birthDate": "2007-06-01",
+      "birthPlace": "Pisa, Italia",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/FREC_2024_Mogyor%C3%B3d_Nicola_Lacorte.jpg/500px-FREC_2024_Mogyor%C3%B3d_Nicola_Lacorte.jpg",
         "width": 480,
@@ -1478,6 +1479,18 @@
         "page": "https://commons.wikimedia.org/wiki/File:FREC_2024_Mogyor%C3%B3d_Nicola_Lacorte.jpg"
       },
       "career": [
+        {
+          "season": 2027,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "Prema Racing",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "FIA Formula 3 Championship",
@@ -1493,33 +1506,41 @@
         },
         {
           "season": 2026,
-          "series": "GT World Challenge Europe Endurance Cup",
-          "seriesId": "gtwc-europe",
-          "team": "AF Corse",
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "FIA Fórmula 2",
+          "series": "FIA Formula 2 Championship",
           "seriesId": "f2",
+          "team": "Prema Racing",
           "pos": 26,
           "points": 0,
           "races": 4,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2026,
-          "series": "Asian Le Mans Series (Hypercar)",
+          "series": "GT World Challenge Europe Endurance Cup",
+          "seriesId": "gtwc-europe",
+          "team": "AF Corse",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Asian Le Mans Series - Hypercar",
           "seriesId": "alms",
           "team": "Cetilar Racing",
           "pos": 2,
           "points": 37,
           "races": 2,
           "wins": 0,
-          "source": "app"
+          "podiums": 2,
+          "poles": 1,
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -1620,7 +1641,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T19:30:44Z"
     },
     {
       "id": "michael-simpson",

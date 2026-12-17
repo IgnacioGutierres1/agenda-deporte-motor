@@ -587,11 +587,12 @@
       "id": "hiyu-yamakoshi",
       "wikidata": "Q131178901",
       "summary": {
-        "text": "Hiyu Yamakoshi (Japanese: 山越 陽悠, Hepburn: Yamakoshi Hiyū; born 13 October 2006) is a Japanese racing driver who competes in the FIA Formula 2 Championship for Van Amersfoort Racing.\n\nYamakoshi previously competed in the 2024 Italian F4 Championship with Van Amersfoort Racing, finishing third. He progressed to the Formula Regional European Championship in 2025 and later to FIA Formula 3 in 2026 with the team, finishing ninth in both seasons.",
+        "text": "Hiyu Yamakoshi (Japanese: 山越 陽悠, Hepburn: Yamakoshi Hiyū; born 13 October 2006) is a Japanese racing driver who is set to compete in the FIA Formula 2 Championship for DAMS Lucas Oil.\n\nYamakoshi previously competed in the 2024 Italian F4 Championship with Van Amersfoort Racing, finishing third. He progressed to the Formula Regional European Championship in 2025 and later to FIA Formula 3 in 2026 with the team, finishing ninth in both seasons.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Hiyu_Yamakoshi"
       },
       "birthDate": "2006-10-13",
+      "birthPlace": "Tokio, Japón",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Euro_4_2024_-_Monza_-_Hiyu_Yamakoshi.jpg/500px-Euro_4_2024_-_Monza_-_Hiyu_Yamakoshi.jpg",
         "width": 480,
@@ -601,6 +602,18 @@
         "page": "https://commons.wikimedia.org/wiki/File:Euro_4_2024_-_Monza_-_Hiyu_Yamakoshi.jpg"
       },
       "career": [
+        {
+          "season": 2027,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "DAMS Lucas Oil",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "FIA Formula 3 Championship",
@@ -619,8 +632,9 @@
           "series": "FIA Formula 2 Championship",
           "seriesId": "f2",
           "team": "Van Amersfoort Racing",
-          "points": 0,
-          "races": 0,
+          "pos": 24,
+          "points": 2,
+          "races": 3,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -783,7 +797,7 @@
           "url": "https://www.instagram.com/hiyu.yamakoshi/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T19:30:44Z"
     }
   ]
 }

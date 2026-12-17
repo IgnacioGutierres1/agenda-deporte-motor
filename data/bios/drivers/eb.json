@@ -1385,7 +1385,7 @@
       "id": "bennett-john",
       "wikidata": "Q126897772",
       "summary": {
-        "text": "John Andrew Bennett (born 15 September 2003) is a British-Irish racing driver who currently competes in the FIA Formula 2 Championship for Trident, having last raced for Van Amersfoort Racing.\n\nBennett is the runner-up of the 2021 Ginetta GT5 Challenge and the 2024 GB3 Championship for JHR Developments, and is a Formula 2 race winner.",
+        "text": "John Andrew Bennett (born 15 September 2003) is a British and Irish racing driver who currently competes in the FIA Formula 2 Championship for Trident, having last raced for Van Amersfoort Racing.\n\nBennett is the runner-up of the 2021 Ginetta GT5 Challenge and the 2024 GB3 Championship for JHR Developments, and is a Formula 2 race winner.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/John_Bennett_(racing_driver)"
       },
@@ -1401,15 +1401,22 @@
       },
       "career": [
         {
+          "season": 2027,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "Trident",
+          "source": "wikipedia"
+        },
+        {
           "season": 2026,
           "series": "FIA Formula 2 Championship",
           "seriesId": "f2",
           "team": "Trident",
           "pos": 14,
-          "points": 17,
-          "races": 11,
+          "points": 50,
+          "races": 29,
           "wins": 1,
-          "podiums": 1,
+          "podiums": 3,
           "poles": 0,
           "source": "wikipedia"
         },
@@ -1524,7 +1531,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T19:30:44Z"
     },
     {
       "id": "carlos-sainz",

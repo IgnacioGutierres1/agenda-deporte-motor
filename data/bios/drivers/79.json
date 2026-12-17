@@ -5,7 +5,7 @@
       "id": "alex-powell",
       "wikidata": "Q131304657",
       "summary": {
-        "text": "Alex Powell (born 18 September 2007) is a Jamaican and American racing driver, who competes in Eurocup-3 for Campos.\n\nPowell previously contested the 2025 F4 Middle East Championship, finishing runner-up to Emanuele Olivieri, and is a race winner in Italian F4. He is also a former member of the Mercedes Junior Team.",
+        "text": "Alex Powell (born 18 September 2007) is a Jamaican and American racing driver who is set to compete in the FIA Formula 3 Championship for Prema Racing.\n\nPowell previously contested the 2025 F4 Middle East Championship, finishing runner-up to Emanuele Olivieri, and is a race winner in Italian F4. He is also a former member of the Mercedes Junior Team.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Alex_Powell"
       },
@@ -21,6 +21,13 @@
         "page": "https://commons.wikimedia.org/wiki/File:F4_Italy_2024_Mugello_Alex_Powell.jpg"
       },
       "career": [
+        {
+          "season": 2027,
+          "series": "FIA Formula 3 Championship",
+          "seriesId": "f3",
+          "team": "Prema Racing",
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Formula Regional Middle East Trophy",
@@ -75,7 +82,8 @@
           "series": "Macau Grand Prix",
           "seriesId": "macau-gp",
           "team": "Prema Racing",
-          "races": 0,
+          "pos": 5,
+          "races": 1,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -199,7 +207,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T19:30:44Z"
     },
     {
       "id": "arthur-rougier",

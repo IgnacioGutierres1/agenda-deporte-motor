@@ -9,7 +9,7 @@
         "lang": "es",
         "url": "https://es.wikipedia.org/wiki/Roman_Bilinski"
       },
-      "birthPlace": "Lechlade, Reino Unido",
+      "birthPlace": "Lechlade-on-Thames, Reino Unido",
       "nationality": "Reino Unido",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Screenshot_MocMarzen_Roman_Bilinski_video_2025.jpg/500px-Screenshot_MocMarzen_Roman_Bilinski_video_2025.jpg",
@@ -21,15 +21,40 @@
       },
       "career": [
         {
+          "season": 2027,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "Hitech",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
           "season": 2026,
           "series": "FIA Formula 2 Championship",
           "seriesId": "f2",
           "team": "DAMS Lucas Oil",
-          "pos": 17,
-          "points": 11,
-          "races": 8,
+          "pos": 16,
+          "points": 36,
+          "races": 24,
           "wins": 0,
           "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "Hitech",
+          "pos": 16,
+          "points": 36,
+          "races": 4,
+          "wins": 0,
+          "podiums": 0,
           "poles": 0,
           "source": "wikipedia"
         },
@@ -162,7 +187,7 @@
           "series": "Formula Regional Oceania Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T19:30:44Z"
     },
     {
       "id": "cottingham-james",

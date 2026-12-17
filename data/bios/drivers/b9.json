@@ -1798,7 +1798,7 @@
       "id": "cian-shields",
       "wikidata": "Q123382916",
       "summary": {
-        "text": "Cian Shields ( KEE-ən; born 7 March 2005) is a British racing driver who competes in the FIA Formula 2 Championship for AIX Racing, and in the Asian Le Mans Series for Inter Europol Competition. He was the 2023 Euroformula Open Championship runner-up and contested the 2024 FIA Formula 3 Championship with Hitech before his promotion to F2. Born and raised in Glasgow, Scotland, Shields is of Irish descent.",
+        "text": "Cian Shields ( KEE-ən; born 7 March 2005) is a British racing driver who competes in the Asian Le Mans Series for Inter Europol Competition. He is set to compete in the European Le Mans Series in 2027. Shields competed in the FIA Formula 2 Championship for AIX Racing from 2024 to 2026.\n\nShields was the 2023 Euroformula Open Championship runner-up and contested the 2024 FIA Formula 3 Championship with Hitech before his promotion to F2 with AIX Racing. Born and raised in Glasgow, Scotland, Shields is of Irish descent.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Cian_Shields"
       },
@@ -1815,13 +1815,11 @@
       },
       "career": [
         {
-          "season": 2026,
-          "series": "FIA Formula 2 Championship",
-          "seriesId": "f2",
-          "team": "AIX Racing",
-          "pos": 19,
-          "points": 10,
-          "races": 8,
+          "season": 2027,
+          "series": "European Le Mans Series – LMP2",
+          "seriesId": "elms",
+          "team": "Inter Europol Competition",
+          "races": 0,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -1829,13 +1827,27 @@
         },
         {
           "season": 2026,
-          "series": "Asian Le Mans Series",
-          "seriesId": "alms",
-          "team": "Inter Europol Competition",
-          "points": 0,
-          "races": 0,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "AIX Racing",
+          "pos": 22,
+          "points": 10,
+          "races": 25,
           "wins": 0,
           "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Asian Le Mans Series – LMP2",
+          "seriesId": "alms",
+          "team": "Inter Europol Competition",
+          "pos": 6,
+          "points": 15,
+          "races": 2,
+          "wins": 0,
+          "podiums": 1,
           "poles": 0,
           "source": "wikipedia"
         },
@@ -1927,7 +1939,7 @@
           "url": "https://www.instagram.com/cianshieldsracing/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-17T19:30:44Z"
     }
   ]
 }
