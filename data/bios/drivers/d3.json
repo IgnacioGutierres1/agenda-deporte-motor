@@ -2299,6 +2299,7 @@
         "url": "https://en.wikipedia.org/wiki/Kanato_Le"
       },
       "birthDate": "2007-07-04",
+      "birthPlace": "Tokio, Japón",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/FRECA_2025_-_Misano_-_Kanato_Le_%283%29.jpg/500px-FRECA_2025_-_Misano_-_Kanato_Le_%283%29.jpg",
         "width": 480,
@@ -2318,6 +2319,12 @@
           "wins": 0,
           "podiums": 0,
           "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2027,
+          "series": "Formula Regional Oceania Trophy",
+          "team": "Hitech",
           "source": "wikipedia"
         },
         {
@@ -2499,7 +2506,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T00:12:28Z"
     }
   ]
 }

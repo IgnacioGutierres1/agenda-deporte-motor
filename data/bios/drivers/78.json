@@ -1083,11 +1083,13 @@
       "id": "nael-theophile",
       "wikidata": "Q123404906",
       "summary": {
-        "text": "Théophile Guy Yannick Naël (Saint-Étienne, Francia; 22 de junio de 2007) es un piloto de automovilismo francés. En 2023 se coronó campeón del Campeonato de España de F4 con Saintéloc Racing, equipo con el que disputó la Fórmula Regional Europea y de Medio Oriente en 2024. También fue vencedor del Gran Premio de Macao de 2025. Desde 2025 compite en el Campeonato de Fórmula 3 de la FIA y, a partir de 2026, lo hace con la escudería Campos Racing.",
+        "text": "Théophile Guy Yannick Naël (Saint-Étienne, Francia; 22 de junio de 2007) es un piloto de automovilismo francés. En 2023 se coronó campeón del Campeonato de España de F4 con Saintéloc Racing, equipo con el que disputó la Fórmula Regional Europea y de Medio Oriente en 2024. En 2025 y 2026 compitió en el Campeonato de Fórmula 3 de la FIA, este último año con la escudería Campos Racing. En 2027 ingresó en el Equipo Júnior de Red Bull y competirá en el Campeonato de Fórmula 2 de la FIA con el equipo español.",
         "lang": "es",
         "url": "https://es.wikipedia.org/wiki/Th%C3%A9ophile_Na%C3%ABl"
       },
       "birthDate": "2007-06-22",
+      "birthPlace": "Saint-Étienne, Francia",
+      "nationality": "Francia",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/FREC_2024_Spielberg_Nr._44_Na%C3%ABl.jpg/500px-FREC_2024_Spielberg_Nr._44_Na%C3%ABl.jpg",
         "width": 480,
@@ -1097,6 +1099,18 @@
         "page": "https://commons.wikimedia.org/wiki/File:FREC_2024_Spielberg_Nr._44_Na%C3%ABl.jpg"
       },
       "career": [
+        {
+          "season": 2027,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "Campos Racing",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "FIA Formula 3 Championship",
@@ -1226,7 +1240,7 @@
           "series": "F4 Spanish Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T00:12:28Z"
     }
   ]
 }

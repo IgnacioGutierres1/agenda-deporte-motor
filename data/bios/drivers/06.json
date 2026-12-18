@@ -10,6 +10,7 @@
         "url": "https://en.wikipedia.org/wiki/Salim_Hanna"
       },
       "birthDate": "2009-11-20",
+      "birthPlace": "Barranquilla, Colombia",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Italian_F4_2025_-_Misano_2_-_Salim_Hanna_%282%29.jpg/500px-Italian_F4_2025_-_Misano_2_-_Salim_Hanna_%282%29.jpg",
         "width": 480,
@@ -73,6 +74,10 @@
           "series": "Macau Grand Prix",
           "seriesId": "macau-gp",
           "team": "Prema Racing",
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -136,7 +141,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T00:12:28Z"
     },
     {
       "id": "myatt-snider",

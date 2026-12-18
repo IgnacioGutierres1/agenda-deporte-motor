@@ -316,25 +316,26 @@
           "season": 2026,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
+          "team": "Hendrick Motorsports",
           "pos": 1,
           "points": 2501,
           "races": 36,
           "wins": 3,
-          "podiums": 9,
-          "poles": 2,
-          "source": "app"
+          "poles": 0,
+          "champion": true,
+          "source": "wikipedia"
         },
         {
           "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
+          "series": "NASCAR O'Reilly Auto Parts Series",
           "seriesId": "nascar-xfinity",
+          "team": "JR Motorsports",
           "pos": 69,
           "points": 0,
           "races": 5,
           "wins": 2,
-          "podiums": 3,
           "poles": 1,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -860,6 +861,11 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup"
+        },
+        {
           "season": 2025,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup"
@@ -884,7 +890,7 @@
           "url": "https://x.com/KyleLarsonRacin"
         }
       ],
-      "updatedAt": "2026-11-14T08:43:57Z"
+      "updatedAt": "2026-12-18T00:12:28Z"
     }
   ]
 }
