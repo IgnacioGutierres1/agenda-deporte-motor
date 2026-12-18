@@ -328,6 +328,7 @@
         "url": "https://en.wikipedia.org/wiki/Ben_Green_(racing_driver)"
       },
       "birthDate": "1998-02-02",
+      "birthPlace": "Waltham Abbey, Reino Unido",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/GT_World_Challenge_Europe_2024_N%C3%BCrburg_Nr._36_Creswick%2C_Green%2C_Jansen_%281%29.jpg/500px-GT_World_Challenge_Europe_2024_N%C3%BCrburg_Nr._36_Creswick%2C_Green%2C_Jansen_%281%29.jpg",
         "width": 480,
@@ -337,6 +338,13 @@
         "page": "https://commons.wikimedia.org/wiki/File:GT_World_Challenge_Europe_2024_N%C3%BCrburg_Nr._36_Creswick,_Green,_Jansen_(1).jpg"
       },
       "career": [
+        {
+          "season": 2027,
+          "series": "IMSA SportsCar Championship - GTD",
+          "seriesId": "imsa",
+          "team": "Inception Racing",
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "IMSA SportsCar Championship - GTD",
@@ -641,7 +649,7 @@
           "team": "Century Motorsport",
           "pos": 17,
           "points": 35.5,
-          "races": 8,
+          "races": 9,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -756,7 +764,7 @@
           "series": "DTM Trophy"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T17:23:24Z"
     },
     {
       "id": "boschele-gavan",
