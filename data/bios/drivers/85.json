@@ -188,7 +188,7 @@
       "id": "field-jon",
       "wikidata": "Q110430870",
       "summary": {
-        "text": "Jonathan Bricker Field (born September 18, 1955) is an American racing driver and team owner who last competed in the LMP2 class of the IMSA SportsCar Championship for Intersport Racing, a team he founded in 1998. Field was American Le Mans Series champion in LMP675 in 2002, won the 12 Hours of Sebring twice in class, and raced in LMP1 until 2009. He returned to IMSA competition in 2025, at the age of 69.",
+        "text": "Jonathan Bricker Field (born September 18, 1955) is an American racing driver and team owner who competes in the LMP2 class of the IMSA SportsCar Championship for Intersport Racing, a team he founded in 1998. Field was American Le Mans Series champion in LMP675 in 2002, won the 12 Hours of Sebring twice in class, and raced in LMP1 until 2009. He returned to IMSA competition in 2025, at the age of 69.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Jon_Field"
       },
@@ -196,6 +196,18 @@
       "birthPlace": "Dublin, Estados Unidos",
       "nationality": "Estados Unidos",
       "career": [
+        {
+          "season": 2027,
+          "series": "IMSA SportsCar Championship – LMP2",
+          "seriesId": "imsa",
+          "team": "Intersport Racing",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "IMSA SportsCar Championship – LMP2",
@@ -691,7 +703,7 @@
           "series": "American Le Mans Series – LMP675"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T21:36:08Z"
     },
     {
       "id": "jim-pla",

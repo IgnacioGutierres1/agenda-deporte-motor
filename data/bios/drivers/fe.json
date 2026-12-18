@@ -419,17 +419,6 @@
       },
       "career": [
         {
-          "season": 2027,
-          "series": "Formula E",
-          "team": "Lola Formula E Team",
-          "points": 0,
-          "races": 0,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
           "season": 2026,
           "series": "Indy NXT",
           "seriesId": "indy-nxt",
@@ -450,6 +439,17 @@
           "pos": 41,
           "points": 222,
           "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Formula E",
+          "team": "Lola Formula E Team",
+          "points": 0,
+          "races": 0,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -675,7 +675,7 @@
           "url": "https://x.com/enzofitti"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T21:36:08Z"
     }
   ]
 }

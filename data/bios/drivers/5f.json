@@ -1199,13 +1199,21 @@
       "id": "danny-formal",
       "wikidata": "Q116786332",
       "summary": {
-        "text": "Daniel Formal (born 24 December 1995) is a Costa Rican racing driver who last competed for Wayne Taylor Racing in IMSA SportsCar Championship and Lamborghini Super Trofeo North America.",
+        "text": "Daniel Formal (born 24 December 1995) is a Costa Rican racing driver who competes for Wayne Taylor Racing in the IMSA SportsCar Championship.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Danny_Formal"
       },
       "birthDate": "1995-12-04",
+      "birthPlace": "San José, Costa Rica",
       "nationality": "Costa Rica",
       "career": [
+        {
+          "season": 2027,
+          "series": "IMSA SportsCar Championship – GTD",
+          "seriesId": "imsa",
+          "team": "Wayne Taylor Racing",
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "IMSA SportsCar Championship – GTD",
@@ -1489,7 +1497,7 @@
           "series": "Costa Rica Touring Car Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T21:36:08Z"
     },
     {
       "id": "kano-masaki",

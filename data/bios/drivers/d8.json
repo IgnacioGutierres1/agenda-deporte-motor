@@ -23,6 +23,14 @@
       "career": [
         {
           "season": 2026,
+          "series": "Repco Supercars Championship",
+          "seriesId": "supercars",
+          "team": "Walkinshaw TWG Racing",
+          "pos": 4,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "IMSA WeatherTech SportsCar Championship (GTD Pro)",
           "seriesId": "imsa",
           "team": "75 Express",
@@ -30,19 +38,6 @@
           "points": 584,
           "races": 2,
           "wins": 0,
-          "source": "app"
-        },
-        {
-          "season": 2026,
-          "series": "Repco Supercars Championship",
-          "seriesId": "supercars",
-          "team": "Mobil1 Optus Racing",
-          "pos": 8,
-          "points": 1413,
-          "races": 36,
-          "wins": 1,
-          "podiums": 5,
-          "poles": 0,
           "source": "app"
         },
         {
@@ -327,7 +322,7 @@
           "series": "Australian Formula Ford Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T21:36:08Z"
     },
     {
       "id": "holdsworth-lee",
