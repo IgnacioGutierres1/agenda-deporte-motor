@@ -222,10 +222,23 @@
       "career": [
         {
           "season": 2026,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Front Row Motorsports",
+          "pos": 3,
+          "points": 2340,
+          "races": 25,
+          "wins": 3,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
           "team": "Front Row Motorsports",
           "points": 0,
+          "races": 0,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
@@ -234,19 +247,9 @@
           "seriesId": "nascar-xfinity",
           "team": "Hettinger Racing",
           "points": 0,
+          "races": 2,
+          "wins": 0,
           "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "NASCAR Craftsman Truck Series",
-          "seriesId": "nascar-truck",
-          "pos": 3,
-          "points": 2340,
-          "races": 25,
-          "wins": 3,
-          "podiums": 6,
-          "poles": 0,
-          "source": "app"
         },
         {
           "season": 2025,
@@ -511,7 +514,7 @@
           "url": "https://chandlersmithracing.com/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T09:09:20Z"
     },
     {
       "id": "engel-maro",

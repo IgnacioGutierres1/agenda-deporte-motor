@@ -1003,13 +1003,12 @@
           "season": 2026,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
+          "team": "23XI Racing",
           "pos": 11,
           "points": 2293,
           "races": 36,
           "wins": 0,
-          "podiums": 3,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -1035,6 +1034,16 @@
         },
         {
           "season": 2023,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Tricon Garage",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
           "team": "23XI Racing",
@@ -1045,10 +1054,10 @@
           "source": "wikipedia"
         },
         {
-          "season": 2023,
-          "series": "NASCAR Craftsman Truck Series",
-          "seriesId": "nascar-truck",
-          "team": "Tricon Garage",
+          "season": 2022,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Joe Gibbs Racing",
           "points": 0,
           "races": 2,
           "wins": 0,
@@ -1066,12 +1075,22 @@
           "source": "wikipedia"
         },
         {
-          "season": 2022,
+          "season": 2021,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Spencer Davis Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
           "series": "NASCAR Xfinity Series",
           "seriesId": "nascar-xfinity",
-          "team": "Joe Gibbs Racing",
+          "team": "Hattori Racing Enterprises",
           "points": 0,
-          "races": 2,
+          "races": 1,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -1087,43 +1106,12 @@
           "source": "wikipedia"
         },
         {
-          "season": 2021,
-          "series": "NASCAR Xfinity Series",
-          "seriesId": "nascar-xfinity",
-          "team": "Hattori Racing Enterprises",
-          "points": 0,
-          "races": 1,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2021,
-          "series": "NASCAR Camping World Truck Series",
-          "seriesId": "nascar-truck",
-          "team": "Spencer Davis Motorsports",
-          "points": 0,
-          "races": 1,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
           "season": 2020,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
           "team": "Richard Petty Motorsports",
           "pos": 22,
           "points": 597,
-          "races": 36,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2019,
-          "series": "NASCAR Cup Series",
-          "seriesId": "nascar-cup",
-          "team": "Richard Petty Motorsports",
-          "pos": 28,
-          "points": 437,
           "races": 36,
           "wins": 0,
           "source": "wikipedia"
@@ -1139,13 +1127,23 @@
           "source": "wikipedia"
         },
         {
-          "season": 2018,
+          "season": 2019,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
           "team": "Richard Petty Motorsports",
           "pos": 28,
-          "points": 471,
+          "points": 437,
           "races": 36,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "Jefferson Pitts Racing",
+          "pos": 42,
+          "points": 38,
+          "races": 1,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -1161,22 +1159,23 @@
         },
         {
           "season": 2018,
-          "series": "NASCAR K&N Pro Series East",
-          "team": "Jefferson Pitts Racing",
-          "pos": 42,
-          "points": 38,
-          "races": 1,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Richard Petty Motorsports",
+          "pos": 28,
+          "points": 471,
+          "races": 36,
           "wins": 0,
           "source": "wikipedia"
         },
         {
           "season": 2017,
-          "series": "NASCAR Cup Series",
-          "seriesId": "nascar-cup",
-          "team": "Richard Petty Motorsports",
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "MDM Motorsports",
           "points": 0,
-          "races": 4,
-          "wins": 0,
+          "races": 1,
+          "wins": 1,
           "source": "wikipedia"
         },
         {
@@ -1203,12 +1202,12 @@
         },
         {
           "season": 2017,
-          "series": "NASCAR Camping World Truck Series",
-          "seriesId": "nascar-truck",
-          "team": "MDM Motorsports",
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Richard Petty Motorsports",
           "points": 0,
-          "races": 1,
-          "wins": 1,
+          "races": 4,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
@@ -1235,6 +1234,17 @@
         },
         {
           "season": 2014,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Kyle Busch Motorsports",
+          "pos": 3,
+          "points": 799,
+          "races": 22,
+          "wins": 4,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
           "series": "NASCAR Nationwide Series",
           "seriesId": "nascar-xfinity",
           "team": "Joe Gibbs Racing",
@@ -1244,14 +1254,13 @@
           "source": "wikipedia"
         },
         {
-          "season": 2014,
-          "series": "NASCAR Camping World Truck Series",
-          "seriesId": "nascar-truck",
-          "team": "Kyle Busch Motorsports",
-          "pos": 3,
-          "points": 799,
-          "races": 22,
-          "wins": 4,
+          "season": 2013,
+          "series": "ARCA Racing Series",
+          "team": "Venturini Motorsports",
+          "pos": 137,
+          "points": 55,
+          "races": 1,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
@@ -1266,13 +1275,13 @@
           "source": "wikipedia"
         },
         {
-          "season": 2013,
-          "series": "ARCA Racing Series",
-          "team": "Venturini Motorsports",
-          "pos": 137,
-          "points": 55,
-          "races": 1,
-          "wins": 0,
+          "season": 2012,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "Joe Gibbs Racing",
+          "pos": 7,
+          "points": 470,
+          "races": 14,
+          "wins": 1,
           "source": "wikipedia"
         },
         {
@@ -1284,16 +1293,6 @@
           "points": 139,
           "races": 4,
           "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2012,
-          "series": "NASCAR K&N Pro Series East",
-          "team": "Joe Gibbs Racing",
-          "pos": 7,
-          "points": 470,
-          "races": 14,
-          "wins": 1,
           "source": "wikipedia"
         },
         {
@@ -1335,7 +1334,7 @@
           "url": "https://www.facebook.com/BubbaWallace"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T09:09:20Z"
     },
     {
       "id": "dario-franchitti",

@@ -298,36 +298,22 @@
       "career": [
         {
           "season": 2026,
-          "series": "NASCAR Cup Series",
-          "seriesId": "nascar-cup",
-          "pos": 47,
-          "points": 0,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
-        },
-        {
-          "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
+          "team": "Kaulig Racing",
           "pos": 15,
           "points": 496,
           "races": 25,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
-          "season": 2025,
+          "season": 2026,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
           "team": "Spire Motorsports",
-          "pos": 31,
-          "points": 559,
-          "races": 36,
+          "points": 0,
+          "races": 1,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -348,6 +334,17 @@
           "team": "Kaulig Racing",
           "points": 0,
           "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Spire Motorsports",
+          "pos": 31,
+          "points": 559,
+          "races": 36,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -375,6 +372,16 @@
         },
         {
           "season": 2023,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Kaulig Racing",
+          "points": 0,
+          "races": 5,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
           "team": "Kaulig Racing",
@@ -385,12 +392,12 @@
           "source": "wikipedia"
         },
         {
-          "season": 2023,
+          "season": 2022,
           "series": "NASCAR Xfinity Series",
           "seriesId": "nascar-xfinity",
           "team": "Kaulig Racing",
           "points": 0,
-          "races": 5,
+          "races": 1,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -406,13 +413,14 @@
           "source": "wikipedia"
         },
         {
-          "season": 2022,
+          "season": 2021,
           "series": "NASCAR Xfinity Series",
           "seriesId": "nascar-xfinity",
           "team": "Kaulig Racing",
-          "points": 0,
-          "races": 1,
-          "wins": 0,
+          "pos": 6,
+          "points": 2244,
+          "races": 32,
+          "wins": 1,
           "source": "wikipedia"
         },
         {
@@ -436,31 +444,10 @@
           "source": "wikipedia"
         },
         {
-          "season": 2021,
-          "series": "NASCAR Xfinity Series",
-          "seriesId": "nascar-xfinity",
-          "team": "Kaulig Racing",
-          "pos": 6,
-          "points": 2244,
-          "races": 32,
-          "wins": 1,
-          "source": "wikipedia"
-        },
-        {
           "season": 2020,
-          "series": "NASCAR Cup Series",
-          "seriesId": "nascar-cup",
-          "team": "Kaulig Racing",
-          "points": 0,
-          "races": 1,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2020,
-          "series": "NASCAR Cup Series",
-          "seriesId": "nascar-cup",
-          "team": "Spire Motorsports",
+          "series": "NASCAR Gander RV & Outdoors Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "GMS Racing",
           "points": 0,
           "races": 1,
           "wins": 0,
@@ -479,22 +466,22 @@
         },
         {
           "season": 2020,
-          "series": "NASCAR Gander RV & Outdoors Truck Series",
-          "seriesId": "nascar-truck",
-          "team": "GMS Racing",
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Kaulig Racing",
           "points": 0,
           "races": 1,
           "wins": 0,
           "source": "wikipedia"
         },
         {
-          "season": 2019,
+          "season": 2020,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
           "team": "Spire Motorsports",
           "points": 0,
-          "races": 3,
-          "wins": 1,
+          "races": 1,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
@@ -509,13 +496,13 @@
           "source": "wikipedia"
         },
         {
-          "season": 2018,
-          "series": "NASCAR Xfinity Series",
-          "seriesId": "nascar-xfinity",
-          "team": "GMS Racing",
+          "season": 2019,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Spire Motorsports",
           "points": 0,
           "races": 3,
-          "wins": 0,
+          "wins": 1,
           "source": "wikipedia"
         },
         {
@@ -530,13 +517,12 @@
           "source": "wikipedia"
         },
         {
-          "season": 2017,
-          "series": "NASCAR Camping World Truck Series",
-          "seriesId": "nascar-truck",
+          "season": 2018,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
           "team": "GMS Racing",
-          "pos": 12,
-          "points": 600,
-          "races": 21,
+          "points": 0,
+          "races": 3,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -561,13 +547,13 @@
           "source": "wikipedia"
         },
         {
-          "season": 2016,
+          "season": 2017,
           "series": "NASCAR Camping World Truck Series",
           "seriesId": "nascar-truck",
-          "team": "Braun Motorsports",
-          "pos": 47,
-          "points": 23,
-          "races": 3,
+          "team": "GMS Racing",
+          "pos": 12,
+          "points": 600,
+          "races": 21,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -603,23 +589,23 @@
           "source": "wikipedia"
         },
         {
-          "season": 2015,
+          "season": 2016,
           "series": "NASCAR Camping World Truck Series",
           "seriesId": "nascar-truck",
           "team": "Braun Motorsports",
-          "pos": 43,
-          "points": 79,
+          "pos": 47,
+          "points": 23,
           "races": 3,
           "wins": 0,
           "source": "wikipedia"
         },
         {
           "season": 2015,
-          "series": "NASCAR K&N Pro Series East",
-          "team": "HScott Motorsports with Justin Marks",
-          "pos": 6,
-          "points": 491,
-          "races": 14,
+          "series": "CARS Super Late Model Tour",
+          "team": "Nathan Dennis",
+          "pos": 64,
+          "points": 9,
+          "races": 1,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -635,6 +621,16 @@
         },
         {
           "season": 2015,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "HScott Motorsports with Justin Marks",
+          "pos": 6,
+          "points": 491,
+          "races": 14,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
           "series": "ARCA Racing Series",
           "team": "HScott Motorsports",
           "pos": 43,
@@ -644,11 +640,12 @@
           "source": "wikipedia"
         },
         {
-          "season": 2014,
-          "series": "NASCAR K&N Pro Series East",
-          "team": "Braun Racing",
-          "pos": 33,
-          "points": 82,
+          "season": 2015,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Braun Motorsports",
+          "pos": 43,
+          "points": 79,
           "races": 3,
           "wins": 0,
           "source": "wikipedia"
@@ -660,6 +657,16 @@
           "pos": 81,
           "points": 18,
           "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "Braun Racing",
+          "pos": 33,
+          "points": 82,
+          "races": 3,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -698,7 +705,7 @@
           "url": "https://www.facebook.com/JustinHaleyRace"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T09:09:20Z"
     },
     {
       "id": "stuart-white",

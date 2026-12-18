@@ -47,25 +47,24 @@
       "birthPlace": "Charlotte, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Ty_Gibbs_Clash_2023.jpg/500px-Ty_Gibbs_Clash_2023.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ty_Gibbs_Las_Vegas_Fall_2026.jpg/500px-Ty_Gibbs_Las_Vegas_Fall_2026.jpg",
         "width": 480,
-        "height": 592,
+        "height": 632,
         "credit": "TaurusEmerald",
         "license": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Ty_Gibbs_Clash_2023.jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:Ty_Gibbs_Las_Vegas_Fall_2026.jpg"
       },
       "career": [
         {
           "season": 2026,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
+          "team": "Joe Gibbs Racing",
           "pos": 9,
           "points": 2335,
           "races": 36,
           "wins": 2,
-          "podiums": 6,
-          "poles": 1,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -132,16 +131,6 @@
         },
         {
           "season": 2022,
-          "series": "NASCAR Cup Series",
-          "seriesId": "nascar-cup",
-          "team": "23XI Racing",
-          "points": 0,
-          "races": 15,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2022,
           "series": "NASCAR Xfinity Series",
           "seriesId": "nascar-xfinity",
           "team": "Joe Gibbs Racing",
@@ -150,6 +139,16 @@
           "races": 33,
           "wins": 7,
           "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "23XI Racing",
+          "points": 0,
+          "races": 15,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
@@ -257,6 +256,7 @@
         {
           "season": 2019,
           "series": "CARS Late Model Stock Tour",
+          "team": "Nelson Motorsports",
           "pos": 56,
           "points": 13,
           "races": 2,
@@ -266,6 +266,7 @@
         {
           "season": 2018,
           "series": "CARS Late Model Stock Tour",
+          "team": "Greg Marlowe",
           "pos": 8,
           "points": 258,
           "races": 12,
@@ -275,6 +276,7 @@
         {
           "season": 2017,
           "series": "CARS Late Model Stock Tour",
+          "team": "Greg Marlowe",
           "pos": 14,
           "points": 170,
           "races": 8,
@@ -293,7 +295,7 @@
           "series": "ARCA Menards Series"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T09:09:20Z"
     },
     {
       "id": "motojima-yuya",

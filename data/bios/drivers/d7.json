@@ -408,19 +408,20 @@
           "seriesId": "nascar-xfinity",
           "team": "JR Motorsports",
           "points": 0,
+          "races": 3,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
+          "team": "Hendrick Motorsports",
           "pos": 8,
           "points": 2344,
           "races": 36,
           "wins": 1,
-          "podiums": 5,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -724,7 +725,7 @@
           "series": "NASCAR K&N Pro Series East"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T09:09:20Z"
     },
     {
       "id": "felix-hirsiger",

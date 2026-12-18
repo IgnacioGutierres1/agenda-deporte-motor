@@ -295,27 +295,687 @@
       "career": [
         {
           "season": 2026,
-          "series": "NASCAR Cup Series",
-          "seriesId": "nascar-cup",
-          "pos": 55,
-          "points": 0,
-          "races": 2,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Hill Motorsports",
+          "pos": 28,
+          "points": 165,
+          "races": 13,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
+          "team": "Team Reaume",
           "pos": 28,
           "points": 165,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Garage 66",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ARCA Menards Series East",
+          "team": "Hill Motorsports",
+          "pos": 18,
+          "points": 124,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ARCA Menards Series",
+          "team": "Hill Motorsports",
+          "pos": 71,
+          "points": 63,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Hill Motorsports",
+          "pos": 29,
+          "points": 160,
+          "races": 8,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Garage 66",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Hill Motorsports",
+          "pos": 21,
+          "points": 349,
+          "races": 22,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Hill Motorsports",
+          "pos": 25,
+          "points": 222,
           "races": 14,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 5,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Hill Motorsports",
+          "pos": 20,
+          "points": 368,
+          "races": 23,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "RSS Racing",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 9,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Hill Motorsports",
+          "pos": 27,
+          "points": 151,
+          "races": 10,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 14,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 13,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2020,
+          "series": "NASCAR Gander RV & Outdoors Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Hill Motorsports",
+          "pos": 26,
+          "points": 189,
+          "races": 10,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2020,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 29,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2020,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 36,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "NASCAR Gander Outdoors Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Copp Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "NASCAR Gander Outdoors Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Hill Motorsports",
+          "points": 0,
+          "races": 5,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "NASCAR Gander Outdoors Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "NEMCO Motorsports",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "MBM Motorsports",
+          "pos": 27,
+          "points": 242,
+          "races": 25,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "Monster Energy NASCAR Cup Series",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 6,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "Monster Energy NASCAR Cup Series",
+          "team": "Spire Motorsports",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Beaver Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "NEMCO Motorsports",
+          "points": 0,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Copp Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "MBM Motorsports",
+          "pos": 36,
+          "points": 119,
+          "races": 28,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "Monster Energy NASCAR Cup Series",
+          "team": "Rick Ware Racing",
+          "points": 0,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "Monster Energy NASCAR Cup Series",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 18,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "MBM Motorsports",
+          "pos": 32,
+          "points": 158,
+          "races": 29,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "Monster Energy NASCAR Cup Series",
+          "team": "Rick Ware Racing",
+          "points": 0,
+          "races": 9,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "Monster Energy NASCAR Cup Series",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 6,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Premium Motorsports",
+          "pos": 34,
+          "points": 65,
+          "races": 6,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Team Kapusta Racing",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 16,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "B. J. McLeod Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Derrike Cope Racing",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Premium Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Premium Motorsports",
+          "pos": 23,
+          "points": 297,
+          "races": 12,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "MBM Motorsports",
+          "points": 0,
+          "races": 7,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "JGL Racing",
+          "points": 0,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Rick Ware Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Team Kapusta Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Premium Motorsports",
+          "points": 0,
+          "races": 12,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Rick Ware Racing",
+          "points": 0,
+          "races": 6,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "SS-Green Light Racing",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Circle Sport",
+          "pos": 44,
+          "points": 62,
+          "races": 6,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Identity Ventures Racing",
+          "pos": 44,
+          "points": 62,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Go Fas Racing",
+          "pos": 44,
+          "points": 62,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Team Xtreme Racing",
+          "pos": 44,
+          "points": 62,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2013,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Rick Ware Racing",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2013,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Rick Ware Racing",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2013,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "FAS Lane Racing",
+          "pos": 38,
+          "points": 190,
+          "races": 19,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Canadian Tire Series",
+          "team": "White Motorsports",
+          "pos": 44,
+          "points": 37,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Rick Ware Racing",
+          "pos": 19,
+          "points": 452,
+          "races": 28,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Rick Ware Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "NEMCO Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "FAS Lane Racing",
+          "points": 0,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2011,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Rick Ware Racing",
+          "pos": 17,
+          "points": 655,
+          "races": 33,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2010,
+          "series": "NASCAR K&N Pro Series West",
+          "team": "Rick Ware Racing",
+          "pos": 46,
+          "points": 219,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2010,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "Rick Ware Racing",
+          "pos": 49,
+          "points": 134,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2010,
+          "series": "ARCA Racing Series",
+          "team": "Rick Ware Racing",
+          "pos": 26,
+          "points": 1055,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2010,
+          "series": "ARCA Racing Series",
+          "team": "Mark Gibson Racing",
+          "pos": 26,
+          "points": 1055,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
         }
       ],
       "links": [
@@ -324,7 +984,7 @@
           "url": "http://www.timmyhill.com/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T09:09:20Z"
     }
   ]
 }

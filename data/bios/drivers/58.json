@@ -23,49 +23,63 @@
       "career": [
         {
           "season": 2026,
-          "series": "NASCAR Cup Series",
-          "seriesId": "nascar-cup",
-          "pos": 2,
-          "points": 2452,
-          "races": 36,
-          "wins": 1,
-          "podiums": 10,
-          "poles": 1,
-          "source": "app"
-        },
-        {
-          "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
-          "seriesId": "nascar-xfinity",
-          "pos": 75,
-          "points": 0,
+          "series": "ASA STARS National Tour",
+          "team": "Wilson Motorsports",
+          "pos": 37,
+          "points": 87,
           "races": 1,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "source": "app"
+          "wins": 1,
+          "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
-          "pos": 95,
+          "team": "Halmar Friesen Racing",
           "points": 0,
           "races": 6,
           "wins": 1,
-          "podiums": 1,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
-          "season": 2025,
+          "season": 2026,
+          "series": "NASCAR O'Reilly Auto Parts Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Joe Gibbs Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
           "team": "Joe Gibbs Racing",
-          "pos": 5,
-          "points": 2403,
+          "pos": 2,
+          "points": 2452,
           "races": 36,
-          "wins": 4,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ASA STARS National Tour",
+          "team": "Wilson Motorsports",
+          "pos": 48,
+          "points": 51,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Halmar Friesen Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
@@ -90,23 +104,23 @@
         },
         {
           "season": 2025,
-          "series": "NASCAR Craftsman Truck Series",
-          "seriesId": "nascar-truck",
-          "team": "Halmar Friesen Racing",
-          "points": 0,
-          "races": 1,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2024,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
           "team": "Joe Gibbs Racing",
           "pos": 5,
-          "points": 2412,
+          "points": 2403,
           "races": 36,
-          "wins": 3,
+          "wins": 4,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Tricon Garage",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
@@ -121,11 +135,22 @@
         },
         {
           "season": 2024,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Joe Gibbs Racing",
+          "pos": 5,
+          "points": 2412,
+          "races": 36,
+          "wins": 3,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
-          "team": "Tricon Garage",
+          "team": "Hattori Racing Enterprises",
           "points": 0,
-          "races": 1,
+          "races": 2,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -141,12 +166,12 @@
           "source": "wikipedia"
         },
         {
-          "season": 2023,
-          "series": "NASCAR Craftsman Truck Series",
-          "seriesId": "nascar-truck",
-          "team": "Hattori Racing Enterprises",
+          "season": 2022,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Joe Gibbs Racing",
           "points": 0,
-          "races": 2,
+          "races": 1,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -162,13 +187,13 @@
           "source": "wikipedia"
         },
         {
-          "season": 2022,
+          "season": 2021,
           "series": "NASCAR Xfinity Series",
           "seriesId": "nascar-xfinity",
           "team": "Joe Gibbs Racing",
           "points": 0,
-          "races": 1,
-          "wins": 0,
+          "races": 2,
+          "wins": 1,
           "source": "wikipedia"
         },
         {
@@ -179,16 +204,6 @@
           "pos": 12,
           "points": 2279,
           "races": 36,
-          "wins": 1,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2021,
-          "series": "NASCAR Xfinity Series",
-          "seriesId": "nascar-xfinity",
-          "team": "Joe Gibbs Racing",
-          "points": 0,
-          "races": 2,
           "wins": 1,
           "source": "wikipedia"
         },
@@ -216,6 +231,26 @@
         },
         {
           "season": 2018,
+          "series": "NASCAR K&N Pro Series West",
+          "team": "Bill McAnally Racing",
+          "pos": 40,
+          "points": 35,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Kyle Busch Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
           "series": "NASCAR Xfinity Series",
           "seriesId": "nascar-xfinity",
           "team": "Joe Gibbs Racing",
@@ -226,45 +261,13 @@
           "source": "wikipedia"
         },
         {
-          "season": 2018,
-          "series": "NASCAR Camping World Truck Series",
-          "seriesId": "nascar-truck",
+          "season": 2017,
+          "series": "CARS Super Late Model Tour",
           "team": "Kyle Busch Motorsports",
-          "points": 0,
+          "pos": 42,
+          "points": 21,
           "races": 1,
           "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2018,
-          "series": "NASCAR K&N Pro Series West",
-          "team": "Bill McAnally Racing",
-          "pos": 40,
-          "points": 35,
-          "races": 1,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2017,
-          "series": "NASCAR Xfinity Series",
-          "seriesId": "nascar-xfinity",
-          "team": "Joe Gibbs Racing",
-          "points": 0,
-          "races": 8,
-          "wins": 1,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2017,
-          "series": "NASCAR Camping World Truck Series",
-          "seriesId": "nascar-truck",
-          "team": "Kyle Busch Motorsports",
-          "pos": 1,
-          "points": 4035,
-          "races": 23,
-          "wins": 5,
-          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -288,13 +291,34 @@
           "source": "wikipedia"
         },
         {
-          "season": 2016,
+          "season": 2017,
           "series": "NASCAR Camping World Truck Series",
           "seriesId": "nascar-truck",
           "team": "Kyle Busch Motorsports",
-          "pos": 3,
-          "points": 4025,
+          "pos": 1,
+          "points": 4035,
           "races": 23,
+          "wins": 5,
+          "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Joe Gibbs Racing",
+          "points": 0,
+          "races": 8,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "CARS Super Late Model Tour",
+          "team": "Kyle Busch Motorsports",
+          "pos": 39,
+          "points": 35,
+          "races": 1,
           "wins": 1,
           "source": "wikipedia"
         },
@@ -309,14 +333,34 @@
           "source": "wikipedia"
         },
         {
-          "season": 2015,
+          "season": 2016,
           "series": "NASCAR Camping World Truck Series",
           "seriesId": "nascar-truck",
           "team": "Kyle Busch Motorsports",
-          "pos": 27,
-          "points": 231,
-          "races": 7,
+          "pos": 3,
+          "points": 4025,
+          "races": 23,
           "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "CARS Super Late Model Tour",
+          "team": "Kyle Busch Motorsports",
+          "pos": 12,
+          "points": 139,
+          "races": 4,
+          "wins": 3,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "CARS Late Model Stock Car Tour",
+          "team": "Kyle Busch Motorsports",
+          "pos": 59,
+          "points": 7,
+          "races": 1,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
@@ -328,6 +372,17 @@
           "races": 2,
           "wins": 0,
           "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Kyle Busch Motorsports",
+          "pos": 27,
+          "points": 231,
+          "races": 7,
+          "wins": 1,
+          "source": "wikipedia"
         }
       ],
       "titles": [
@@ -337,7 +392,7 @@
           "seriesId": "nascar-truck"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T09:09:20Z"
     },
     {
       "id": "charlie-wurz",

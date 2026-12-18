@@ -916,7 +916,7 @@
       "id": "dillon-ty",
       "wikidata": "Q5343057",
       "summary": {
-        "text": "Ty Reed Dillon (born February 27, 1992) is an American professional stock car racing driver. He competes full-time in the NASCAR Cup Series, driving the No. 10 Dodge for Kaulig Racing. He has also competed in what is now the NASCAR O'Reilly Auto Parts Series and the NASCAR Craftsman Truck Series, as well as the ARCA Menards Series, what are now the ARCA Menards Series East and West, and what is now known as the NASCAR Canada Series in the past.",
+        "text": "Ty Reed Dillon (born February 27, 1992) is an American professional stock car racing driver. He competes full-time in the NASCAR Cup Series, driving the No. 10 Dodge Charger SRT for Kaulig Racing. He has also competed in what is now the NASCAR O'Reilly Auto Parts Series and the NASCAR Craftsman Truck Series, as well as the ARCA Menards Series, what are now the ARCA Menards Series East and West, and what is now known as the NASCAR Canada Series in the past.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Ty_Dillon"
       },
@@ -924,12 +924,12 @@
       "birthPlace": "Lewisville, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Ty_Dillon_Driver_Introductions_Las_Vegas_2023.jpg/500px-Ty_Dillon_Driver_Introductions_Las_Vegas_2023.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ty_Dillon_Las_Vegas_Fall_2025.jpg/500px-Ty_Dillon_Las_Vegas_Fall_2025.jpg",
         "width": 480,
-        "height": 635,
+        "height": 653,
         "credit": "TaurusEmerald",
         "license": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Ty_Dillon_Driver_Introductions_Las_Vegas_2023.jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:Ty_Dillon_Las_Vegas_Fall_2025.jpg"
       },
       "career": [
         {
@@ -938,19 +938,20 @@
           "seriesId": "nascar-truck",
           "team": "Kaulig Racing",
           "points": 0,
+          "races": 2,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "NASCAR Cup Series",
           "seriesId": "nascar-cup",
+          "team": "Kaulig Racing",
           "pos": 34,
           "points": 395,
           "races": 36,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -1488,7 +1489,7 @@
           "url": "http://www.tydillonracing.com/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-18T09:09:20Z"
     },
     {
       "id": "hughes-jake",
