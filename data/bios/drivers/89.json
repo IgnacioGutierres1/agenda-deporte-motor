@@ -1042,7 +1042,7 @@
           "url": "http://www.christianengelhart.de/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     },
     {
       "id": "kazuhisa-urabe",
@@ -1053,7 +1053,22 @@
         "url": "https://en.wikipedia.org/wiki/Kazuhisa_Urabe"
       },
       "birthDate": "2005-04-25",
+      "birthPlace": "Shūnan, Japón",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Urabe_Kazuhisa_2026_FSW.jpg",
+        "width": 480,
+        "height": 622,
+        "credit": "Banhada",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Urabe_Kazuhisa_2026_FSW.jpg"
+      },
       "career": [
+        {
+          "season": 2027,
+          "series": "Eurocup-3",
+          "team": "Hitech",
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Super GT - GT300",
@@ -1271,7 +1286,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     },
     {
       "id": "marino-sato",
@@ -1561,6 +1576,13 @@
       "career": [
         {
           "season": 2026,
+          "series": "Ryco Supercars Enduro Cup",
+          "team": "Tickford Racing",
+          "pos": 15,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "Repco Supercars Championship",
           "seriesId": "supercars",
           "team": "Monster Castrol Racing",
@@ -1571,6 +1593,21 @@
           "podiums": 0,
           "poles": 0,
           "source": "app"
+        },
+        {
+          "season": 2025,
+          "series": "Ryco Supercars Enduro Cup",
+          "team": "Tickford Racing",
+          "pos": 3,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "Repco Supercars Championship",
+          "seriesId": "supercars",
+          "team": "Team 18",
+          "pos": 15,
+          "source": "wikipedia"
         },
         {
           "season": 2023,
@@ -1781,7 +1818,7 @@
           "series": "Konica V8 Supercar Series"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     },
     {
       "id": "roman-stanek",

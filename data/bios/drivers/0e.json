@@ -39,13 +39,23 @@
           "series": "Nürburgring Langstrecken-Serie - SP10",
           "seriesId": "nls",
           "team": "Toyo Tires with Ring Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 1,
+          "podiums": 1,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
-          "series": "Nürburgring Langstrecken-Serie - SP9",
+          "series": "Nürburgring Langstrecken-Serie - SP9 Pro-Am",
           "seriesId": "nls",
           "team": "Toyo Tires with Ring Racing",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -66,7 +76,7 @@
           "team": "KCMG",
           "pos": 22,
           "points": 2,
-          "races": 5,
+          "races": 7,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -90,6 +100,11 @@
           "series": "Nürburgring Langstrecken-Serie - SP8T",
           "seriesId": "nls",
           "team": "Toyota Gazoo Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -97,6 +112,11 @@
           "series": "Nürburgring Langstrecken-Serie - SP8T",
           "seriesId": "nls",
           "team": "Toyo Tires with Ring Racing",
+          "points": 0,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -104,6 +124,13 @@
           "series": "Super Taikyu - ST-TCR",
           "seriesId": "super-taikyu",
           "team": "Waimarama Racing",
+          "pos": 1,
+          "points": 122,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 1,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -111,6 +138,11 @@
           "series": "Super Taikyu - ST-USA-2",
           "seriesId": "super-taikyu",
           "team": "TechSport Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 1,
+          "podiums": 1,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -370,6 +402,11 @@
       ],
       "titles": [
         {
+          "season": 2025,
+          "series": "Super Taikyu - ST-TCR",
+          "seriesId": "super-taikyu"
+        },
+        {
           "season": 2024,
           "series": "Super Taikyu - ST-X",
           "seriesId": "super-taikyu"
@@ -389,7 +426,7 @@
           "url": "https://www.facebook.com/AlesiGiuliano"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     },
     {
       "id": "alonso-lopez",

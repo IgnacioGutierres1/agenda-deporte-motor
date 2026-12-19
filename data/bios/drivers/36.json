@@ -927,6 +927,7 @@
         "url": "https://en.wikipedia.org/wiki/Declan_Fraser"
       },
       "birthDate": "2000-09-10",
+      "birthPlace": "Castlemaine, Australia",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Declan_Fraser_2023_Sydney.jpg/500px-Declan_Fraser_2023_Sydney.jpg",
         "width": 480,
@@ -953,6 +954,17 @@
           "season": 2026,
           "series": "Mustang Cup Australia",
           "team": "RM Race Cars",
+          "races": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "TA2 NZ Championship",
+          "team": "Red Hot Couriers",
+          "races": 3,
+          "wins": 1,
+          "podiums": 2,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -1108,7 +1120,7 @@
           "series": "Super2 Series"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     },
     {
       "id": "giammarco-levorato",

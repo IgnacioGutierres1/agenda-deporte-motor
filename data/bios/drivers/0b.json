@@ -337,6 +337,18 @@
         },
         {
           "season": 2026,
+          "series": "FIA GT World Cup",
+          "team": "Team WRT",
+          "pos": 1,
+          "races": 1,
+          "wins": 1,
+          "podiums": 1,
+          "poles": 0,
+          "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "24H Series (Creventic)",
           "seriesId": "24h-series",
           "team": "Team WRT",
@@ -1307,6 +1319,10 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "FIA GT World Cup"
+        },
+        {
           "season": 2025,
           "series": "GT World Challenge Europe Sprint Cup",
           "seriesId": "gtwc-europe"
@@ -1339,7 +1355,7 @@
           "url": "https://www.facebook.com/KelvinvanderLindeOfficial"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     },
     {
       "id": "fabian-schiller",

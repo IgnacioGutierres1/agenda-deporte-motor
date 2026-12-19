@@ -296,6 +296,19 @@
       "career": [
         {
           "season": 2026,
+          "series": "Super Formula",
+          "seriesId": "super-formula",
+          "team": "PONOS Nakajima Racing",
+          "pos": 3,
+          "points": 79,
+          "races": 12,
+          "wins": 2,
+          "podiums": 4,
+          "poles": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "Super GT - GT500",
           "seriesId": "super-gt",
           "team": "Modulo Nakajima Racing",
@@ -312,20 +325,13 @@
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu",
           "team": "Techno First",
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Super Formula",
-          "seriesId": "super-formula",
-          "team": "Ponos Nakajima Racing",
           "pos": 3,
-          "points": 79,
-          "races": 12,
-          "wins": 2,
-          "podiums": 4,
-          "poles": 1,
-          "source": "app"
+          "points": 100.5,
+          "races": 3,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -358,6 +364,12 @@
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu",
           "team": "Team ZeroOne",
+          "pos": 2,
+          "points": 96,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -514,7 +526,7 @@
           "series": "Fórmula 3 Brasil - Academy Class"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     },
     {
       "id": "hanninen-juho",

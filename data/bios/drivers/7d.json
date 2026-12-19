@@ -1539,6 +1539,7 @@
         "url": "https://en.wikipedia.org/wiki/Rikuto_Kobayashi"
       },
       "birthDate": "2005-07-01",
+      "birthPlace": "Prefectura de Yamagata, Japón",
       "nationality": "Japón",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Rikuto_Kobayashi.jpg/500px-Rikuto_Kobayashi.jpg",
@@ -1549,6 +1550,19 @@
         "page": "https://commons.wikimedia.org/wiki/File:Rikuto_Kobayashi.jpg"
       },
       "career": [
+        {
+          "season": 2026,
+          "series": "Super Formula",
+          "seriesId": "super-formula",
+          "team": "KDDI TGMGP TGR-DC",
+          "pos": 18,
+          "points": 6,
+          "races": 12,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Super GT - GT500",
@@ -1567,26 +1581,25 @@
           "series": "Super Taikyu - ST-4",
           "seriesId": "super-taikyu",
           "team": "Endless Sports",
+          "pos": 3,
+          "points": 103.75,
+          "races": 6,
+          "wins": 1,
+          "podiums": 5,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "TGR GR86/BRZ Cup",
           "team": "Nine with ARN RACING",
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Super Formula",
-          "seriesId": "super-formula",
-          "team": "KDDI TGMGP TGR-DC",
-          "pos": 18,
-          "points": 6,
-          "races": 12,
+          "pos": 14,
+          "points": 14,
+          "races": 4,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -1749,7 +1762,7 @@
           "series": "F4 Japanese Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     },
     {
       "id": "mauro-salvi",

@@ -22,13 +22,34 @@
       },
       "career": [
         {
+          "season": 2027,
+          "series": "24 Hours of Daytona – GTP",
+          "team": "Cadillac Whelen",
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2027,
+          "series": "IMSA SportsCar Championship – GTP",
+          "seriesId": "imsa",
+          "team": "Cadillac Whelen",
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
           "season": 2026,
           "series": "Super Formula",
           "seriesId": "super-formula",
           "team": "Realize Kondo Racing",
           "pos": 13,
-          "points": 20,
-          "races": 10,
+          "points": 24,
+          "races": 12,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -309,7 +330,7 @@
           "url": "https://www.tiktok.com/@lukebrowningracing"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     }
   ]
 }

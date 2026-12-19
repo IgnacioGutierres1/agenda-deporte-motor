@@ -1213,6 +1213,13 @@
           "source": "wikipedia"
         },
         {
+          "season": 2026,
+          "series": "Ryco Supercars Enduro Cup",
+          "team": "Dick Johnson Racing",
+          "pos": 3,
+          "source": "wikipedia"
+        },
+        {
           "season": 2025,
           "series": "World Time Attack Challenge",
           "team": "Tanuki Racing",
@@ -1401,25 +1408,38 @@
           "url": "https://toddhazelwood.com/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     },
     {
       "id": "hughes-jarrod",
       "wikidata": "Q137216377",
       "summary": {
-        "text": "Jarrod Michael Hughes (born 18 February 2005) is an Australian racing driver who last competed for Method Motorsport in the GT4 Australia Series, IES Motorsport in the Australian National Trans-Am Series and for Erebus Motorsport in Supercars Championship in the Pirtek Enduro Cup.",
+        "text": "Jarrod Michael Hughes (born 18 February 2005) is an Australian racing driver who competes for Erebus Motorsport in the Supercars Championship.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Jarrod_Hughes"
       },
       "birthDate": "2005-02-18",
+      "birthPlace": "Brisbane, Australia",
       "career": [
+        {
+          "season": 2027,
+          "series": "Supercars Championship",
+          "seriesId": "supercars",
+          "team": "Erebus Motorsport",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "GT4 Australia Series – Silver",
           "team": "Method Motorsport",
-          "pos": 6,
+          "pos": 16,
           "points": 30,
-          "races": 4,
+          "races": 6,
           "wins": 1,
           "podiums": 1,
           "poles": 0,
@@ -1453,9 +1473,9 @@
           "series": "Supercars Championship",
           "seriesId": "supercars",
           "team": "Erebus Motorsport",
-          "pos": 38,
-          "points": 263,
-          "races": 4,
+          "pos": 25,
+          "points": 466,
+          "races": 9,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -1464,6 +1484,7 @@
         {
           "season": 2026,
           "series": "TA2 NZ Championship",
+          "team": "Waltec Motorsport",
           "source": "wikipedia"
         },
         {
@@ -1674,7 +1695,7 @@
           "series": "Queensland Excel Series"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     },
     {
       "id": "landen-lewis",

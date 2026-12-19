@@ -1863,6 +1863,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Ryan_Wood_(racing_driver)"
       },
+      "birthDate": "2003-12-04",
+      "birthPlace": "Wellington, Nueva Zelanda",
       "nationality": "Nueva Zelanda",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ryan_Wood_at_the_2025_Adelaide_Grand_Final_Parade.jpg/500px-Ryan_Wood_at_the_2025_Adelaide_Grand_Final_Parade.jpg",
@@ -1899,10 +1901,23 @@
         },
         {
           "season": 2026,
+          "series": "Supercars Championship",
+          "seriesId": "supercars",
+          "team": "Walkinshaw TWG Racing",
+          "pos": 9,
+          "points": 2087,
+          "races": 37,
+          "wins": 1,
+          "podiums": 8,
+          "poles": 3,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "GT World Challenge Australia - Pro-Am",
           "seriesId": "gtwc-australia",
           "team": "Wolfbrook Team BRM",
-          "pos": 6,
+          "pos": 11,
           "points": 95,
           "races": 10,
           "wins": 0,
@@ -1916,19 +1931,6 @@
           "seriesId": "igtc",
           "pos": 29,
           "points": 2,
-          "source": "app"
-        },
-        {
-          "season": 2026,
-          "series": "Repco Supercars Championship",
-          "seriesId": "supercars",
-          "team": "Mobil1 Truck Assist Racing",
-          "pos": 9,
-          "points": 1340,
-          "races": 36,
-          "wins": 1,
-          "podiums": 8,
-          "poles": 1,
           "source": "app"
         },
         {
@@ -2031,7 +2033,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     }
   ]
 }

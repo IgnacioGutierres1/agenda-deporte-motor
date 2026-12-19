@@ -2373,7 +2373,7 @@
         "url": "https://en.wikipedia.org/wiki/Kakunoshin_Ohta"
       },
       "birthDate": "1999-06-22",
-      "birthPlace": "Kioto, Japón",
+      "birthPlace": "Shimogyō-ku, Japón",
       "nationality": "Japón",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kakunoshin_Ohta_2024_SF_Suzuka_%28Nov%29.jpg/500px-Kakunoshin_Ohta_2024_SF_Suzuka_%28Nov%29.jpg",
@@ -2384,6 +2384,20 @@
         "page": "https://commons.wikimedia.org/wiki/File:Kakunoshin_Ohta_2024_SF_Suzuka_(Nov).jpg"
       },
       "career": [
+        {
+          "season": 2026,
+          "series": "Super Formula",
+          "seriesId": "super-formula",
+          "team": "docomo Team Dandelion Racing",
+          "pos": 1,
+          "points": 153,
+          "races": 12,
+          "wins": 4,
+          "podiums": 8,
+          "poles": 1,
+          "champion": true,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Super GT - GT500",
@@ -2415,6 +2429,25 @@
           "series": "Super Taikyu - ST-X",
           "seriesId": "super-taikyu",
           "team": "Craft-Bamboo Racing",
+          "pos": 3,
+          "points": 113,
+          "races": 5,
+          "wins": 2,
+          "podiums": 3,
+          "poles": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Intercontinental GT Challenge",
+          "seriesId": "igtc",
+          "team": "Mercedes-AMG Team Craft-Bamboo Racing",
+          "pos": 25,
+          "points": 10,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -2427,27 +2460,6 @@
           "podiums": 0,
           "poles": 0,
           "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Intercontinental GT Challenge",
-          "seriesId": "igtc",
-          "pos": 25,
-          "points": 10,
-          "source": "app"
-        },
-        {
-          "season": 2026,
-          "series": "Super Formula",
-          "seriesId": "super-formula",
-          "team": "Docomo Team Dandelion Racing",
-          "pos": 1,
-          "points": 153,
-          "races": 12,
-          "wins": 4,
-          "podiums": 8,
-          "poles": 1,
-          "source": "app"
         },
         {
           "season": 2025,
@@ -2777,6 +2789,11 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "Super Formula",
+          "seriesId": "super-formula"
+        },
+        {
           "season": 2022,
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu"
@@ -2796,7 +2813,7 @@
           "url": "https://www.instagram.com/kakunoshin_ohta/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T20:53:13Z"
     },
     {
       "id": "kratz-torsten",
