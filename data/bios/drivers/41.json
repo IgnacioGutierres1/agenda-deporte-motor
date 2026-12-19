@@ -540,8 +540,23 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Sena_Sakaguchi"
       },
+      "birthDate": "1999-07-09",
+      "birthPlace": "Habikino, Japón",
       "nationality": "Japón",
       "career": [
+        {
+          "season": 2026,
+          "series": "Super Formula",
+          "seriesId": "super-formula",
+          "team": "Sanki Vertex Partners Cerumo・INGING",
+          "pos": 11,
+          "points": 31,
+          "races": 10,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Super GT - GT500",
@@ -572,20 +587,13 @@
           "series": "Super Taikyu - ST-X",
           "seriesId": "super-taikyu",
           "team": "apr",
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Super Formula",
-          "seriesId": "super-formula",
-          "team": "Sanki Vertex Partners Cerumo･Inging",
-          "pos": 11,
-          "points": 31,
-          "races": 10,
+          "pos": 2,
+          "points": 117.5,
+          "races": 1,
           "wins": 0,
-          "podiums": 1,
+          "podiums": 0,
           "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -618,11 +626,10 @@
           "series": "Super Taikyu - ST-USA-1",
           "seriesId": "super-taikyu",
           "team": "Bingo Racing",
-          "pos": 2,
-          "points": 2,
+          "points": 0,
           "races": 1,
-          "wins": 0,
-          "podiums": 0,
+          "wins": 1,
+          "podiums": 1,
           "poles": 1,
           "source": "wikipedia"
         },
@@ -1011,9 +1018,13 @@
         {
           "label": "X",
           "url": "https://x.com/sakaguchi0709"
+        },
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/sena.sakaguchi.1"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     }
   ]
 }

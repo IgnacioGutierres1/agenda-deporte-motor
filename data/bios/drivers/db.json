@@ -1549,6 +1549,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Hiroki_Otsu"
       },
+      "birthDate": "1994-05-25",
+      "birthPlace": "Kasukabe, Japón",
       "nationality": "Japón",
       "career": [
         {
@@ -1569,6 +1571,10 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "Team HRC",
+          "races": 3,
+          "wins": 2,
+          "podiums": 2,
+          "poles": 3,
           "source": "wikipedia"
         },
         {
@@ -1576,6 +1582,12 @@
           "series": "Super Taikyu - ST-2",
           "seriesId": "super-taikyu",
           "team": "Nihon Automobile College",
+          "pos": 3,
+          "points": 96,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -1596,6 +1608,13 @@
           "series": "Super Taikyu - ST-2",
           "seriesId": "super-taikyu",
           "team": "Nihon Automobile College",
+          "pos": 1,
+          "points": 123.5,
+          "races": 1,
+          "wins": 1,
+          "podiums": 1,
+          "poles": 0,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -1603,6 +1622,10 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "Team HRC",
+          "races": 3,
+          "wins": 2,
+          "podiums": 2,
+          "poles": 3,
           "source": "wikipedia"
         },
         {
@@ -1913,6 +1936,11 @@
       ],
       "titles": [
         {
+          "season": 2025,
+          "series": "Super Taikyu - ST-2",
+          "seriesId": "super-taikyu"
+        },
+        {
           "season": 2018,
           "series": "Super Taikyu - ST-TCR",
           "seriesId": "super-taikyu"
@@ -1924,7 +1952,7 @@
           "url": "https://www.instagram.com/hiroki.otsu/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     },
     {
       "id": "nikola-tsolov",

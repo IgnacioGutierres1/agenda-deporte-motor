@@ -2618,6 +2618,19 @@
       "career": [
         {
           "season": 2026,
+          "series": "Super Formula",
+          "seriesId": "super-formula",
+          "team": "PONOS Nakajima Racing",
+          "pos": 16,
+          "points": 12.5,
+          "races": 12,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "Super GT - GT500",
           "seriesId": "super-gt",
           "team": "ARTA Mugen",
@@ -2634,20 +2647,13 @@
           "series": "Super Taikyu - ST-TCR",
           "seriesId": "super-taikyu",
           "team": "M&K Racing",
+          "pos": 2,
+          "points": 97.5,
+          "races": 4,
+          "wins": 2,
+          "podiums": 3,
+          "poles": 4,
           "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Super Formula",
-          "seriesId": "super-formula",
-          "team": "Ponos Nakajima Racing",
-          "pos": 16,
-          "points": 12.5,
-          "races": 11,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "source": "app"
         },
         {
           "season": 2025,
@@ -2705,6 +2711,11 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "Team HRC",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -2832,7 +2843,7 @@
           "url": "https://www.instagram.com/rensato85/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     }
   ]
 }

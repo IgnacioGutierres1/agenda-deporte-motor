@@ -1638,7 +1638,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     },
     {
       "id": "justin-marks",
@@ -1722,6 +1722,7 @@
         "url": "https://en.wikipedia.org/wiki/Yuto_Nomura"
       },
       "birthDate": "2005-11-12",
+      "birthPlace": "Nagoya, Japón",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Yuto_Nomura_2025.png",
         "width": 480,
@@ -1731,6 +1732,19 @@
         "page": "https://commons.wikimedia.org/wiki/File:Yuto_Nomura_2025.png"
       },
       "career": [
+        {
+          "season": 2026,
+          "series": "Super Formula",
+          "seriesId": "super-formula",
+          "team": "San-Ei Gen with B-Max",
+          "pos": 19,
+          "points": 6,
+          "races": 12,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Super GT - GT500",
@@ -1749,20 +1763,13 @@
           "series": "Super Taikyu - ST-TCR",
           "seriesId": "super-taikyu",
           "team": "Hitonowa The Team Standard",
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Super Formula",
-          "seriesId": "super-formula",
-          "team": "San-Ei Gen with B-Max",
-          "pos": 19,
-          "points": 6,
-          "races": 12,
+          "pos": 3,
+          "points": 66,
+          "races": 2,
           "wins": 0,
-          "podiums": 0,
+          "podiums": 1,
           "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -1856,7 +1863,7 @@
           "url": "https://www.instagram.com/yuto_nomura_racing/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     }
   ]
 }

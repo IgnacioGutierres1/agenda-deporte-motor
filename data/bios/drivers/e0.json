@@ -3482,8 +3482,23 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Toshiki_Oyu"
       },
+      "birthDate": "1998-08-04",
+      "birthPlace": "Sapporo, Japón",
       "nationality": "Japón",
       "career": [
+        {
+          "season": 2026,
+          "series": "Super Formula",
+          "seriesId": "super-formula",
+          "team": "Sanki Vertex Partners Cerumo・INGING",
+          "pos": 8,
+          "points": 50,
+          "races": 12,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Super GT - GT500",
@@ -3496,19 +3511,6 @@
           "podiums": 2,
           "poles": 1,
           "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Super Formula",
-          "seriesId": "super-formula",
-          "team": "Sanki Vertex Partners Cerumo･Inging",
-          "pos": 8,
-          "points": 50,
-          "races": 12,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
         },
         {
           "season": 2025,
@@ -3803,7 +3805,7 @@
           "series": "Super-FJ Okayama Challenge Cup"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     }
   ]
 }

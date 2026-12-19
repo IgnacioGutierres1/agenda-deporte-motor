@@ -9,6 +9,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Naoya_Gamou"
       },
+      "birthDate": "1989-11-11",
+      "birthPlace": "Kurashiki, Japón",
       "nationality": "Japón",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Gamou_Sepang_25.png",
@@ -24,6 +26,25 @@
           "series": "Super Taikyu - ST-X",
           "seriesId": "super-taikyu",
           "team": "apr",
+          "pos": 2,
+          "points": 117.5,
+          "races": 6,
+          "wins": 2,
+          "podiums": 2,
+          "poles": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Super GT - GT300",
+          "seriesId": "super-gt",
+          "team": "K2 R&D LEON Racing",
+          "pos": 5,
+          "points": 65,
+          "races": 8,
+          "wins": 0,
+          "podiums": 2,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -31,24 +52,24 @@
           "series": "Nürburgring Langstrecken-Serie - SP9",
           "seriesId": "nls",
           "team": "KCMG",
+          "points": 0,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "TGR GR86/BRZ Cup",
           "team": "Netz Hyōgo Racing Team",
+          "pos": 2,
+          "points": 67,
+          "races": 6,
+          "wins": 3,
+          "podiums": 3,
+          "poles": 1,
           "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "SUPER GT (GT300)",
-          "seriesId": "super-gt",
-          "team": "K2 R&D Leon Racing",
-          "pos": 5,
-          "points": 65,
-          "races": 8,
-          "wins": 0,
-          "source": "app"
         },
         {
           "season": 2025,
@@ -95,6 +116,11 @@
           "series": "Nürburgring Langstrecken-Serie - SP8T",
           "seriesId": "nls",
           "team": "TOYOTA GAZOO ROOKIE Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -592,7 +618,7 @@
           "seriesId": "super-taikyu"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     },
     {
       "id": "ito-reimei",

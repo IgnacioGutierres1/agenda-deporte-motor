@@ -739,6 +739,24 @@
           "series": "Super Taikyu - ST-X",
           "seriesId": "super-taikyu",
           "team": "Craft-Bamboo Racing",
+          "pos": 3,
+          "points": 113,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Intercontinental GT Challenge",
+          "seriesId": "igtc",
+          "team": "Craft-Bamboo Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1572,7 +1590,7 @@
           "url": "https://x.com/JPdeOliveira"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     },
     {
       "id": "francesco-simonazzi",
@@ -1830,6 +1848,7 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Kiyoto_Fujinami"
       },
+      "birthPlace": "Tokio, Japón",
       "nationality": "Japón",
       "career": [
         {
@@ -1849,14 +1868,13 @@
           "season": 2026,
           "series": "Super Taikyu - ST-X",
           "seriesId": "super-taikyu",
-          "team": "Bankcy x Racing",
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Super Taikyu - ST-X",
-          "seriesId": "super-taikyu",
           "team": "GTNET MotorSports",
+          "pos": 5,
+          "points": 81.25,
+          "races": 3,
+          "wins": 0,
+          "podiums": 3,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -1908,6 +1926,11 @@
           "season": 2025,
           "series": "992 Endurance Cup",
           "team": "Team Parker Racing",
+          "pos": 7,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -1915,6 +1938,12 @@
           "series": "Asian Le Mans Series - GT",
           "seriesId": "alms",
           "team": "Proton Competition",
+          "pos": 29,
+          "points": 1,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -2211,7 +2240,7 @@
           "url": "https://www.instagram.com/kiyoto0413/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     },
     {
       "id": "geddie-glynn",

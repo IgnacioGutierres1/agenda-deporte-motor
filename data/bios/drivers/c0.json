@@ -1135,7 +1135,7 @@
         "url": "https://es.wikipedia.org/wiki/Tomoki_Nojiri"
       },
       "birthDate": "1989-09-15",
-      "birthPlace": "Prefectura de Ibaraki, Japón",
+      "birthPlace": "Sekijō, Japón",
       "nationality": "Japón",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tomoki_Nojiri_2024_SF_Motegi.jpg/500px-Tomoki_Nojiri_2024_SF_Motegi.jpg",
@@ -1146,6 +1146,19 @@
         "page": "https://commons.wikimedia.org/wiki/File:Tomoki_Nojiri_2024_SF_Motegi.jpg"
       },
       "career": [
+        {
+          "season": 2026,
+          "series": "Super Formula",
+          "seriesId": "super-formula",
+          "team": "Team Mugen",
+          "pos": 5,
+          "points": 70.5,
+          "races": 12,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 3,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Super GT - GT500",
@@ -1164,20 +1177,13 @@
           "series": "Super Taikyu - ST-TCR",
           "seriesId": "super-taikyu",
           "team": "M&K Racing",
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Super Formula",
-          "seriesId": "super-formula",
-          "team": "Team Mugen Autobacs",
-          "pos": 5,
-          "points": 70.5,
-          "races": 12,
-          "wins": 1,
+          "pos": 2,
+          "points": 97.5,
+          "races": 4,
+          "wins": 2,
           "podiums": 3,
-          "poles": 3,
-          "source": "app"
+          "poles": 4,
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -1210,6 +1216,12 @@
           "series": "Super Taikyu - ST-2",
           "seriesId": "super-taikyu",
           "team": "Honda R&D Challenge",
+          "pos": 5,
+          "points": 83.5,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -1243,6 +1255,11 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "Team HRC",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1250,6 +1267,12 @@
           "series": "Super Taikyu - ST-2",
           "seriesId": "super-taikyu",
           "team": "Honda R&D Challenge",
+          "pos": 5,
+          "points": 84.5,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1712,7 +1735,7 @@
           "url": "https://x.com/Tomoki_Nojiri"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     },
     {
       "id": "xabi-zurutuza",

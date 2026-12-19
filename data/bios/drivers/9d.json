@@ -3271,31 +3271,46 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Hibiki_Taira"
       },
+      "birthPlace": "Okinawa, Japón",
       "nationality": "Japón",
       "career": [
+        {
+          "season": 2026,
+          "series": "Super GT - GT300",
+          "seriesId": "super-gt",
+          "team": "apr",
+          "pos": 40,
+          "points": 4,
+          "races": 8,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu",
           "team": "Saitama Green Brave",
+          "pos": 2,
+          "points": 126.75,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "TGR GR86/BRZ Cup",
           "team": "Okinawa Dream Racing",
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "SUPER GT (GT300)",
-          "seriesId": "super-gt",
-          "team": "apr",
-          "pos": 39,
-          "points": 4,
-          "races": 7,
+          "pos": 11,
+          "points": 17,
+          "races": 6,
           "wins": 0,
-          "source": "app"
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -3611,7 +3626,7 @@
           "series": "F4 Japanese Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     },
     {
       "id": "huff-robert",

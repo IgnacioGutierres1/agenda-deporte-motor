@@ -932,7 +932,7 @@
       "id": "sho-tsuboi",
       "wikidata": "Q30931081",
       "summary": {
-        "text": "Sho Tsuboi (坪井 翔, Tsuboi Shō; born 21 May 1995) is a Japanese racing driver for Toyota Gazoo Racing and TOM'S Racing, who currently competes in the Super GT Series GT500 class and Super Formula Championship.\n\nTsuboi is a four-time Super GT GT500 champion in 2021, 2023, 2024 and 2025, sharing the all-time GT500 championships record with Ronnie Quintarelli. He won the Super Formula Championship in 2024, as well as the title in the 2015 F4 Japanese Championship and 2018 Japanese Formula 3 Championship.",
+        "text": "Sho Tsuboi (坪井 翔, Tsuboi Shō; born 21 May 1995) is a Japanese racing driver who is set to compete in the FIA Formula 2 Championship for Prema Racing with support from Toyota Gazoo Racing. Tsuboi competed in Super GT between 2017 and 2026, and in Super Formula between 2019 and 2026.\n\nTsuboi is a four-time Super GT champion in the GT500 class, having won championships in 2021, 2023, 2024 and 2025 and sharing the all-time GT500 championships record with Ronnie Quintarelli. He won the Super Formula Championship in 2024, as well as the title in the 2015 F4 Japanese Championship and 2018 Japanese Formula 3 Championship.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Sho_Tsuboi"
       },
@@ -948,6 +948,18 @@
         "page": "https://commons.wikimedia.org/wiki/File:Sho_Tsuboi_2024_SF_Suzuka_(Nov).jpg"
       },
       "career": [
+        {
+          "season": 2027,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "Prema Racing",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Super GT - GT500",
@@ -966,9 +978,9 @@
           "series": "Super Formula",
           "seriesId": "super-formula",
           "team": "Vantelin Team TOM'S",
-          "pos": 7,
+          "pos": 10,
           "points": 43,
-          "races": 10,
+          "races": 12,
           "wins": 0,
           "podiums": 2,
           "poles": 0,
@@ -979,6 +991,11 @@
           "series": "Nürburgring Langstrecken-Serie - SP9",
           "seriesId": "nls",
           "team": "KCMG",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -986,6 +1003,10 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "GR Team ORC Field",
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1020,6 +1041,10 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "Toyota Gazoo Rookie Racing",
+          "races": 4,
+          "wins": 1,
+          "podiums": 2,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1027,6 +1052,11 @@
           "series": "Nürburgring Langstrecken-Serie - SP8T",
           "seriesId": "nls",
           "team": "KCMG",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1213,6 +1243,18 @@
           "source": "wikipedia"
         },
         {
+          "season": 2021,
+          "series": "TGR 86/BRZ Race",
+          "team": "Corolla Shin-Ibaraki C.S.I Racing",
+          "pos": 17,
+          "points": 9,
+          "races": 4,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 1,
+          "source": "wikipedia"
+        },
+        {
           "season": 2020,
           "series": "Super Formula",
           "seriesId": "super-formula",
@@ -1250,6 +1292,18 @@
           "podiums": 4,
           "poles": 3,
           "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2020,
+          "series": "TGR 86/BRZ Race",
+          "team": "Netz Toyota Higashisaitama GR Saitama-Chūō",
+          "pos": 11,
+          "points": 21,
+          "races": 1,
+          "wins": 1,
+          "podiums": 1,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -1292,6 +1346,18 @@
           "source": "wikipedia"
         },
         {
+          "season": 2019,
+          "series": "TGR 86/BRZ Race",
+          "team": "Netz Toyota Higashisaitama GR Saitama-Chūō",
+          "pos": 23,
+          "points": 3,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
           "season": 2018,
           "series": "Japanese Formula 3 Championship",
           "team": "Team TOM'S",
@@ -1318,19 +1384,6 @@
         },
         {
           "season": 2018,
-          "series": "Super GT - GT500",
-          "seriesId": "super-gt",
-          "team": "Team SARD",
-          "pos": 16,
-          "points": 15,
-          "races": 1,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2018,
           "series": "Super GT - GT300",
           "seriesId": "super-gt",
           "team": "Tsuchiya Engineering",
@@ -1340,6 +1393,19 @@
           "wins": 0,
           "podiums": 2,
           "poles": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "Super GT - GT500",
+          "seriesId": "super-gt",
+          "team": "Team SARD",
+          "pos": 16,
+          "points": 15,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1354,6 +1420,17 @@
           "podiums": 5,
           "poles": 5,
           "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "TGR 86/BRZ Race",
+          "team": "Netz Toyota Higashisaitama Team Blue Area",
+          "points": 0,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1408,6 +1485,18 @@
           "source": "wikipedia"
         },
         {
+          "season": 2017,
+          "series": "TGR 86/BRZ Race",
+          "team": "Netz Toyota Higashisaitama Team Blue Area",
+          "pos": 19,
+          "points": 9,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
           "season": 2016,
           "series": "Japanese Formula 3 Championship",
           "team": "Team TOM'S",
@@ -1426,6 +1515,18 @@
           "team": "Team TOM'S",
           "pos": 16,
           "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "TGR 86/BRZ Race",
+          "team": "G'SPiCE Racing Team",
+          "pos": 20,
+          "points": 3,
+          "races": 4,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -1543,7 +1644,7 @@
           "series": "F4 Japanese Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     },
     {
       "id": "suzuki-tokiya",
@@ -1554,6 +1655,15 @@
         "url": "https://en.wikipedia.org/wiki/Tokiya_Suzuki"
       },
       "birthDate": "2006-12-08",
+      "birthPlace": "prefectura de Saitama, Japón",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tokiya_Suzuki_2025_FRJ_Suzuka_%28Nov%29.jpg/500px-Tokiya_Suzuki_2025_FRJ_Suzuka_%28Nov%29.jpg",
+        "width": 480,
+        "height": 720,
+        "credit": "Morio",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Tokiya_Suzuki_2025_FRJ_Suzuka_(Nov).jpg"
+      },
       "career": [
         {
           "season": 2026,
@@ -1586,6 +1696,10 @@
           "seriesId": "super-taikyu",
           "team": "GR Team Spirit",
           "points": 0,
+          "races": 4,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -1604,20 +1718,24 @@
           "season": 2026,
           "series": "TGR GR86/BRZ Cup",
           "team": "AVANTECH racing team",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "Super Formula",
           "seriesId": "super-formula",
-          "team": "Team IMPUL",
-          "pos": 26,
+          "team": "Team Impul",
           "points": 0,
           "races": 2,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -1688,7 +1806,7 @@
           "series": "F4 Japanese Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     }
   ]
 }

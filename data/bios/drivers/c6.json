@@ -2235,6 +2235,8 @@
         "lang": "es",
         "url": "https://es.wikipedia.org/wiki/Seita_Nonaka"
       },
+      "birthDate": "2000-10-25",
+      "birthPlace": "Saitama, Japón",
       "nationality": "Japón",
       "career": [
         {
@@ -2255,6 +2257,32 @@
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu",
           "team": "Saitama Green Brave",
+          "pos": 2,
+          "points": 126.75,
+          "races": 7,
+          "wins": 1,
+          "podiums": 6,
+          "poles": 5,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Super Formula",
+          "seriesId": "super-formula",
+          "team": "KCMG",
+          "pos": 25,
+          "points": 0,
+          "races": 5,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Asian Le Mans Series - GT",
+          "seriesId": "alms",
+          "team": "Ponos Racing",
           "source": "wikipedia"
         },
         {
@@ -2263,19 +2291,6 @@
           "seriesId": "igtc",
           "pos": 26,
           "points": 8,
-          "source": "app"
-        },
-        {
-          "season": 2026,
-          "series": "Super Formula",
-          "seriesId": "super-formula",
-          "team": "KCMG",
-          "pos": 24,
-          "points": 0,
-          "races": 5,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
           "source": "app"
         },
         {
@@ -2310,10 +2325,10 @@
           "seriesId": "super-taikyu",
           "team": "Saitama Green Brave",
           "pos": 1,
-          "points": 34,
-          "races": 2,
-          "wins": 1,
-          "podiums": 2,
+          "points": 146,
+          "races": 7,
+          "wins": 3,
+          "podiums": 6,
           "poles": 1,
           "champion": true,
           "source": "wikipedia"
@@ -2647,7 +2662,7 @@
           "url": "https://www.instagram.com/10se_ta25/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     }
   ]
 }

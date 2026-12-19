@@ -817,8 +817,8 @@
           "seriesId": "super-formula",
           "team": "Docomo Team Dandelion Racing",
           "pos": 6,
-          "points": 46,
-          "races": 10,
+          "points": 60,
+          "races": 12,
           "wins": 0,
           "podiums": 2,
           "poles": 0,
@@ -829,6 +829,25 @@
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu",
           "team": "Techno First",
+          "pos": 3,
+          "points": 100.5,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Asian Le Mans Series - GT3",
+          "seriesId": "alms",
+          "team": "Ponos Racing",
+          "pos": 26,
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -837,17 +856,6 @@
           "seriesId": "igtc",
           "pos": 26,
           "points": 8,
-          "source": "app"
-        },
-        {
-          "season": 2026,
-          "series": "Asian Le Mans Series (GT3)",
-          "seriesId": "alms",
-          "team": "Ponos Racing",
-          "pos": 26,
-          "points": 0,
-          "races": 2,
-          "wins": 0,
           "source": "app"
         },
         {
@@ -1273,7 +1281,7 @@
           "url": "https://x.com/tadasuke0628"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T23:43:33Z"
     },
     {
       "id": "michael-wainwright",
