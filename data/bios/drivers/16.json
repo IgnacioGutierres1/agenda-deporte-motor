@@ -814,9 +814,20 @@
           "seriesId": "nls",
           "team": "Hyundai Motorsport N",
           "points": 0,
+          "races": 3,
+          "wins": 0,
+          "podiums": 2,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "24 Hours of Nürburgring - TCR",
+          "team": "Hyundai Motorsport N",
+          "pos": 2,
           "races": 1,
           "wins": 0,
-          "podiums": 0,
+          "podiums": 1,
           "poles": 0,
           "source": "wikipedia"
         },
@@ -1219,7 +1230,7 @@
           "url": "https://www.facebook.com/robertwickensofficial"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T11:29:33Z"
     }
   ]
 }

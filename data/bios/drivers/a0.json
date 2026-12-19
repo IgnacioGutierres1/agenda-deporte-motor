@@ -700,12 +700,21 @@
       "id": "ryan-yardley",
       "wikidata": "Q137546063",
       "summary": {
-        "text": "Ryan Yardley (born 7 July 1998) is a New Zealand racing driver who last competed in GT World Challenge America for Wright Motorsports and GT4 America Series for ACI Motorsports.",
+        "text": "Ryan Yardley (born 7 July 1998) is a New Zealand racing driver who competes in the IMSA SportsCar Championship for Wright Motorsports.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Ryan_Yardley"
       },
+      "birthDate": "1998-07-07",
+      "birthPlace": "Christchurch, Nueva Zelanda",
       "nationality": "Nueva Zelanda",
       "career": [
+        {
+          "season": 2027,
+          "series": "IMSA SportsCar Championship – GTD",
+          "seriesId": "imsa",
+          "team": "Wright Motorsports",
+          "source": "wikipedia"
+        },
         {
           "season": 2027,
           "series": "GT World Challenge Europe Endurance Cup",
@@ -717,6 +726,13 @@
           "season": 2027,
           "series": "GT World Challenge Europe Endurance Cup – Silver",
           "seriesId": "gtwc-europe",
+          "team": "Team Motopark",
+          "source": "wikipedia"
+        },
+        {
+          "season": 2027,
+          "series": "Intercontinental GT Challenge",
+          "seriesId": "igtc",
           "team": "Team Motopark",
           "source": "wikipedia"
         },
@@ -985,7 +1001,7 @@
           "series": "Toyota Finance 86 Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T11:29:33Z"
     }
   ]
 }

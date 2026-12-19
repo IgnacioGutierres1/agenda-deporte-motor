@@ -720,7 +720,7 @@
       "id": "nico-pino",
       "wikidata": "Q108845915",
       "summary": {
-        "text": "Nicolás Ignacio Pino Muñoz (Santiago de Chile; 21 de septiembre de 2004), más conocido como Nico Pino, es un piloto de automovilismo chileno. Actualmente compite en la categoría de Hypercar del Campeonato Mundial de Resistencia, en los GTP en IMSA SportsCar Championship y es piloto reserva en Fórmula E para el Grupo Stellantis, donde también es parte del programa para jóvenes pilotos.",
+        "text": "Nicolás Ignacio Pino Muñoz (Santiago de Chile; 21 de septiembre de 2004), más conocido como Nico Pino, es un piloto de automovilismo chileno que compite bajo la bandera británica. Actualmente compite en la categoría de Hypercar del Campeonato Mundial de Resistencia, en los GTP en IMSA SportsCar Championship, en Fórmula 2 y es piloto reserva en Fórmula E para el Grupo Stellantis, donde también es parte del programa para jóvenes pilotos.",
         "lang": "es",
         "url": "https://es.wikipedia.org/wiki/Nico_Pino"
       },
@@ -752,10 +752,23 @@
         {
           "season": 2026,
           "series": "European Endurance Prototype Cup",
-          "team": "Cogemo Racing Team",
-          "pos": 65,
-          "points": 1.75,
+          "team": "Cogemo Racing",
+          "pos": 68,
+          "points": 1.25,
           "races": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "FIA Formula 2 Championship",
+          "seriesId": "f2",
+          "team": "AIX Racing",
+          "pos": 28,
+          "points": 0,
+          "races": 4,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -847,7 +860,7 @@
           "races": 8,
           "wins": 0,
           "podiums": 1,
-          "poles": 1,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1060,7 +1073,7 @@
           "url": "https://www.facebook.com/nicopino78"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T11:29:33Z"
     }
   ]
 }
