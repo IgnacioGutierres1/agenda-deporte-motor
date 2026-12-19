@@ -539,7 +539,7 @@
       "id": "frederic-vervisch",
       "wikidata": "Q1351108",
       "summary": {
-        "text": "Frédéric Vervisch (/ˈvɜːrvɪʃ/ VUR-vish; born 10 August 1986) is a Belgian professional racing driver. He has competed internationally in touring cars and GT racing, including the World Touring Car Cup and GT World Challenge Europe. In 2025 he is racing in the IMSA SportsCar Championship GTD Pro class with Ford Multimatic Motorsports and has previously won the 24 Hours of Nürburgring in 2019 and 2022.",
+        "text": "Frédéric Vervisch (/ˈvɜːrvɪʃ/ VUR-vish; born 10 August 1986) is a Belgian professional racing driver. He has competed internationally in touring cars and GT racing, including the World Touring Car Cup and GT World Challenge Europe. In 2025, he raced in the IMSA SportsCar Championship GTD Pro class with Ford Multimatic Motorsports and has previously won the 24 Hours of Nürburgring in 2019 and 2022.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Vervisch"
       },
@@ -614,11 +614,15 @@
         },
         {
           "season": 2026,
-          "series": "Fanatec GT World Challenge Australia (Pro-Am)",
+          "series": "GT World Challenge Australia - Pro-Am",
           "seriesId": "gtwc-australia",
-          "pos": 17,
-          "points": 26,
-          "source": "app"
+          "team": "Kelso Electrical Team MPC",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 1,
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -1719,7 +1723,7 @@
           "url": "http://www.frederic-vervisch.com/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T03:52:34Z"
     },
     {
       "id": "hill-jake",

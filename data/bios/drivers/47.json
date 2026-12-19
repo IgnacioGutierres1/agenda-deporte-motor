@@ -23,21 +23,23 @@
       "career": [
         {
           "season": 2026,
-          "series": "Fórmula 1",
-          "seriesId": "f1",
-          "team": "Mercedes-AMG PETRONAS Formula One Team",
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "IMSA WeatherTech SportsCar Championship (GTP)",
+          "series": "IMSA SportsCar Championship - GTP",
           "seriesId": "imsa",
           "team": "Cadillac Whelen",
           "pos": 15,
           "points": 1931,
           "races": 6,
           "wins": 1,
-          "source": "app"
+          "podiums": 4,
+          "poles": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Fórmula 1",
+          "seriesId": "f1",
+          "team": "Mercedes-AMG PETRONAS Formula One Team",
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -303,7 +305,7 @@
           "url": "https://www.instagram.com/frederik_vesti/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T03:52:34Z"
     },
     {
       "id": "rinat-salikhov",

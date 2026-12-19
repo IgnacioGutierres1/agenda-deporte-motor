@@ -539,6 +539,14 @@
       "birthDate": "1999-11-21",
       "birthPlace": "Los Ángeles, Estados Unidos",
       "nationality": "Estados Unidos",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Hunter_mcelrea_%2853166493327%29.jpg/500px-Hunter_mcelrea_%2853166493327%29.jpg",
+        "width": 480,
+        "height": 320,
+        "credit": "Zach Catanzareti Photo",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hunter_mcelrea_(53166493327).jpg"
+      },
       "career": [
         {
           "season": 2026,
@@ -730,6 +738,16 @@
           "podiums": 3,
           "poles": 1,
           "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "New Zealand Formula Ford Championship",
+          "points": 0,
+          "races": 9,
+          "wins": 0,
+          "podiums": 5,
+          "poles": 0,
+          "source": "wikipedia"
         }
       ],
       "titles": [
@@ -738,7 +756,7 @@
           "series": "Australian Formula Ford Series"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-19T03:52:34Z"
     },
     {
       "id": "juan-manuel-tomasello",
