@@ -668,14 +668,16 @@
         },
         {
           "season": 2026,
-          "series": "Asian Le Mans Series (LMP2)",
+          "series": "Asian Le Mans Series – LMP2",
           "seriesId": "alms",
           "team": "AF Corse",
           "pos": 9,
           "points": 8,
           "races": 2,
           "wins": 0,
-          "source": "app"
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -881,7 +883,7 @@
           "url": "https://www.instagram.com/jackdoohan/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T11:38:48Z"
     }
   ]
 }

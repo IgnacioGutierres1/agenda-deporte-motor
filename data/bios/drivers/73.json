@@ -781,6 +781,7 @@
         "url": "https://en.wikipedia.org/wiki/Niels_Koolen"
       },
       "birthDate": "2001-05-25",
+      "birthPlace": "Vorden, Países Bajos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/FREC_2023_Spielberg_Nr._68_%282%29_Koolen.jpg/500px-FREC_2023_Spielberg_Nr._68_%282%29_Koolen.jpg",
         "width": 480,
@@ -829,11 +830,12 @@
         },
         {
           "season": 2026,
-          "series": "Asian Le Mans Series",
+          "series": "Asian Le Mans Series - LMP2",
           "seriesId": "alms",
           "team": "Inter Europol Competition",
+          "pos": 15,
           "points": 0,
-          "races": 0,
+          "races": 2,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -992,7 +994,7 @@
           "url": "https://www.instagram.com/niels.koolen/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T11:38:48Z"
     },
     {
       "id": "marcos-ramirez",

@@ -6,11 +6,39 @@ METHOD:PUBLISH
 X-WR-CALNAME:NASCAR Cup Series
 BEGIN:VEVENT
 UID:e1e6128d6ac8aaa0@agendadeportemotor.local
-DTSTAMP:20261215T052618Z
+DTSTAMP:20261220T113848Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:NASCAR Cup Series (Daytona International Speedway) - Wheatley Vodka
   Clash (horarios a confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión habitual: Fox Sports\, NASCAR TrackPass\nFuente
+ : https://cf.nascar.com/cacher/2027/race_list_basic.json
+LOCATION:Daytona International Speedway\, Estados Unidos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1e6218d6ac8c41d@agendadeportemotor.local
+DTSTAMP:20261220T113848Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:NASCAR Cup Series (Daytona International Speedway) - Duel 1 at DAYT
+ ONA (horarios a confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión habitual: Fox Sports\, NASCAR TrackPass\nFuente
+ : https://cf.nascar.com/cacher/2027/race_list_basic.json
+LOCATION:Daytona International Speedway\, Estados Unidos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1e6208d6ac8c26a@agendadeportemotor.local
+DTSTAMP:20261220T113848Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:NASCAR Cup Series (Daytona International Speedway) - Duel 2 at DAYT
+ ONA (horarios a confirmar)
 DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
   cronograma.\nTransmisión habitual: Fox Sports\, NASCAR TrackPass\nFuente
  : https://cf.nascar.com/cacher/2027/race_list_basic.json
