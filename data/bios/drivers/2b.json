@@ -1746,6 +1746,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Connor_Mosack"
       },
+      "birthDate": "1999-01-20",
+      "birthPlace": "Charlotte, Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Connor_Mosack_Sonoma_2023.jpg/500px-Connor_Mosack_Sonoma_2023.jpg",
         "width": 480,
@@ -1771,22 +1773,20 @@
           "seriesId": "nascar-truck",
           "team": "Spire Motorsports",
           "pos": 23,
-          "points": 233,
-          "races": 9,
+          "points": 290,
+          "races": 12,
           "wins": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
+          "series": "NASCAR O'Reilly Auto Parts Series",
           "seriesId": "nascar-xfinity",
-          "pos": 83,
+          "team": "SPS Racing",
           "points": 0,
           "races": 2,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -2148,7 +2148,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T21:05:37Z"
     }
   ]
 }

@@ -1740,6 +1740,7 @@
         "url": "https://en.wikipedia.org/wiki/Logan_Bearden"
       },
       "birthDate": "1995-11-03",
+      "birthPlace": "Leander, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Logan_bearden_%2853643589399%29.jpg/500px-Logan_bearden_%2853643589399%29.jpg",
@@ -1752,15 +1753,183 @@
       "career": [
         {
           "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
+          "series": "NASCAR O'Reilly Auto Parts Series",
           "seriesId": "nascar-xfinity",
+          "team": "Young's Motorsports",
           "pos": 47,
           "points": 47,
-          "races": 6,
+          "races": 4,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "NASCAR O'Reilly Auto Parts Series",
+          "seriesId": "nascar-xfinity",
+          "team": "RSS Racing",
+          "pos": 47,
+          "points": 47,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ASA STARS National Tour",
+          "team": "Bearden Motorsports",
+          "pos": 64,
+          "points": 33,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Young's Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "SS-Green Light Racing with BRK Racing",
+          "pos": 52,
+          "points": 32,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Joey Gase Motorsports with Scott Osteen",
+          "pos": 52,
+          "points": 32,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "SS-Green Light Racing",
+          "pos": 52,
+          "points": 32,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ASA STARS National Tour",
+          "team": "Bearden Motorsports",
+          "pos": 67,
+          "points": 36,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "SS-Green Light Racing",
+          "pos": 45,
+          "points": 65,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Joey Gase Motorsports",
+          "pos": 45,
+          "points": 65,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "AM Racing",
+          "pos": 45,
+          "points": 65,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Mike Harmon Racing",
+          "pos": 45,
+          "points": 65,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ASA STARS National Tour",
+          "team": "Bearden Motorsports",
+          "pos": 18,
+          "points": 179,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "AM Racing",
+          "pos": 46,
+          "points": 31,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "AM Racing",
+          "pos": 67,
+          "points": 9,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Niece Motorsports",
+          "pos": 121,
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "CARS Super Late Model Tour",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
         }
       ],
       "links": [
@@ -1769,7 +1938,7 @@
           "url": "https://loganbearden.com"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T21:05:37Z"
     },
     {
       "id": "ineichen-rolf",

@@ -266,26 +266,296 @@
       "id": "finch-jake",
       "wikidata": "Q111267434",
       "summary": {
-        "text": "James David \"Jake\" Finch Jr. (born June 16, 2005) is an American professional stock car racing driver. He last competed part-time in the NASCAR O'Reilly Auto Parts Series, driving the No. 9 Chevrolet SS for JR Motorsports. He also competes part-time in the ARCA Menards Series, driving the No. 15 Toyota for Nitro Motorsports, and the No. 1 Chevrolet for Phoenix Racing. He has previously competed in the ARCA Menards Series East, and the ARCA Menards Series West.",
+        "text": "James David \"Jake\" Finch Jr. (born June 16, 2005) is an American professional stock car racing driver. He competes part-time in the ARCA Menards Series, driving the No. 90 Toyota Camry for Nitro Motorsports. He has previously competed in the ARCA Menards Series East, and the ARCA Menards Series West.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Jake_Finch"
       },
+      "birthDate": "2005-06-16",
+      "birthPlace": "Lynn Haven, Estados Unidos",
       "nationality": "Estados Unidos",
       "career": [
         {
           "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
+          "series": "ASA STARS National Tour",
+          "team": "Phoenix Racing",
+          "pos": 28,
+          "points": 105,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "ARCA Menards Series East",
+          "team": "Phoenix Racing",
+          "pos": 66,
+          "points": 16,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "ARCA Menards Series",
+          "team": "Nitro Motorsports",
+          "pos": 60,
+          "points": 74,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "ARCA Menards Series",
+          "team": "Phoenix Racing",
+          "pos": 60,
+          "points": 74,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "NASCAR O'Reilly Auto Parts Series",
           "seriesId": "nascar-xfinity",
+          "team": "JR Motorsports",
           "pos": 43,
           "points": 63,
           "races": 6,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ASA STARS National Tour",
+          "team": "Phoenix Racing",
+          "pos": 35,
+          "points": 80,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ARCA Menards Series West",
+          "team": "Phoenix Racing",
+          "pos": 52,
+          "points": 35,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ARCA Menards Series East",
+          "team": "Venturini Motorsports",
+          "pos": 25,
+          "points": 92,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ARCA Menards Series",
+          "team": "Venturini Motorsports",
+          "pos": 31,
+          "points": 141,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Hendrick Motorsports",
+          "pos": 58,
+          "points": 20,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ASA STARS National Tour",
+          "team": "Phoenix Racing",
+          "pos": 21,
+          "points": 155,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ARCA Menards Series West",
+          "team": "Venturini Motorsports",
+          "pos": 19,
+          "points": 147,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ARCA Menards Series East",
+          "team": "Venturini Motorsports",
+          "pos": 27,
+          "points": 73,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ARCA Menards Series East",
+          "team": "Phoenix Racing",
+          "pos": 27,
+          "points": 73,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ARCA Menards Series",
+          "team": "Venturini Motorsports",
+          "pos": 18,
+          "points": 253,
+          "races": 6,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ARCA Menards Series",
+          "team": "Phoenix Racing",
+          "pos": 18,
+          "points": 253,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ASA STARS National Tour",
+          "team": "Phoenix Racing",
+          "pos": 15,
+          "points": 206,
+          "races": 5,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series West",
+          "team": "Phoenix Racing",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series East",
+          "team": "Venturini Motorsports",
+          "pos": 11,
+          "points": 203,
+          "races": 2,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series East",
+          "team": "Phoenix Racing",
+          "pos": 11,
+          "points": 203,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series",
+          "team": "Venturini Motorsports",
+          "pos": 23,
+          "points": 214,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series",
+          "team": "Phoenix Racing",
+          "pos": 23,
+          "points": 214,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "ARCA Menards Series West",
+          "team": "Phoenix Racing",
+          "pos": 27,
+          "points": 123,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "ARCA Menards Series East",
+          "team": "Phoenix Racing",
+          "pos": 6,
+          "points": 235,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "ARCA Menards Series East",
+          "team": "Venturini Motorsports",
+          "pos": 6,
+          "points": 235,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "ARCA Menards Series",
+          "team": "Venturini Motorsports",
+          "pos": 35,
+          "points": 104,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "ARCA Menards Series",
+          "team": "Phoenix Racing",
+          "pos": 35,
+          "points": 104,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "CARS Super Late Model Tour",
+          "team": "Phoenix Racing",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T21:05:37Z"
     }
   ]
 }

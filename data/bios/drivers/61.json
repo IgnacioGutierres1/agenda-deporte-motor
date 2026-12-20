@@ -10,6 +10,7 @@
         "url": "https://en.wikipedia.org/wiki/Rajah_Caruth"
       },
       "birthDate": "2002-06-11",
+      "birthPlace": "Atlanta, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Rajah_Caruth_Las_Vegas_Fall_2026.jpg/500px-Rajah_Caruth_Las_Vegas_Fall_2026.jpg",
@@ -22,27 +23,24 @@
       "career": [
         {
           "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
+          "series": "NASCAR Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Spire Motorsports",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "NASCAR O'Reilly Auto Parts Series",
           "seriesId": "nascar-xfinity",
+          "team": "JR Motorsports Jordan Anderson Racing",
           "pos": 12,
           "points": 2224,
           "races": 33,
           "wins": 0,
-          "podiums": 1,
-          "poles": 2,
-          "source": "app"
-        },
-        {
-          "season": 2026,
-          "series": "NASCAR Craftsman Truck Series",
-          "seriesId": "nascar-truck",
-          "pos": 100,
-          "points": 0,
-          "races": 2,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -185,7 +183,7 @@
           "url": "https://www.rajahcaruth.com"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T21:05:37Z"
     },
     {
       "id": "estep-trenton",

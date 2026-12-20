@@ -23,27 +23,24 @@
       "career": [
         {
           "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "TRICON Garage",
+          "points": 0,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "NASCAR O'Reilly Auto Parts Series",
           "seriesId": "nascar-xfinity",
+          "team": "Joe Gibbs Racing",
           "pos": 8,
           "points": 2314,
           "races": 33,
           "wins": 2,
-          "podiums": 4,
-          "poles": 1,
-          "source": "app"
-        },
-        {
-          "season": 2026,
-          "series": "NASCAR Craftsman Truck Series",
-          "seriesId": "nascar-truck",
-          "pos": 104,
-          "points": 0,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -478,7 +475,7 @@
           "url": "https://www.facebook.com/brandonjonesracing"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T21:05:37Z"
     },
     {
       "id": "cal-crutchlow",

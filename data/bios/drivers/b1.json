@@ -1007,6 +1007,7 @@
         "url": "https://en.wikipedia.org/wiki/Brent_Crews"
       },
       "birthDate": "2008-03-29",
+      "birthPlace": "Hickory, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://www.nascar.com/wp-content/uploads/sites/7/2026/02/24/Brent-Crews-2-1.png",
@@ -1018,7 +1019,8 @@
         {
           "season": 2026,
           "series": "ASA STARS National Tour",
-          "pos": 50,
+          "team": "Casey Caudill",
+          "pos": 57,
           "points": 46,
           "races": 1,
           "wins": 0,
@@ -1040,9 +1042,39 @@
           "seriesId": "nascar-xfinity",
           "team": "Joe Gibbs Racing",
           "pos": 13,
-          "points": 758,
-          "races": 24,
+          "points": 878,
+          "races": 29,
           "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "Trans-Am Series - TA2",
+          "team": "Brent Crews Motorsports",
+          "pos": 21,
+          "points": 186,
+          "races": 2,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ARCA Menards Series West",
+          "team": "Joe Gibbs Racing",
+          "pos": 24,
+          "points": 96,
+          "races": 2,
+          "wins": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ARCA Menards Series East",
+          "team": "Joe Gibbs Racing",
+          "pos": 7,
+          "points": 262,
+          "races": 5,
+          "wins": 3,
           "source": "wikipedia"
         },
         {
@@ -1063,26 +1095,6 @@
           "points": 365,
           "races": 7,
           "wins": 3,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2025,
-          "series": "ARCA Menards Series East",
-          "team": "Joe Gibbs Racing",
-          "pos": 7,
-          "points": 262,
-          "races": 5,
-          "wins": 3,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2025,
-          "series": "ARCA Menards Series West",
-          "team": "Joe Gibbs Racing",
-          "pos": 24,
-          "points": 96,
-          "races": 2,
-          "wins": 2,
           "source": "wikipedia"
         },
         {
@@ -1108,43 +1120,13 @@
           "source": "wikipedia"
         },
         {
-          "season": 2025,
+          "season": 2024,
           "series": "Trans-Am Series - TA2",
-          "team": "Brent Crews Motorsports",
-          "pos": 21,
-          "points": 186,
-          "races": 2,
-          "wins": 1,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2024,
-          "series": "ARCA Menards Series",
-          "team": "Venturini Motorsports",
-          "pos": 27,
-          "points": 160,
+          "team": "Nitro Motorsports",
+          "pos": 13,
+          "points": 367,
           "races": 4,
-          "wins": 1,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2024,
-          "series": "ARCA Menards Series East",
-          "team": "Venturini Motorsports",
-          "pos": 53,
-          "points": 28,
-          "races": 1,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2024,
-          "series": "ARCA Menards Series West",
-          "team": "Venturini Motorsports",
-          "pos": 25,
-          "points": 102,
-          "races": 3,
-          "wins": 0,
+          "wins": 2,
           "source": "wikipedia"
         },
         {
@@ -1159,42 +1141,32 @@
         },
         {
           "season": 2024,
-          "series": "Trans-Am Series - TA2",
-          "team": "Nitro Motorsports",
-          "pos": 13,
-          "points": 367,
-          "races": 4,
-          "wins": 2,
+          "series": "ARCA Menards Series West",
+          "team": "Venturini Motorsports",
+          "pos": 25,
+          "points": 102,
+          "races": 3,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
-          "season": 2023,
+          "season": 2024,
+          "series": "ARCA Menards Series East",
+          "team": "Venturini Motorsports",
+          "pos": 53,
+          "points": 28,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
           "series": "ARCA Menards Series",
           "team": "Venturini Motorsports",
           "pos": 27,
-          "points": 166,
+          "points": 160,
           "races": 4,
           "wins": 1,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2023,
-          "series": "CARS Late Model Stock Car Tour",
-          "team": "Lee Faulk Racing",
-          "pos": 45,
-          "points": 25,
-          "races": 2,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2023,
-          "series": "CARS Pro Late Model Tour",
-          "team": "Donnie Wilson Racing",
-          "pos": 18,
-          "points": 114,
-          "races": 3,
-          "wins": 0,
           "source": "wikipedia"
         },
         {
@@ -1209,13 +1181,33 @@
           "source": "wikipedia"
         },
         {
-          "season": 2022,
+          "season": 2023,
           "series": "CARS Pro Late Model Tour",
           "team": "Donnie Wilson Racing",
-          "pos": 16,
-          "points": 66,
+          "pos": 18,
+          "points": 114,
           "races": 3,
           "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "CARS Late Model Stock Car Tour",
+          "team": "Lee Faulk Racing",
+          "pos": 45,
+          "points": 25,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series",
+          "team": "Venturini Motorsports",
+          "pos": 27,
+          "points": 166,
+          "races": 4,
+          "wins": 1,
           "source": "wikipedia"
         },
         {
@@ -1227,6 +1219,16 @@
           "races": 12,
           "wins": 3,
           "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "CARS Pro Late Model Tour",
+          "team": "Donnie Wilson Racing",
+          "pos": 16,
+          "points": 66,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
         }
       ],
       "titles": [
@@ -1235,7 +1237,7 @@
           "series": "Trans-Am Series - TA2"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T21:05:37Z"
     },
     {
       "id": "fukuzumi-nirei",

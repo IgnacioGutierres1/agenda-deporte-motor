@@ -891,6 +891,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Luke_Fenhaus"
       },
+      "birthDate": "2004-04-08",
+      "birthPlace": "Wausau, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Luke_Fenhaus_%28cropped%29.jpg/500px-Luke_Fenhaus_%28cropped%29.jpg",
@@ -903,18 +905,134 @@
       "career": [
         {
           "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
+          "series": "ASA STARS National Tour",
+          "team": "Luke Fenhaus Racing",
+          "pos": 54,
+          "points": 51,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "NASCAR O'Reilly Auto Parts Series",
           "seriesId": "nascar-xfinity",
+          "team": "Hettinger Racing",
           "pos": 51,
           "points": 31,
           "races": 2,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ASA STARS National Tour",
+          "team": "Luke Fenhaus Racing",
+          "pos": 28,
+          "points": 122,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "ThorSport Racing",
+          "pos": 27,
+          "points": 231,
+          "races": 12,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ARCA Menards Series East",
+          "team": "Pinnacle Racing Group",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "ThorSport Racing",
+          "pos": 37,
+          "points": 72,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ASA STARS National Tour",
+          "team": "Luke Fenhaus Racing",
+          "pos": 21,
+          "points": 173,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series East",
+          "team": "Pinnacle Racing Group",
+          "pos": 2,
+          "points": 412,
+          "races": 8,
+          "wins": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series",
+          "team": "Pinnacle Racing Group",
+          "pos": 30,
+          "points": 143,
+          "races": 4,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "CARS Pro Late Model Tour",
+          "team": "Highland Motorsports",
+          "pos": 1,
+          "points": 366,
+          "races": 12,
+          "wins": 0,
+          "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "CARS Late Model Stock Car Tour",
+          "team": "Luke Fenhaus Racing",
+          "pos": 78,
+          "points": 5,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "SRX Series",
+          "pos": 15,
+          "points": 41,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "titles": [
+        {
+          "season": 2022,
+          "series": "CARS Pro Late Model Tour"
+        }
+      ],
+      "updatedAt": "2026-12-20T21:05:37Z"
     }
   ]
 }

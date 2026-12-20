@@ -880,6 +880,7 @@
         "url": "https://en.wikipedia.org/wiki/Taylor_Gray_(racing_driver)"
       },
       "birthDate": "2005-03-25",
+      "birthPlace": "Artesia, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Taylor_Gray_%2853642374912%29_%28cropped%29.jpg/500px-Taylor_Gray_%2853642374912%29_%28cropped%29.jpg",
@@ -896,19 +897,20 @@
           "seriesId": "nascar-truck",
           "team": "TRICON Garage",
           "points": 0,
+          "races": 1,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
+          "series": "NASCAR O'Reilly Auto Parts Series",
           "seriesId": "nascar-xfinity",
+          "team": "Joe Gibbs Racing",
           "pos": 9,
           "points": 2300,
           "races": 33,
           "wins": 1,
-          "podiums": 3,
-          "poles": 1,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -1122,7 +1124,7 @@
           "url": "http://taylorgrayracing.com"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T21:05:37Z"
     },
     {
       "id": "hanson-phil",

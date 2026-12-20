@@ -602,6 +602,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Patrick_Emerling"
       },
+      "birthDate": "1992-09-19",
+      "birthPlace": "Orchard Park, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Patrick_emerling_%2852242307265%29_%28cropped%29.jpg/500px-Patrick_emerling_%2852242307265%29_%28cropped%29.jpg",
@@ -614,30 +616,393 @@
       "career": [
         {
           "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
-          "seriesId": "nascar-xfinity",
-          "pos": 78,
-          "points": 0,
-          "races": 4,
+          "series": "SMART Modified Tour",
+          "team": "USNEPower Motorsports",
+          "pos": 26,
+          "points": 93,
+          "races": 1,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "SMART Modified Tour",
+          "team": "PSR Racing",
+          "pos": 26,
+          "points": 93,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "USNEPower Motorsports",
+          "pos": 1,
+          "points": 643,
+          "races": 16,
+          "wins": 5,
+          "champion": true,
+          "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
+          "team": "Team Reaume",
           "pos": 91,
           "points": 2,
           "races": 1,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "NASCAR O'Reilly Auto Parts Series",
+          "seriesId": "nascar-xfinity",
+          "team": "RSS Racing",
+          "points": 0,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Rich Gautreau",
+          "pos": 5,
+          "points": 584,
+          "races": 16,
+          "wins": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Henderson Motorsports",
+          "pos": 38,
+          "points": 49,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Spire Motorsports",
+          "pos": 38,
+          "points": 49,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "SS-Green Light Racing",
+          "points": 0,
+          "races": 9,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Rich Gautreau",
+          "pos": 3,
+          "points": 635,
+          "races": 16,
+          "wins": 3,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ARCA Menards Series",
+          "team": "SS-Green Light Racing",
+          "pos": 93,
+          "points": 27,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "SS-Green Light Racing",
+          "pos": 35,
+          "points": 150,
+          "races": 19,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 17,
+          "points": 277,
+          "races": 7,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Joe Stearns",
+          "pos": 17,
+          "points": 277,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series",
+          "team": "Emerling-Gase Motorsports",
+          "pos": 97,
+          "points": 28,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Emerling-Gase Motorsports",
+          "pos": 34,
+          "points": 164,
+          "races": 17,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 11,
+          "points": 380,
+          "races": 12,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Emerling-Gase Motorsports",
+          "pos": 41,
+          "points": 125,
+          "races": 10,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Emerling-Gase Motorsports with B. J. McLeod Motorsports",
+          "pos": 41,
+          "points": 125,
+          "races": 0,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 2,
+          "points": 543,
+          "races": 14,
+          "wins": 3,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Our Motorsports",
+          "pos": 60,
+          "points": 25,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2020,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 16,
+          "points": 229,
+          "races": 8,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2020,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Our Motorsports",
+          "pos": 64,
+          "points": 8,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 8,
+          "points": 484,
+          "races": 16,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 28,
+          "points": 207,
+          "races": 6,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 28,
+          "points": 167,
+          "races": 5,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Copp Motorsports",
+          "pos": 55,
+          "points": 25,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 25,
+          "points": 228,
+          "races": 6,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 5,
+          "points": 515,
+          "races": 15,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 10,
+          "points": 419,
+          "races": 13,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2013,
+          "series": "NASCAR Whelen Southern Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 30,
+          "points": 38,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2013,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 21,
+          "points": 327,
+          "races": 11,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Whelen Southern Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 36,
+          "points": 38,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 14,
+          "points": 398,
+          "races": 13,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Marcy Putnam",
+          "pos": 14,
+          "points": 398,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2011,
+          "series": "NASCAR Whelen Southern Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 22,
+          "points": 496,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2011,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Emerling Motorsports",
+          "pos": 13,
+          "points": 1859,
+          "races": 16,
+          "wins": 0,
+          "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "titles": [
+        {
+          "season": 2026,
+          "series": "NASCAR Whelen Modified Tour"
+        }
+      ],
+      "updatedAt": "2026-12-20T21:05:37Z"
     },
     {
       "id": "gotz-maximilian",
