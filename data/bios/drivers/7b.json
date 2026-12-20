@@ -220,6 +220,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Takuro_Shinohara"
       },
+      "birthDate": "1994-11-20",
+      "birthPlace": "Yokohama, Japón",
       "nationality": "Japón",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Shinohara_Sepang_25.png",
@@ -235,6 +237,13 @@
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu",
           "team": "Team ZeroOne",
+          "pos": 1,
+          "points": 144.5,
+          "races": 6,
+          "wins": 3,
+          "podiums": 5,
+          "poles": 0,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -618,6 +627,11 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "Super Taikyu - ST-Z",
+          "seriesId": "super-taikyu"
+        },
+        {
           "season": 2020,
           "series": "TCR Japan - Saturday Series"
         },
@@ -636,7 +650,7 @@
           "url": "https://www.facebook.com/100003839096578"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     }
   ]
 }

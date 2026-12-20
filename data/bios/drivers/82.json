@@ -9,6 +9,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Tsubasa_Kondo"
       },
+      "birthDate": "1989-04-30",
+      "birthPlace": "Nagaoka, Japón",
       "nationality": "Japón",
       "career": [
         {
@@ -40,18 +42,39 @@
           "season": 2026,
           "series": "TGR GR86/BRZ Cup",
           "team": "Recaro Racing Team",
+          "pos": 7,
+          "points": 36,
+          "races": 6,
+          "wins": 1,
+          "podiums": 2,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
           "season": 2026,
-          "series": "SUPER GT (GT300)",
-          "seriesId": "super-gt",
-          "team": "D’station Racing",
-          "pos": 32,
-          "points": 11,
-          "races": 1,
+          "series": "Super Taikyu - ST-X",
+          "seriesId": "super-taikyu",
+          "team": "D'station Racing",
+          "pos": 4,
+          "points": 108,
+          "races": 2,
           "wins": 0,
-          "source": "app"
+          "podiums": 0,
+          "poles": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Super GT - GT300",
+          "seriesId": "super-gt",
+          "team": "D'station Racing",
+          "pos": 33,
+          "points": 11,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -568,7 +591,7 @@
           "series": "JAF Formula 4 - East Series"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     }
   ]
 }

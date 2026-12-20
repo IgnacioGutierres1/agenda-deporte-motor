@@ -10,6 +10,7 @@
         "url": "https://en.wikipedia.org/wiki/Bryce_Aron"
       },
       "birthDate": "2003-09-30",
+      "birthPlace": "Winnetka, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Aron_Wins_at_Hungaroring.jpg/500px-Aron_Wins_at_Hungaroring.jpg",
@@ -270,7 +271,7 @@
           "series": "Champion of Cadwell"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     },
     {
       "id": "cory-roper",
@@ -316,6 +317,7 @@
         "url": "https://en.wikipedia.org/wiki/Shunsuke_Kohno"
       },
       "birthDate": "1995-09-12",
+      "birthPlace": "Tokio, Japón",
       "nationality": "Japón",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Kohno_Sepang_25.png",
@@ -331,6 +333,11 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "GR Team Spirit",
+          "points": 0,
+          "races": 4,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -390,6 +397,10 @@
           "seriesId": "super-taikyu",
           "team": "GR Team Spirit",
           "points": 0,
+          "races": 3,
+          "wins": 1,
+          "podiums": 2,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -677,7 +688,7 @@
           "seriesId": "super-taikyu"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     },
     {
       "id": "mini-tyrrell",

@@ -1990,24 +1990,38 @@
           "series": "Super Taikyu - ST-4",
           "seriesId": "super-taikyu",
           "team": "Endless Sports",
+          "pos": 3,
+          "points": 103.75,
+          "races": 6,
+          "wins": 1,
+          "podiums": 5,
+          "poles": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Super GT - GT300",
+          "seriesId": "super-gt",
+          "team": "K2 R&D LEON Racing",
+          "pos": 5,
+          "points": 65,
+          "races": 8,
+          "wins": 0,
+          "podiums": 2,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "TGR GR86/BRZ Cup",
           "team": "OTG Motor Sports",
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "SUPER GT (GT300)",
-          "seriesId": "super-gt",
-          "team": "K2 R&D Leon Racing",
-          "pos": 5,
-          "points": 65,
-          "races": 8,
+          "pos": 3,
+          "points": 54,
+          "races": 7,
           "wins": 0,
-          "source": "app"
+          "podiums": 2,
+          "poles": 3,
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -2028,6 +2042,12 @@
           "series": "Super Taikyu - ST-4",
           "seriesId": "super-taikyu",
           "team": "Endless Sports",
+          "pos": 2,
+          "points": 125,
+          "races": 6,
+          "wins": 2,
+          "podiums": 5,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -2071,6 +2091,13 @@
           "series": "Super Taikyu - ST-4",
           "seriesId": "super-taikyu",
           "team": "Endless Sports",
+          "pos": 1,
+          "points": 134,
+          "races": 6,
+          "wins": 2,
+          "podiums": 6,
+          "poles": 0,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -2292,6 +2319,11 @@
         },
         {
           "season": 2024,
+          "series": "Super Taikyu - ST-4",
+          "seriesId": "super-taikyu"
+        },
+        {
+          "season": 2024,
           "series": "TGR GR86/BRZ Cup"
         },
         {
@@ -2306,7 +2338,7 @@
           "url": "https://x.com/s_togo_rcd"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     }
   ]
 }

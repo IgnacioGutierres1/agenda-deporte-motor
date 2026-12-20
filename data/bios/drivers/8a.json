@@ -4267,10 +4267,12 @@
       "id": "ryuichiro-tomita",
       "wikidata": "Q55542152",
       "summary": {
-        "text": "Ryuichiro Tomita (富田 竜一郎, Tomita Ryūichirō; born 28 October 1988 in Tokyo) is a Japanese racing driver set to compete for GAINER in Super GT and Team ZeroOne in Super Taikyu.",
+        "text": "Ryuichiro Tomita (富田 竜一郎, Tomita Ryūichirō; born 28 October 1988 in Tokyo) is a Japanese racing driver who last competed for GAINER in Super GT and Team ZeroOne in Super Taikyu.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Ryuichiro_Tomita"
       },
+      "birthDate": "1988-10-28",
+      "birthPlace": "Tokio, Japón",
       "nationality": "Japón",
       "career": [
         {
@@ -4291,6 +4293,13 @@
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu",
           "team": "Team ZeroOne",
+          "pos": 1,
+          "points": 144.5,
+          "races": 7,
+          "wins": 3,
+          "podiums": 4,
+          "poles": 0,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -4792,6 +4801,11 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "Super Taikyu - ST-Z",
+          "seriesId": "super-taikyu"
+        },
+        {
           "season": 2020,
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu"
@@ -4810,7 +4824,7 @@
           "series": "GT-R Prestige Cup"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     }
   ]
 }

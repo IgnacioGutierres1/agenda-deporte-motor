@@ -1736,6 +1736,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Takamitsu_Matsui"
       },
+      "birthDate": "1987-12-15",
+      "birthPlace": "Fukuyama, Japón",
       "nationality": "Japón",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Matsui_Takamitsu_2026_FSW.jpg",
@@ -1751,6 +1753,11 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "GR Team ORC Field",
+          "points": 0,
+          "races": 5,
+          "wins": 2,
+          "podiums": 4,
+          "poles": 2,
           "source": "wikipedia"
         },
         {
@@ -1770,6 +1777,12 @@
           "season": 2026,
           "series": "TGR GR86/BRZ Cup",
           "team": "Netz Toyama Racing",
+          "pos": 5,
+          "points": 44,
+          "races": 7,
+          "wins": 0,
+          "podiums": 2,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1777,6 +1790,11 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "GR Team Spirit",
+          "points": 0,
+          "races": 5,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -1828,6 +1846,11 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "GR Team Spirit",
+          "points": 0,
+          "races": 5,
+          "wins": 5,
+          "podiums": 5,
+          "poles": 4,
           "source": "wikipedia"
         },
         {
@@ -2378,7 +2401,7 @@
           "url": "https://www.facebook.com/takamitsu.matsui"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     },
     {
       "id": "matt-wilson",

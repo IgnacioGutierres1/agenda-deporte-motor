@@ -3234,6 +3234,7 @@
         "url": "https://en.wikipedia.org/wiki/Yuui_Tsutsumi"
       },
       "birthDate": "1995-09-09",
+      "birthPlace": "Prefectura de Kanagawa, Japón",
       "nationality": "Japón",
       "career": [
         {
@@ -3254,12 +3255,24 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "Mazda Spirit Racing",
+          "points": 0,
+          "races": 5,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "TGR GR86/BRZ Cup",
           "team": "T by Two CABANA Racing",
+          "pos": 1,
+          "points": 98,
+          "races": 7,
+          "wins": 1,
+          "podiums": 5,
+          "poles": 0,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -3292,6 +3305,11 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "Mazda Spirit Racing",
+          "points": 0,
+          "races": 4,
+          "wins": 0,
+          "podiums": 3,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -3325,6 +3343,11 @@
           "series": "Super Taikyu - ST-Q",
           "seriesId": "super-taikyu",
           "team": "Mazda Spirit Racing",
+          "points": 0,
+          "races": 5,
+          "wins": 1,
+          "podiums": 2,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -3369,6 +3392,8 @@
           "series": "Super Taikyū - ST-Q",
           "seriesId": "super-taikyu",
           "team": "Mazda Spirit Racing",
+          "points": 0,
+          "races": 5,
           "source": "wikipedia"
         },
         {
@@ -3464,6 +3489,7 @@
           "series": "Super GT - GT300",
           "seriesId": "super-gt",
           "team": "Max Racing",
+          "points": 0,
           "races": 1,
           "wins": 0,
           "podiums": 0,
@@ -3524,11 +3550,15 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "TGR GR86/BRZ Cup"
+        },
+        {
           "season": 2025,
           "series": "TGR GR86/BRZ Cup"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     }
   ]
 }

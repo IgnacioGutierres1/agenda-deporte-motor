@@ -1142,7 +1142,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Kazuto_Kotaka"
       },
-      "birthPlace": "Prefectura de Kanagawa, Japón",
+      "birthDate": "1999-04-17",
+      "birthPlace": "Yamato, Japón",
       "nationality": "Japón",
       "career": [
         {
@@ -1605,7 +1606,7 @@
           "series": "Super Formula Lights"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     },
     {
       "id": "kiyoshi-umegaki",
@@ -1617,6 +1618,12 @@
       },
       "birthDate": "2007-12-13",
       "career": [
+        {
+          "season": 2027,
+          "series": "Eurocup-3",
+          "team": "Griffin Core Campos Racing",
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Super Formula Lights",
@@ -1647,6 +1654,12 @@
           "series": "Super Taikyu - ST-2",
           "seriesId": "super-taikyu",
           "team": "KTMS",
+          "pos": 4,
+          "points": 82.25,
+          "races": 5,
+          "wins": 0,
+          "podiums": 3,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1654,7 +1667,8 @@
           "series": "Macau Grand Prix",
           "seriesId": "macau-gp",
           "team": "TOM'S Racing",
-          "races": 0,
+          "pos": 20,
+          "races": 1,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
@@ -1715,7 +1729,7 @@
           "series": "Formula Regional Japanese Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     },
     {
       "id": "luca-stolz",

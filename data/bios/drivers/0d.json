@@ -628,6 +628,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Reimei_Ito"
       },
+      "birthDate": "2000-06-30",
+      "birthPlace": "Prefectura de Hyōgo, Japón",
       "career": [
         {
           "season": 2026,
@@ -659,6 +661,13 @@
           "series": "Super Taikyu - ST-2",
           "seriesId": "super-taikyu",
           "team": "Endless Sports",
+          "pos": 1,
+          "points": 117,
+          "races": 6,
+          "wins": 2,
+          "podiums": 4,
+          "poles": 0,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -703,6 +712,12 @@
           "series": "Super Taikyu – ST-2",
           "seriesId": "super-taikyu",
           "team": "Endless Sports",
+          "pos": 3,
+          "points": 98,
+          "races": 6,
+          "wins": 0,
+          "podiums": 4,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -859,6 +874,11 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "Super Taikyu - ST-2",
+          "seriesId": "super-taikyu"
+        },
+        {
           "season": 2024,
           "series": "Porsche Carrera Cup Japan"
         },
@@ -874,7 +894,7 @@
           "url": "https://www.instagram.com/reimei_ito/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     }
   ]
 }

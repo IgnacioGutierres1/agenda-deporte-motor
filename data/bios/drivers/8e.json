@@ -306,7 +306,7 @@
         "url": "https://en.wikipedia.org/wiki/Yuya_Motojima"
       },
       "birthDate": "1991-04-10",
-      "birthPlace": "prefectura de Fukuoka, Japón",
+      "birthPlace": "Nakama, Japón",
       "nationality": "Japón",
       "career": [
         {
@@ -314,6 +314,13 @@
           "series": "Super Taikyu - ST-X",
           "seriesId": "super-taikyu",
           "team": "TKRI",
+          "pos": 1,
+          "points": 105.5,
+          "races": 5,
+          "wins": 2,
+          "podiums": 3,
+          "poles": 0,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -371,6 +378,12 @@
           "series": "Super Taikyu - ST-X",
           "seriesId": "super-taikyu",
           "team": "TKRI",
+          "pos": 2,
+          "points": 103.5,
+          "races": 1,
+          "wins": 1,
+          "podiums": 1,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -910,6 +923,11 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "Super Taikyu - ST-X",
+          "seriesId": "super-taikyu"
+        },
+        {
           "season": 2024,
           "series": "Super GT - GT300",
           "seriesId": "super-gt"
@@ -944,7 +962,7 @@
           "url": "https://www.instagram.com/yuya_motojima/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T03:40:49Z"
     }
   ]
 }
