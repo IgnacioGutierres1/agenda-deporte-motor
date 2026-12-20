@@ -276,6 +276,12 @@
       "birthPlace": "Werris Creek, Australia",
       "career": [
         {
+          "season": 2027,
+          "series": "Bathurst 12 Hour",
+          "team": "Optimum Motorsport",
+          "source": "wikipedia"
+        },
+        {
           "season": 2026,
           "series": "Bathurst 12 Hour",
           "team": "Optimum Motorsport",
@@ -322,6 +328,19 @@
         },
         {
           "season": 2026,
+          "series": "GT World Challenge Australia – Pro-Am",
+          "seriesId": "gtwc-australia",
+          "team": "Team BRM",
+          "pos": 17,
+          "points": 28,
+          "races": 6,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "GT World Challenge Europe Endurance Cup",
           "seriesId": "gtwc-europe",
           "team": "2 Seas Motorsport",
@@ -356,14 +375,6 @@
           "podiums": 0,
           "poles": 0,
           "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Fanatec GT World Challenge Australia (Pro-Am)",
-          "seriesId": "gtwc-australia",
-          "pos": 16,
-          "points": 28,
-          "source": "app"
         },
         {
           "season": 2025,
@@ -632,7 +643,7 @@
           "series": "New South Wales Formula Race Car Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T16:50:23Z"
     },
     {
       "id": "james-winslow",

@@ -2261,6 +2261,7 @@
       },
       "birthDate": "1999-01-25",
       "birthPlace": "Saint-Maurice, Francia",
+      "nationality": "Francia",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Rousset_seconde_place_%C3%A0_Silverstone_en_Angleterre.jpg",
         "width": 480,
@@ -2270,6 +2271,13 @@
         "page": "https://commons.wikimedia.org/wiki/File:Rousset_seconde_place_%C3%A0_Silverstone_en_Angleterre.jpg"
       },
       "career": [
+        {
+          "season": 2027,
+          "series": "European Le Mans Series – LMP2 Pro",
+          "seriesId": "elms",
+          "team": "Forestier Racing by Panis",
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "European Le Mans Series – LMP2",
@@ -2486,7 +2494,7 @@
           "series": "Trophée MitJet 2L France"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-20T16:50:23Z"
     },
     {
       "id": "salih-yoluc",
