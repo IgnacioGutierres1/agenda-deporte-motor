@@ -370,7 +370,7 @@
       "id": "breidinger-toni",
       "wikidata": "Q81688355",
       "summary": {
-        "text": "Antoinette Marie Breidinger (born July 14, 1999) is an American professional stock car racing driver and model. She last competed part-time in the NASCAR Craftsman Truck Series, driving the No. 26/27 Chevrolet Silverado RST for Rackley W.A.R., and the No. 20 Chevrolet Silverado RST for McAnally–Hilgemann Racing. Breidinger is the first female Arab-American driver to compete in NASCAR, being of Lebanese and German descent.",
+        "text": "Antoinette Marie Breidinger (born July 14, 1999) is an American professional stock car racing driver and model. She competes part-time in the NASCAR Truck Series, driving the No. 67 Chevrolet Silverado RST for Freedom Racing Enterprises. Breidinger is the first female Arab-American driver to compete in NASCAR, being of Lebanese and German descent.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Toni_Breidinger"
       },
@@ -388,15 +388,217 @@
       "career": [
         {
           "season": 2026,
+          "series": "IHRA Pro Late Model Series",
+          "team": "Dexter Canipe Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
+          "team": "Rackley W.A.R.",
           "pos": 45,
           "points": 59,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "McAnally–Hilgemann Racing",
+          "pos": 45,
+          "points": 59,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Tricon Garage",
+          "pos": 23,
+          "points": 291,
+          "races": 25,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ARCA Menards Series West",
+          "team": "Venturini Motorsports",
+          "pos": 49,
+          "points": 35,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ARCA Menards Series East",
+          "team": "Venturini Motorsports",
+          "pos": 10,
+          "points": 240,
+          "races": 6,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ARCA Menards Series",
+          "team": "Venturini Motorsports",
+          "pos": 4,
+          "points": 837,
+          "races": 20,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Tricon Garage",
+          "pos": 69,
+          "points": 10,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series West",
+          "team": "Venturini Motorsports",
+          "pos": 35,
+          "points": 55,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series East",
+          "team": "Venturini Motorsports",
+          "pos": 18,
+          "points": 143,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "ARCA Menards Series",
+          "team": "Venturini Motorsports",
+          "pos": 9,
+          "points": 489,
+          "races": 13,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Tricon Garage",
+          "pos": 38,
+          "points": 55,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "ARCA Menards Series West",
+          "team": "Venturini Motorsports",
+          "pos": 58,
+          "points": 29,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "ARCA Menards Series East",
+          "team": "Venturini Motorsports",
+          "pos": 16,
+          "points": 143,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "ARCA Menards Series",
+          "team": "Venturini Motorsports",
+          "pos": 6,
+          "points": 824,
+          "races": 20,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "ARCA Menards Series West",
+          "team": "Young's Motorsports",
+          "pos": 54,
+          "points": 14,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "ARCA Menards Series West",
+          "team": "Venturini Motorsports",
+          "pos": 54,
+          "points": 14,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "ARCA Menards Series",
+          "team": "Young's Motorsports",
+          "pos": 13,
+          "points": 258,
           "races": 5,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "ARCA Menards Series",
+          "team": "Venturini Motorsports",
+          "pos": 13,
+          "points": 258,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "CARS Super Late Model Tour",
+          "team": "GMS Racing",
+          "pos": 43,
+          "points": 18,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "ARCA Racing Series",
+          "team": "Venturini Motorsports",
+          "pos": 42,
+          "points": 490,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
         }
       ],
       "links": [
@@ -425,7 +627,7 @@
           "url": "https://www.tiktok.com/@tonibreidinger"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T03:58:14Z"
     },
     {
       "id": "casey-mears",
@@ -1025,6 +1227,7 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Stefan_Parsons"
       },
+      "birthPlace": "Cornelius, Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Stefan_parsons_%2852240837592%29_%28cropped%29.jpg/500px-Stefan_parsons_%2852240837592%29_%28cropped%29.jpg",
         "width": 480,
@@ -1367,7 +1570,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T03:58:14Z"
     }
   ]
 }

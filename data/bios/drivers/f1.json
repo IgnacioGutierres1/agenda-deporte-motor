@@ -913,6 +913,7 @@
         "url": "https://en.wikipedia.org/wiki/Parker_Retzlaff"
       },
       "birthDate": "2003-05-21",
+      "birthPlace": "Rhinelander, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Parker_retzlaff_%2852703646183%29_%28cropped%29.jpg/500px-Parker_retzlaff_%2852703646183%29_%28cropped%29.jpg",
@@ -925,15 +926,14 @@
       "career": [
         {
           "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
+          "series": "NASCAR O'Reilly Auto Parts Series",
           "seriesId": "nascar-xfinity",
+          "team": "Viking Motorsports",
           "pos": 11,
           "points": 2263,
           "races": 33,
           "wins": 0,
-          "podiums": 2,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2026,
@@ -1092,7 +1092,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T03:58:14Z"
     }
   ]
 }

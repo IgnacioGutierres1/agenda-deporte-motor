@@ -44,6 +44,7 @@
         "url": "https://en.wikipedia.org/wiki/Patrick_Staropoli"
       },
       "birthDate": "1989-11-10",
+      "birthPlace": "Plantation, Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Patrick_Staropoli_2024_2_%28cropped%29.jpg/500px-Patrick_Staropoli_2024_2_%28cropped%29.jpg",
         "width": 480,
@@ -57,25 +58,32 @@
           "season": 2026,
           "series": "ARCA Menards Series West",
           "team": "Bill McAnally Racing",
+          "pos": 51,
+          "points": 39,
+          "races": 1,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "ARCA Menards Series",
           "team": "Rick Ware Racing",
+          "pos": 118,
+          "points": 22,
+          "races": 1,
+          "wins": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
-          "series": "NASCAR O'Reilly Auto Parts Series (ex Xfinity)",
+          "series": "NASCAR O'Reilly Auto Parts Series",
           "seriesId": "nascar-xfinity",
+          "team": "Big Machine Racing",
           "pos": 23,
           "points": 444,
           "races": 33,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -210,7 +218,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T03:58:14Z"
     },
     {
       "id": "shinohara-takuro",

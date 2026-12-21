@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Asian Le Mans Series
 BEGIN:VEVENT
 UID:926ea1888f5e1e2e@agendadeportemotor.local
-DTSTAMP:20261117T181836Z
+DTSTAMP:20261221T035814Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:Asian Le Mans Series (Jerez-Ángel Nieto) - 4 Hours of Jerez (horar
@@ -16,6 +16,21 @@ DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
   https://www.asianlemansseries.com/en/season/2026\nDónde verlo:\nYouTube 
  Asian Le Mans Series: https://www.youtube.com/@AsianLeMansSeries
 LOCATION:Jerez-Ángel Nieto\, España
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:926ea2888f5e1fe1@agendadeportemotor.local
+DTSTAMP:20261221T035814Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Asian Le Mans Series (Autódromo Internacional do Algarve) - 4 Hour
+ s of Portimão (horarios a confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión habitual: YouTube Asian Le Mans Series\nFuente:
+  https://www.asianlemansseries.com/en/season/2026\nDónde verlo:\nYouTube 
+ Asian Le Mans Series: https://www.youtube.com/@AsianLeMansSeries
+LOCATION:Autódromo Internacional do Algarve\, Portugal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
