@@ -107,6 +107,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Kerong_Li"
       },
+      "birthDate": "2001-08-03",
+      "birthPlace": "Xi'an, República Popular China",
       "nationality": "Estados Unidos",
       "career": [
         {
@@ -208,12 +210,24 @@
           "season": 2026,
           "series": "China GT Championship – GTS",
           "team": "Phantom Global Racing",
+          "pos": 32,
+          "points": 10,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "China GT Championship – GTS Pro-Am",
           "team": "Phantom Global Racing",
+          "pos": 17,
+          "points": 24,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -246,12 +260,24 @@
           "season": 2026,
           "series": "China GT Championship – GT3",
           "team": "Absolute Racing",
+          "pos": 45,
+          "points": 1,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "China GT Championship – GT3 Am",
           "team": "Absolute Racing",
+          "pos": 12,
+          "points": 39,
+          "races": 3,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -606,7 +632,7 @@
           "seriesId": "24h-series"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T22:23:06Z"
     },
     {
       "id": "luca-marini",

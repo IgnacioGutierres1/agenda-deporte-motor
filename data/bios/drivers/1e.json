@@ -821,6 +821,11 @@
           "series": "GT World Challenge Europe Endurance Cup",
           "seriesId": "gtwc-europe",
           "team": "Winward Racing",
+          "points": 0,
+          "races": 5,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1865,7 +1870,7 @@
           "series": "ADAC GT4 Germany"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T22:23:06Z"
     },
     {
       "id": "hofer-max",
@@ -1875,6 +1880,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Max_Hofer"
       },
+      "birthDate": "1999-05-23",
+      "birthPlace": "Viena, Austria",
       "nationality": "Austria",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/International_GT_Open_2022_Spielberg_Nr._3_%281%29.jpg/500px-International_GT_Open_2022_Spielberg_Nr._3_%281%29.jpg",
@@ -2406,7 +2413,7 @@
           "seriesId": "gtwc-europe"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T22:23:06Z"
     },
     {
       "id": "jordan-pepper",

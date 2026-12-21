@@ -3081,17 +3081,31 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Raphael_Rennhofer"
       },
+      "birthDate": "2006-12-26",
+      "birthPlace": "Mödling, Austria",
       "career": [
         {
           "season": 2026,
           "series": "Porsche Endurance Trophy Nürburgring – Cup2",
           "team": "Team Liqui Moly by Black Falcon",
+          "pos": 4,
+          "points": 98.5,
+          "races": 7,
+          "wins": 1,
+          "podiums": 5,
+          "poles": 4,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "Porsche Endurance Trophy Nürburgring – Cup2",
           "team": "Black Falcon",
+          "pos": 4,
+          "points": 98.5,
+          "races": 1,
+          "wins": 1,
+          "podiums": 1,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -3314,7 +3328,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T22:23:06Z"
     }
   ]
 }

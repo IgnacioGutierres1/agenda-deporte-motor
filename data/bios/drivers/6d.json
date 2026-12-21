@@ -1386,6 +1386,7 @@
         "url": "https://en.wikipedia.org/wiki/Ye_Hongli"
       },
       "birthDate": "1992-05-22",
+      "birthPlace": "Luqiao District, República Popular China",
       "nationality": "República Popular China",
       "career": [
         {
@@ -1418,6 +1419,11 @@
           "series": "GT World Challenge Europe Endurance Cup",
           "seriesId": "gtwc-europe",
           "team": "High Class Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1447,8 +1453,15 @@
         },
         {
           "season": 2026,
-          "series": "China GT Championship - GT3",
+          "series": "China GT Championship - GT3 Pro-Am",
           "team": "Winhere Origine Motorsport",
+          "pos": 1,
+          "points": 175.5,
+          "races": 8,
+          "wins": 6,
+          "podiums": 8,
+          "poles": 3,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -2060,6 +2073,10 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "China GT Championship - GT3 Pro-Am"
+        },
+        {
           "season": 2025,
           "series": "GT World Challenge Asia",
           "seriesId": "gtwc-asia"
@@ -2087,7 +2104,7 @@
           "series": "China Touring Car Championship - Super Production"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T22:23:06Z"
     },
     {
       "id": "ray-robb-sting",

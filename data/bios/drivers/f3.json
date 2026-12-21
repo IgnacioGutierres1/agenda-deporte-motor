@@ -682,6 +682,19 @@
       "career": [
         {
           "season": 2026,
+          "series": "GT World Challenge Australia - Pro-Am",
+          "seriesId": "gtwc-australia",
+          "team": "Geyer Valmont Racing by Tigani Motorsport",
+          "pos": 4,
+          "points": 139,
+          "races": 12,
+          "wins": 2,
+          "podiums": 5,
+          "poles": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "GT World Challenge Asia",
           "seriesId": "gtwc-asia",
           "team": "Harmony Racing",
@@ -742,14 +755,6 @@
           "podiums": 0,
           "poles": 0,
           "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Fanatec GT World Challenge Australia (Pro-Am)",
-          "seriesId": "gtwc-australia",
-          "pos": 3,
-          "points": 139,
-          "source": "app"
         },
         {
           "season": 2026,
@@ -1309,6 +1314,7 @@
         {
           "season": 2013,
           "series": "New Zealand Formula Ford Championship",
+          "team": "Leitch Motorsport",
           "pos": 2,
           "points": 987,
           "races": 15,
@@ -1361,7 +1367,7 @@
           "seriesId": "24h-series"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T22:23:06Z"
     },
     {
       "id": "greensmith-gus",
@@ -1643,6 +1649,7 @@
         "url": "https://en.wikipedia.org/wiki/Loris_Spinelli"
       },
       "birthDate": "1995-12-30",
+      "birthPlace": "Atri, Italia",
       "nationality": "Italia",
       "career": [
         {
@@ -2249,7 +2256,7 @@
           "url": "https://www.instagram.com/loris_spinelli/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T22:23:06Z"
     },
     {
       "id": "louis-rousset",
