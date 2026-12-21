@@ -65,18 +65,412 @@
       "career": [
         {
           "season": 2026,
+          "series": "ASA STARS National Tour",
+          "team": "Nexus Racing",
+          "pos": 15,
+          "points": 230,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
+          "team": "Tricon Garage",
           "pos": 64,
           "points": 24,
           "races": 2,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ASA STARS National Tour",
+          "team": "Nexus Racing",
+          "pos": 24,
+          "points": 163,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "CARS Pro Late Model Tour",
+          "team": "Ben Kennedy Racing",
+          "pos": 23,
+          "points": 86,
+          "races": 2,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ARCA Menards Series West",
+          "team": "Cook Racing Technologies",
+          "pos": 57,
+          "points": 32,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "ARCA Menards Series East",
+          "team": "Spraker Racing Enterprises",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "CARS Pro Late Model Tour",
+          "team": "Spencer Davis Motorsports",
+          "pos": 2,
+          "points": 376,
+          "races": 13,
+          "wins": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Cook Racing Technologies",
+          "pos": 65,
+          "points": 20,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "ARCA Menards Series West",
+          "team": "Cook Racing Technologies",
+          "pos": 52,
+          "points": 33,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "SMART Modified Tour",
+          "team": "Spencer Davis Motorsports",
+          "pos": 35,
+          "points": 65,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Spencer Davis Motorsports",
+          "pos": 70,
+          "points": 31,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Roper Racing",
+          "pos": 51,
+          "points": 26,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "SMART Modified Tour",
+          "team": "Spencer Davis Motorsports",
+          "pos": 52,
+          "points": 9,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Spencer Davis Motorsports",
+          "pos": 33,
+          "points": 125,
+          "races": 5,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Spencer Davis Motorsports",
+          "pos": 33,
+          "points": 111,
+          "races": 8,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2020,
+          "series": "NASCAR Gander RV & Outdoors Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Spencer Davis Motorsports",
+          "pos": 24,
+          "points": 225,
+          "races": 14,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "Rette Jones Racing",
+          "pos": 4,
+          "points": 458,
+          "races": 12,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "NASCAR Gander Outdoors Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Rette Jones Racing",
+          "pos": 38,
+          "points": 81,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "NASCAR Gander Outdoors Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Niece Motorsports",
+          "pos": 38,
+          "points": 81,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Danny Watts Racing",
+          "pos": 33,
+          "points": 125,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "Danny Watts Racing",
+          "pos": 9,
+          "points": 426,
+          "races": 12,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Kyle Busch Motorsports",
+          "pos": 30,
+          "points": 141,
+          "races": 5,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "CARS Super Mate Model Tour",
+          "team": "Spencer Davis",
+          "pos": 27,
+          "points": 46,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Danny Watts Racing",
+          "pos": 51,
+          "points": 48,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "Ben Kennedy Racing",
+          "pos": 21,
+          "points": 104,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "Martin-McClure Racing",
+          "pos": 21,
+          "points": 104,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "ARCA Racing Series",
+          "team": "Venturini Motorsports",
+          "pos": 20,
+          "points": 1280,
+          "races": 7,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "CARS Super Late Model Tour",
+          "team": "Greg Marlowe",
+          "pos": 31,
+          "points": 49,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "MDM Motorsports",
+          "pos": 8,
+          "points": 440,
+          "races": 7,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "Davis Racing",
+          "pos": 8,
+          "points": 440,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "Jefferson Pitts Racing",
+          "pos": 8,
+          "points": 440,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "Hattori Racing Enterprises",
+          "pos": 8,
+          "points": 440,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "CARS Super Late Model Tour",
+          "team": "Greg Marlowe",
+          "pos": 65,
+          "points": 9,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "CARS Late Model Stock Car Tour",
+          "team": "Greg Marlowe",
+          "pos": 31,
+          "points": 39,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "David Hill",
+          "pos": 19,
+          "points": 120,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Susan Hill",
+          "pos": 35,
+          "points": 114,
+          "races": 5,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR K&N Pro Series West",
+          "team": "NTS Motorsports",
+          "pos": 70,
+          "points": 17,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR K&N Pro Series East",
+          "team": "NTS Motorsports",
+          "pos": 24,
+          "points": 159,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR Whelen Southern Modified Tour",
+          "team": "David Hill",
+          "pos": 9,
+          "points": 475,
+          "races": 14,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "David Hill",
+          "pos": 26,
+          "points": 105,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T14:15:03Z"
     },
     {
       "id": "dibenedetto-matt",

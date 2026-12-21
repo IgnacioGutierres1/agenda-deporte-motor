@@ -529,16 +529,16 @@
         "url": "https://en.wikipedia.org/wiki/Parker_Eatmon"
       },
       "birthDate": "2006-06-23",
+      "birthPlace": "Wilson, Estados Unidos",
       "nationality": "Estados Unidos",
       "career": [
         {
           "season": 2026,
-          "series": "NASCAR Craftsman Truck Series",
-          "seriesId": "nascar-truck",
-          "team": "Niece Motorsports",
-          "pos": 32,
-          "points": 125,
-          "races": 5,
+          "series": "CARS Pro Late Model Tour",
+          "team": "Hettinger Racing",
+          "pos": 46,
+          "points": 33,
+          "races": 1,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -554,11 +554,12 @@
         },
         {
           "season": 2026,
-          "series": "CARS Pro Late Model Tour",
-          "team": "Hettinger Racing",
-          "pos": 46,
-          "points": 33,
-          "races": 1,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Niece Motorsports",
+          "pos": 32,
+          "points": 125,
+          "races": 5,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -601,7 +602,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T14:15:03Z"
     },
     {
       "id": "fielding-sennan",

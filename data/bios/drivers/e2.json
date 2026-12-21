@@ -234,11 +234,12 @@
       "id": "kris-wright",
       "wikidata": "Q98099380",
       "summary": {
-        "text": "Kristofer Cole Wright (born July 17, 1994) is an American professional stock car racing driver. He last competed full-time in the NASCAR Craftsman Truck Series, driving the No. 81 Chevrolet Silverado RST for McAnally–Hilgemann Racing. He has also previously competed in sports car racing, open-wheel racing, the Euroformula Open Championship, the NASCAR Xfinity Series, and the ARCA Menards Series. Wright is also the 2018 IMSA Prototype Challenge LMP3 class champion.",
+        "text": "Kristofer Cole Wright (born July 17, 1994) is an American professional stock car racing driver. He competes full-time in the NASCAR Truck Series, driving the No. 76 Chevrolet Silverado RST for Freedom Racing Enterprises. He has also previously competed in sports car racing, open-wheel racing, the Euroformula Open Championship, the NASCAR Xfinity Series, and the ARCA Menards Series. Wright is also the 2018 IMSA Prototype Challenge LMP3 class champion.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Kris_Wright"
       },
       "birthDate": "1994-07-17",
+      "birthPlace": "Pittsburgh, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Kris_Wright_Sonoma_2025.jpg/500px-Kris_Wright_Sonoma_2025.jpg",
@@ -253,13 +254,12 @@
           "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
+          "team": "McAnally–Hilgemann Racing",
           "pos": 24,
           "points": 277,
           "races": 25,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -665,7 +665,7 @@
           "url": "https://www.kriswrightmotorsports.com/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T14:15:03Z"
     }
   ]
 }

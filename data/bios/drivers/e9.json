@@ -1903,6 +1903,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Dawson_Sutton"
       },
+      "birthDate": "2006-01-28",
+      "birthPlace": "Lebanon, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://www.nascar.com/wp-content/uploads/sites/7/2026/02/18/Dawson-Sutton-1-1.png",
@@ -1912,16 +1914,10 @@
       },
       "career": [
         {
-          "season": 2027,
-          "series": "NASCAR FedEx Freight Truck Series",
-          "team": "Tricon Garage",
-          "source": "wikipedia"
-        },
-        {
           "season": 2026,
           "series": "ASA STARS National Tour",
           "team": "Rackley W.A.R.",
-          "pos": 16,
+          "pos": 18,
           "points": 207,
           "races": 3,
           "wins": 0,
@@ -1939,22 +1935,22 @@
         },
         {
           "season": 2026,
+          "series": "ARCA Menards Series",
+          "team": "Cook Racing Technologies",
+          "pos": 89,
+          "points": 35,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
           "team": "Rackley W.A.R.",
           "pos": 20,
           "points": 366,
           "races": 22,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "ARCA Menards Series",
-          "team": "Cook Racing Technologies",
-          "pos": 89,
-          "points": 35,
-          "races": 1,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -2001,17 +1997,6 @@
         },
         {
           "season": 2024,
-          "series": "NASCAR Craftsman Truck Series",
-          "seriesId": "nascar-truck",
-          "team": "Rackley W.A.R.",
-          "pos": 33,
-          "points": 130,
-          "races": 7,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2024,
           "series": "ARCA Menards Series East",
           "team": "Hettinger Racing",
           "pos": 61,
@@ -2031,6 +2016,17 @@
           "source": "wikipedia"
         },
         {
+          "season": 2024,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Rackley W.A.R.",
+          "pos": 33,
+          "points": 130,
+          "races": 7,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
           "season": 2023,
           "series": "CARS Pro Late Model Tour",
           "team": "Rackley W.A.R.",
@@ -2041,7 +2037,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T14:15:03Z"
     },
     {
       "id": "kelley-kyle",
@@ -2101,9 +2097,9 @@
           "season": 2026,
           "series": "ASA STARS National Tour",
           "team": "Gearheadz Motorsports",
-          "pos": 16,
-          "points": 173,
-          "races": 2,
+          "pos": 14,
+          "points": 247,
+          "races": 3,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -2113,8 +2109,8 @@
           "seriesId": "nascar-truck",
           "team": "ThorSport Racing",
           "pos": 4,
-          "points": 2090,
-          "races": 19,
+          "points": 2319,
+          "races": 25,
           "wins": 0,
           "source": "wikipedia"
         },
@@ -2307,7 +2303,7 @@
           "url": "http://tymajeskiracing.com/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T14:15:03Z"
     },
     {
       "id": "martins-victor",

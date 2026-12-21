@@ -4,4 +4,18 @@ PRODID:-//Agenda Deporte Motor//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:NASCAR Craftsman Truck Series
+BEGIN:VEVENT
+UID:b88c3712fac62e6b@agendadeportemotor.local
+DTSTAMP:20261221T141503Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:NASCAR Craftsman Truck Series (Daytona International Speedway) - NA
+ SCAR FedEx Freight Truck Series Race at Daytona (horarios a confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión habitual: Fox Sports\, NASCAR TrackPass\nFuente
+ : https://cf.nascar.com/cacher/2027/race_list_basic.json
+LOCATION:Daytona International Speedway\, Estados Unidos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

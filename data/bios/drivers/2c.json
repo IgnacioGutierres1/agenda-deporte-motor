@@ -9,19 +9,112 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Jonathan_Shafer"
       },
+      "birthDate": "2005-06-17",
+      "birthPlace": "Ashland, Estados Unidos",
       "nationality": "Estados Unidos",
       "career": [
         {
           "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
-          "pos": 128,
-          "points": -25,
+          "team": "MBM Motorsports",
+          "pos": 127,
+          "races": 0,
           "wins": 0,
-          "source": "app"
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "CARS Late Model Stock Car Tour",
+          "team": "Nelson Motorsports",
+          "pos": 88,
+          "points": 17,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "CARS Pro Late Model Tour",
+          "team": "Wilson Motorsports",
+          "pos": 20,
+          "points": 98,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "CARS Late Model Stock Car Tour",
+          "pos": 57,
+          "points": 20,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "On Point Motorsports",
+          "pos": 44,
+          "points": 32,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "CARS Late Model Stock Car Tour",
+          "team": "R&S Race Cars",
+          "pos": 14,
+          "points": 245,
+          "races": 12,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "ARCA Menards Series East",
+          "team": "Venturini Motorsports",
+          "pos": 22,
+          "points": 77,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "ARCA Menards Series",
+          "team": "Venturini Motorsports",
+          "pos": 75,
+          "points": 40,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "CARS Late Model Stock Car Tour",
+          "team": "Lee Pulliam Performance",
+          "pos": 7,
+          "points": 288,
+          "races": 13,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2020,
+          "series": "CARS Late Model Stock Car Tour",
+          "team": "Nelson Motorsports",
+          "pos": 9,
+          "points": 193,
+          "races": 9,
+          "wins": 0,
+          "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T14:15:03Z"
     },
     {
       "id": "kasey-kleyn",
@@ -32,12 +125,15 @@
         "url": "https://en.wikipedia.org/wiki/Kasey_Kleyn"
       },
       "birthDate": "2008-03-15",
+      "birthPlace": "Quincy, Estados Unidos",
       "nationality": "Estados Unidos",
       "career": [
         {
           "season": 2026,
           "series": "ASA STARS National Tour",
           "team": "Rhonda Kleyn",
+          "pos": 9,
+          "points": 444,
           "races": 2,
           "wins": 0,
           "source": "wikipedia"
@@ -46,29 +142,26 @@
           "season": 2026,
           "series": "ASA STARS National Tour",
           "team": "Wilson Motorsports",
-          "races": 3,
+          "pos": 9,
+          "points": 444,
+          "races": 4,
           "wins": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "ASA STARS National Tour",
-          "races": 1,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "ASA STARS National Tour",
-          "team": "Peltier Racing",
-          "races": 3,
+          "team": "Casey Caudill",
+          "pos": 9,
+          "points": 444,
+          "races": 4,
           "wins": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "CARS Pro Late Model Tour",
-          "team": "Peltier Racing",
+          "team": "C3 Race Division",
           "pos": 42,
           "points": 37,
           "races": 1,
@@ -148,7 +241,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T14:15:03Z"
     },
     {
       "id": "leonel-pernia",

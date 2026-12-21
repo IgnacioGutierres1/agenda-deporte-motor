@@ -492,6 +492,7 @@
         "url": "https://en.wikipedia.org/wiki/Jackson_Lee_(racing_driver)"
       },
       "birthDate": "2002-09-06",
+      "birthPlace": "Indianápolis, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Jackson_Lee.jpg/500px-Jackson_Lee.jpg",
@@ -527,13 +528,14 @@
           "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
+          "team": "Team Reaume",
           "pos": 47,
           "points": 54,
           "races": 5,
           "wins": 0,
           "podiums": 0,
           "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
         },
         {
           "season": 2025,
@@ -703,7 +705,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T14:15:03Z"
     },
     {
       "id": "jens-klingmann",
