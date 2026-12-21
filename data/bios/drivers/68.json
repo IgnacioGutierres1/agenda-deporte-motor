@@ -1600,6 +1600,7 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Francesco_Simonazzi"
       },
+      "birthPlace": "Reggio Emilia, Italia",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Francesco_Simonazzi_Euroformula_Race_2_Red_Bull_Ring_2023.jpg",
         "width": 480,
@@ -1838,7 +1839,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T18:07:26Z"
     },
     {
       "id": "fujinami-kiyoto",
@@ -2754,15 +2755,817 @@
       "career": [
         {
           "season": 2026,
+          "series": "SMART Modified Tour",
+          "team": "Randy Renfrow",
+          "pos": 3,
+          "points": 633,
+          "races": 13,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Tim Connolly",
+          "pos": 31,
+          "points": 96,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Glenn Styres Racing",
+          "pos": 31,
+          "points": 96,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
+          "team": "Kaulig Racing",
           "pos": 78,
           "points": 13,
           "races": 1,
           "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "app"
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "SMART Modified Tour",
+          "team": "Randy Renfrow",
+          "pos": 2,
+          "points": 505,
+          "races": 14,
+          "wins": 3,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "CARS Late Model Stock Car Tour",
+          "team": "Matt Piercy Racing",
+          "pos": 67,
+          "points": 28,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Eighty-Two Autosport",
+          "pos": 24,
+          "points": 146,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Tim Connolly",
+          "pos": 24,
+          "points": 146,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "SMART Modified Tour",
+          "team": "Randy Renfrow",
+          "pos": 3,
+          "points": 533,
+          "races": 14,
+          "wins": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Joe Stearns",
+          "pos": 26,
+          "points": 133,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Curb Racing",
+          "pos": 26,
+          "points": 133,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Eighty-Two Autosport",
+          "pos": 26,
+          "points": 133,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "SRX Series",
+          "pos": 1,
+          "points": 212,
+          "races": 6,
+          "wins": 1,
+          "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "SMART Modified Tour",
+          "pos": 14,
+          "points": 154,
+          "races": 7,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Neil Stanley",
+          "pos": 40,
+          "points": 87,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Xfinity Series",
+          "seriesId": "nascar-xfinity",
+          "team": "MBM Motorsports",
+          "pos": 72,
+          "points": 1,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Rick Ware Racing",
+          "points": 0,
+          "races": 8,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "SRX Series",
+          "pos": 2,
+          "points": 193,
+          "races": 6,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "SMART Modified Tour",
+          "points": 0,
+          "races": 1,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Neal Cantor",
+          "pos": 46,
+          "points": 73,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Mike Curb",
+          "pos": 36,
+          "points": 76,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "DCC Racing",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Roush Fenway Racing",
+          "pos": 28,
+          "points": 546,
+          "races": 36,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2020,
+          "series": "NASCAR Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Roush Fenway Racing",
+          "pos": 25,
+          "points": 566,
+          "races": 33,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2019,
+          "series": "Monster Energy NASCAR Cup Series",
+          "team": "Roush Fenway Racing",
+          "pos": 15,
+          "points": 2219,
+          "races": 36,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Mike Curb",
+          "pos": 51,
+          "points": 42,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Jordan Anderson Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2018,
+          "series": "Monster Energy NASCAR Cup Series",
+          "team": "Richard Childress Racing",
+          "pos": 17,
+          "points": 769,
+          "races": 36,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Mike Curb",
+          "pos": 48,
+          "points": 58,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2017,
+          "series": "Monster Energy NASCAR Cup Series",
+          "team": "Richard Childress Racing",
+          "pos": 16,
+          "points": 2196,
+          "races": 36,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Mike Curb",
+          "pos": 29,
+          "points": 111,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2016,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Richard Childress Racing",
+          "pos": 18,
+          "points": 895,
+          "races": 36,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Mike Curb",
+          "pos": 39,
+          "points": 91,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "SWM-NEMCO Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2015,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Richard Childress Racing",
+          "pos": 11,
+          "points": 2314,
+          "races": 36,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Mike Curb",
+          "pos": 27,
+          "points": 103,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2014,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Richard Childress Racing",
+          "pos": 2,
+          "points": 5042,
+          "races": 36,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2013,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Mike Curb",
+          "pos": 28,
+          "points": 122,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2013,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Turner Scott Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2013,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Stewart-Haas Racing",
+          "pos": 11,
+          "points": 2286,
+          "races": 36,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Whelen Southern Modified Tour",
+          "team": "Gary Putnam",
+          "pos": 38,
+          "points": 37,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Marcy Putnam",
+          "pos": 36,
+          "points": 54,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Turner Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2012,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Stewart-Haas Racing",
+          "pos": 14,
+          "points": 1051,
+          "races": 36,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2011,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Kevin Manion",
+          "pos": 38,
+          "points": 269,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2011,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Marcy Putnam",
+          "pos": 38,
+          "points": 269,
+          "races": 2,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2011,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Turner Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2011,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Turner Motorsports",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2011,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Stewart-Haas Racing",
+          "pos": 10,
+          "points": 2284,
+          "races": 36,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2010,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Kevin Manion",
+          "pos": 34,
+          "points": 560,
+          "races": 3,
+          "wins": 3,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2010,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Phoenix Racing",
+          "pos": 33,
+          "points": 1393,
+          "races": 12,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2010,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Stewart-Haas Racing",
+          "pos": 15,
+          "points": 4302,
+          "races": 36,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2009,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Kevin Manion",
+          "pos": 39,
+          "points": 291,
+          "races": 3,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2009,
+          "series": "NASCAR Camping World Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Kevin Harvick Incorporated",
+          "pos": 49,
+          "points": 325,
+          "races": 2,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2009,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Kevin Harvick Incorporated",
+          "pos": 42,
+          "points": 1191,
+          "races": 5,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2009,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "JR Motorsports",
+          "pos": 42,
+          "points": 1191,
+          "races": 4,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2009,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Phoenix Racing",
+          "pos": 42,
+          "points": 1191,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2009,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Stewart-Haas Racing",
+          "pos": 9,
+          "points": 6175,
+          "races": 36,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2008,
+          "series": "NASCAR Whelen Modified Tour",
+          "team": "Kevin Manion",
+          "pos": 56,
+          "points": 103,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2008,
+          "series": "NASCAR Craftsman Truck Series",
+          "seriesId": "nascar-truck",
+          "team": "Kevin Harvick Incorporated",
+          "pos": 63,
+          "points": 190,
+          "races": 1,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2008,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Fitz Motorsports",
+          "pos": 81,
+          "points": 262,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2008,
+          "series": "NASCAR Nationwide Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Kevin Harvick Incorporated",
+          "pos": 81,
+          "points": 262,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2008,
+          "series": "NASCAR Sprint Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Penske Racing South",
+          "pos": 17,
+          "points": 3735,
+          "races": 36,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2007,
+          "series": "NASCAR Busch Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Penske Racing South",
+          "pos": 50,
+          "points": 851,
+          "races": 8,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2007,
+          "series": "NASCAR Nextel Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Penske Racing South",
+          "pos": 13,
+          "points": 4046,
+          "races": 36,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2006,
+          "series": "NASCAR Busch Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Penske Racing South",
+          "pos": 60,
+          "points": 659,
+          "races": 6,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2006,
+          "series": "NASCAR Nextel Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Penske Racing South",
+          "pos": 18,
+          "points": 3748,
+          "races": 36,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2005,
+          "series": "NASCAR Busch Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Penske Racing South",
+          "pos": 34,
+          "points": 1595,
+          "races": 9,
+          "wins": 6,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2005,
+          "series": "NASCAR Nextel Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Penske-Jasper Racing",
+          "pos": 6,
+          "points": 6359,
+          "races": 36,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2004,
+          "series": "NASCAR Nextel Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Penske-Jasper Racing",
+          "pos": 7,
+          "points": 6180,
+          "races": 36,
+          "wins": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2003,
+          "series": "NASCAR Winston Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Penske Racing South",
+          "pos": 6,
+          "points": 4711,
+          "races": 36,
+          "wins": 8,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2002,
+          "series": "NASCAR Winston Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Penske Racing South",
+          "pos": 6,
+          "points": 4593,
+          "races": 36,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2001,
+          "series": "ARCA Re/Max Series",
+          "team": "Penske Racing South",
+          "pos": 82,
+          "points": 390,
+          "races": 2,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2001,
+          "series": "NASCAR Busch Series",
+          "seriesId": "nascar-xfinity",
+          "team": "Penske Racing South",
+          "pos": 28,
+          "points": 1978,
+          "races": 15,
+          "wins": 1,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2001,
+          "series": "NASCAR Winston Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Penske Racing South",
+          "pos": 49,
+          "points": 497,
+          "races": 7,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2000,
+          "series": "ARCA Bondo/Mar-Hyde Series",
+          "team": "Kranefuss-Penske Racing",
+          "pos": 32,
+          "points": 1100,
+          "races": 5,
+          "wins": 3,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2000,
+          "series": "NASCAR Winston Cup Series",
+          "seriesId": "nascar-cup",
+          "team": "Kranefuss-Penske Racing",
+          "pos": 70,
+          "points": 40,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 1997,
+          "series": "ARCA Bondo/Mar-Hyde Series",
+          "team": "Ed Rensi Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "source": "wikipedia"
+        }
+      ],
+      "titles": [
+        {
+          "season": 2023,
+          "series": "SRX Series"
         }
       ],
       "links": [
@@ -2775,7 +3578,7 @@
           "url": "https://x.com/RyanJNewman"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T18:07:26Z"
     }
   ]
 }

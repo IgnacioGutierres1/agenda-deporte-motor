@@ -314,7 +314,7 @@
       "id": "dennis-marschall",
       "wikidata": "Q104164782",
       "summary": {
-        "text": "Dennis Marschall (born 15 August 1996) is a German racing driver who currently competes in the ADAC GT Masters.\n\nMarschall won the 2024 24 Hours of Nürburgring for Scherer Sport PHX, driving alongside Ricardo Feller, Christopher Mies, and Frank Stippler.",
+        "text": "Dennis Marschall (born 15 August 1996) is a German racing driver who currently competes in GT World Challenge Europe.\n\nA former Audi factory driver, Marschall won the 2024 24 Hours of Nürburgring for Scherer Sport PHX, driving alongside Ricardo Feller, Christopher Mies, and Frank Stippler.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Dennis_Marschall"
       },
@@ -377,11 +377,13 @@
           "series": "GT World Challenge Europe Endurance Cup - Bronze",
           "seriesId": "gtwc-europe",
           "team": "Kessel Racing",
-          "points": 112,
+          "pos": 1,
+          "points": 97,
           "races": 5,
           "wins": 2,
           "podiums": 3,
           "poles": 1,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -425,6 +427,12 @@
           "season": 2026,
           "series": "China GT Championship - GT3",
           "team": "Apex Predator Racing",
+          "pos": 27,
+          "points": 12.5,
+          "races": 2,
+          "wins": 1,
+          "podiums": 1,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -1101,6 +1109,11 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "GT World Challenge Europe Endurance Cup - Bronze",
+          "seriesId": "gtwc-europe"
+        },
+        {
           "season": 2025,
           "series": "GT World Challenge Europe Endurance Cup - Bronze",
           "seriesId": "gtwc-europe"
@@ -1122,7 +1135,7 @@
           "url": "https://www.dennis-marschall.de/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T18:07:26Z"
     },
     {
       "id": "dries-vanthoor",

@@ -306,6 +306,7 @@
       },
       "birthDate": "2002-11-20",
       "birthPlace": "Bruselas, Bélgica",
+      "nationality": "Bélgica",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ugo_de_Wilde_%40_2021_4_Hours_of_Monza_-_LMP3_podium_%28cropped%29.jpg",
         "width": 480,
@@ -350,7 +351,20 @@
         },
         {
           "season": 2026,
-          "series": "GT World Challenge Europe Endurance Cup - Gold Cup",
+          "series": "GT World Challenge Europe Endurance Cup",
+          "seriesId": "gtwc-europe",
+          "team": "ROWE Racing",
+          "pos": 25,
+          "points": 9,
+          "races": 5,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "GT World Challenge Europe Endurance Cup - Gold",
           "seriesId": "gtwc-europe",
           "team": "ROWE Racing",
           "pos": 1,
@@ -640,11 +654,11 @@
       "titles": [
         {
           "season": 2026,
-          "series": "GT World Challenge Europe Endurance Cup - Gold Cup",
+          "series": "GT World Challenge Europe Endurance Cup - Gold",
           "seriesId": "gtwc-europe"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T18:07:26Z"
     },
     {
       "id": "fain-ignacio",

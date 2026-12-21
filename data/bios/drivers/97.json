@@ -235,11 +235,20 @@
       "id": "cesar-gazeau",
       "wikidata": "Q140392087",
       "summary": {
-        "text": "César Gazeau (born 17 January 2004) is a French racing driver who last competed for GetSpeed Team Bartone Bros in the GT World Challenge Europe Endurance Cup.",
+        "text": "César Gazeau (born 17 January 2004) is a French racing driver who competes for GetSpeed Team PCX Racing in the 24H Series.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Gazeau"
       },
+      "birthDate": "2004-01-17",
+      "birthPlace": "Chaudron-en-Mauges, Francia",
       "career": [
+        {
+          "season": 2027,
+          "series": "24H Series – GT3 Pro-Am",
+          "seriesId": "24h-series",
+          "team": "GetSpeed Team PCX Racing",
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "GT World Challenge Europe Endurance Cup",
@@ -539,7 +548,7 @@
           "series": "French GT4 Cup – Am"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T18:07:26Z"
     },
     {
       "id": "daniel-harper",

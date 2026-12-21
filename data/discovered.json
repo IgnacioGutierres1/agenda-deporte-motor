@@ -1,49 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T05:24:00Z",
+  "generatedAt": "2026-12-21T18:00:23Z",
   "items": [
-    {
-      "seriesId": "fia-gt-world-cup",
-      "name": "FIA GT World Cup",
-      "officialUrl": "https://www.fia.com/calendar",
-      "firstSeen": "2026-11-16",
-      "nextEventDate": "2026-11-19",
-      "source": {
-        "url": "https://www.fia.com/calendar",
-        "title": "Calendar | Federation Internationale de l'Automobile",
-        "kind": "html",
-        "method": "directo",
-        "fetchedAt": "2026-11-16T18:42:49Z"
-      }
-    },
-    {
-      "seriesId": "fia-tcr-world-tour",
-      "name": "FIA TCR World Tour",
-      "officialUrl": "https://www.fia.com/calendar",
-      "firstSeen": "2026-11-16",
-      "nextEventDate": "2026-11-19",
-      "source": {
-        "url": "https://www.fia.com/calendar",
-        "title": "Calendar | Federation Internationale de l'Automobile",
-        "kind": "html",
-        "method": "directo",
-        "fetchedAt": "2026-11-16T18:42:49Z"
-      }
-    },
-    {
-      "seriesId": "campeonato-regional-de-rally",
-      "name": "CAMPEONATO REGIONAL DE RALLY",
-      "officialUrl": "https://www.cdaaca.org.ar/eventos",
-      "firstSeen": "2026-11-16",
-      "nextEventDate": "2026-11-20",
-      "source": {
-        "url": "https://www.cdaaca.org.ar/eventos",
-        "title": "CDA",
-        "kind": "html",
-        "method": "directo",
-        "fetchedAt": "2026-11-16T18:42:49Z"
-      }
-    },
     {
       "seriesId": "fia-world-rally-raid-championship",
       "name": "FIA World Rally-Raid Championship",
@@ -209,7 +167,7 @@
         "title": "Calendar | Federation Internationale de l'Automobile",
         "kind": "html",
         "method": "directo",
-        "fetchedAt": "2026-12-15T05:24:00Z"
+        "fetchedAt": "2026-12-21T18:00:23Z"
       }
     },
     {
@@ -223,7 +181,22 @@
         "title": "Calendar | Federation Internationale de l'Automobile",
         "kind": "html",
         "method": "directo",
-        "fetchedAt": "2026-12-15T05:24:00Z"
+        "fetchedAt": "2026-12-21T18:00:23Z"
+      }
+    },
+    {
+      "seriesId": "monochrome-gt4-australia",
+      "name": "Monochrome GT4 Australia",
+      "officialUrl": "https://www.sro-motorsports.com/",
+      "firstSeen": "2026-12-21",
+      "nextEventDate": "2027-02-11",
+      "source": {
+        "url": "https://www.sro-motorsports.com/",
+        "title": "SRO Motorsports Group",
+        "kind": "html",
+        "method": "ia",
+        "fetchedAt": "2026-12-21T18:00:23Z",
+        "model": "groq/openai/gpt-oss-120b"
       }
     }
   ]

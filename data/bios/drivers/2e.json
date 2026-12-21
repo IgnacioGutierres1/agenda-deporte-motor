@@ -1921,10 +1921,12 @@
       "id": "slimp-wesley",
       "wikidata": "Q122759873",
       "summary": {
-        "text": "Wesley Henderson Slimp (born May 7, 2002) is an American professional stock car racing driver. He last competed part-time in the ARCA Menards Series, driving the No. 90 Toyota for Nitro Motorsports, and part-time in the NASCAR Craftsman Truck Series, driving the No. 62 Toyota Tundra TRD Pro for Halmar Friesen Racing.",
+        "text": "Wesley Henderson Slimp (born May 7, 2002) is an American professional auto racing driver. He competes full-time in the ARCA Menards Series, driving the No. 55 Toyota for Nitro Motorsports.\n\nSlimp has previously competed in series such as the NASCAR Craftsman Truck Series, the Lamborghini Super Trofeo North America, the Porsche Carrera Cup North America, the Trans Am Championship, and the Mustang Challenge Series.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Wesley_Slimp"
       },
+      "birthDate": "2002-05-07",
+      "birthPlace": "Marietta, Estados Unidos",
       "nationality": "Estados Unidos",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Wesley_Slimp_2025_%28cropped%29.jpg/500px-Wesley_Slimp_2025_%28cropped%29.jpg",
@@ -1937,61 +1939,95 @@
       "career": [
         {
           "season": 2026,
-          "series": "ASA STARS National Tour",
-          "races": 1,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "ARCA Menards Series West",
-          "team": "Nitro Motorsports",
-          "pos": 36,
-          "points": 58,
-          "races": 2,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "ARCA Menards Series East",
-          "team": "Nitro Motorsports",
-          "pos": 31,
-          "points": 75,
-          "races": 2,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "ARCA Menards Series",
-          "team": "Nitro Motorsports",
-          "pos": 53,
-          "points": 80,
-          "races": 3,
-          "wins": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
           "series": "NASCAR Craftsman Truck Series",
           "seriesId": "nascar-truck",
-          "team": "Halmar Friesen Racing",
           "pos": 62,
           "points": 25,
           "races": 3,
           "wins": 0,
-          "source": "wikipedia"
+          "podiums": 0,
+          "poles": 0,
+          "source": "app"
         },
         {
           "season": 2025,
-          "series": "NASCAR Craftsman Truck Series",
-          "seriesId": "nascar-truck",
-          "team": "Halmar Friesen Racing",
-          "pos": 42,
-          "points": 39,
-          "races": 3,
+          "series": "Porsche Carrera Cup North America - Pro",
+          "team": "Kellymoss",
+          "pos": 23,
+          "points": 8,
+          "races": 16,
           "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "Lamborghini Super Trofeo North America - Pro-Am",
+          "team": "Precision Performance Motorsports",
+          "pos": 10,
+          "points": 44,
+          "races": 12,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "IMSA Ford Mustang Challenge",
+          "team": "Precision Performance Motorsports",
+          "pos": 16,
+          "points": 1300,
+          "races": 10,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "Lamborghini Super Trofeo North America - Am",
+          "team": "Precision Performance Motorsports",
+          "pos": 3,
+          "points": 110,
+          "races": 12,
+          "wins": 2,
+          "podiums": 6,
+          "poles": 3,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "Trans Am Championship - XGT",
+          "pos": 3,
+          "points": 57,
+          "races": 1,
+          "wins": 0,
+          "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2022,
+          "series": "Lamborghini Super Trofeo North America - Am",
+          "team": "TC Racing",
+          "races": 12,
+          "wins": 1,
+          "podiums": 3,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2021,
+          "series": "Michelin Pilot Challenge - GS",
+          "team": "Goldcrest Motorsports",
+          "pos": 51,
+          "points": 210,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         }
       ],
@@ -2001,7 +2037,7 @@
           "url": "https://www.instagram.com/wesley_slimp/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-21T18:07:26Z"
     }
   ]
 }
