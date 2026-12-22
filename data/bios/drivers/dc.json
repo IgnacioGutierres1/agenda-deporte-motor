@@ -5,23 +5,43 @@
       "id": "bo-yuan",
       "wikidata": "Q140408133",
       "summary": {
-        "text": "Yuan Bo (Chinese: 袁波; pinyin: Yuán Bō; born 24 September 1987), also known as Bob Yuan, is a Chinese racing driver competing in the China GT Championship for Winhere Origine Motorsport.",
+        "text": "Yuan Bo (Chinese: 袁波; pinyin: Yuán Bō; born 24 September 1987), also known as Bob Yuan, is a Chinese racing driver who is set to compete in the FIA World Endurance Championship for Akkodis ASP in the LMGT3 class.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Yuan_Bo"
       },
       "birthDate": "1987-09-24",
+      "birthPlace": "Jiangsu, República Popular China",
       "career": [
         {
+          "season": 2027,
+          "series": "FIA World Endurance Championship – LMGT3",
+          "seriesId": "wec",
+          "team": "Akkodis ASP Team",
+          "source": "wikipedia"
+        },
+        {
           "season": 2026,
-          "series": "China GT Championship – GT3 Pro-Am",
+          "series": "China GT Championship – GT3",
           "team": "Winhere Origine Motorsport",
           "pos": 1,
-          "points": 75,
-          "races": 4,
-          "wins": 3,
-          "podiums": 3,
+          "points": 168,
+          "races": 8,
+          "wins": 6,
+          "podiums": 7,
           "poles": 4,
           "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "GT World Challenge Europe Endurance Cup",
+          "seriesId": "gtwc-europe",
+          "team": "High Class Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -76,6 +96,18 @@
           "wins": 3,
           "podiums": 6,
           "poles": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2025,
+          "series": "GT World Challenge Europe Endurance Cup",
+          "seriesId": "gtwc-europe",
+          "team": "AV Racing by Car Collection Motorsport",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -476,9 +508,12 @@
         {
           "season": 2012,
           "series": "Volkswagen Scirocco R-Cup China",
-          "team": "Blue",
+          "team": "Shanxi Sunfonda",
           "pos": 2,
           "points": 127,
+          "races": 12,
+          "wins": 2,
+          "podiums": 5,
           "source": "wikipedia"
         },
         {
@@ -505,8 +540,12 @@
         {
           "season": 2011,
           "series": "Volkswagen Scirocco R-Cup China",
+          "team": "Tianjin Zhonghui",
           "pos": 9,
           "points": 34,
+          "races": 6,
+          "wins": 0,
+          "podiums": 0,
           "source": "wikipedia"
         },
         {
@@ -542,7 +581,7 @@
       "titles": [
         {
           "season": 2026,
-          "series": "China GT Championship – GT3 Pro-Am"
+          "series": "China GT Championship – GT3"
         },
         {
           "season": 2024,
@@ -558,7 +597,7 @@
           "series": "Volkswagen Polo Cup China"
         }
       ],
-      "updatedAt": "2026-11-14T09:44:46Z"
+      "updatedAt": "2026-12-22T20:41:07Z"
     }
   ]
 }

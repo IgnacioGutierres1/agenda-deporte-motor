@@ -1,7 +1,7 @@
 {
   "seriesId": "wrc",
   "eventId": "126ae8d4484a8072",
-  "updatedAt": "2026-12-01T14:19:09Z",
+  "updatedAt": "2026-12-22T20:41:07Z",
   "surface": "asfalto",
   "surfaceNote": "Asfalto y nieve",
   "competitiveKm": 345.53,
@@ -111,8 +111,8 @@
       "name": "Laborel / Montauban-sur-l’Ouvèze 1",
       "kind": "especial",
       "date": "2027-01-23",
-      "startUtc": "2027-01-23T07:05:00Z",
-      "localStartText": "08:05",
+      "startUtc": "2027-01-23T07:00:00Z",
+      "localStartText": "08:00",
       "distanceKm": 18.53,
       "sessionId": "52679aa1889c3228"
     },
@@ -121,8 +121,8 @@
       "name": "Saint-Nazaire-le-Désert / La Motte-Chalancon 1",
       "kind": "especial",
       "date": "2027-01-23",
-      "startUtc": "2027-01-23T09:05:00Z",
-      "localStartText": "10:05",
+      "startUtc": "2027-01-23T08:55:00Z",
+      "localStartText": "09:55",
       "distanceKm": 22,
       "sessionId": "52679aa1889c3228"
     },
@@ -131,8 +131,8 @@
       "name": "La Bâtie-des-Fonts / Sigottier 1",
       "kind": "especial",
       "date": "2027-01-23",
-      "startUtc": "2027-01-23T10:15:00Z",
-      "localStartText": "11:15",
+      "startUtc": "2027-01-23T10:05:00Z",
+      "localStartText": "11:05",
       "distanceKm": 15.84,
       "sessionId": "52679aa1889c3228"
     },
@@ -141,8 +141,8 @@
       "name": "Laborel / Montauban-sur-l’Ouvèz 2",
       "kind": "especial",
       "date": "2027-01-23",
-      "startUtc": "2027-01-23T14:05:00Z",
-      "localStartText": "15:05",
+      "startUtc": "2027-01-23T13:55:00Z",
+      "localStartText": "14:55",
       "distanceKm": 18.53,
       "sessionId": "52679aa1889c3228"
     },
@@ -151,8 +151,8 @@
       "name": "Saint-Nazaire-le-Désert / La Motte-Chalancon 2",
       "kind": "especial",
       "date": "2027-01-23",
-      "startUtc": "2027-01-23T16:15:00Z",
-      "localStartText": "17:15",
+      "startUtc": "2027-01-23T16:05:00Z",
+      "localStartText": "17:05",
       "distanceKm": 22,
       "sessionId": "52679aa1889c3228"
     },
@@ -161,8 +161,8 @@
       "name": "La Bâtie-des-Fonts / Sigottier 2",
       "kind": "especial",
       "date": "2027-01-23",
-      "startUtc": "2027-01-23T17:40:00Z",
-      "localStartText": "18:40",
+      "startUtc": "2027-01-23T17:35:00Z",
+      "localStartText": "18:35",
       "distanceKm": 15.84,
       "sessionId": "52679aa1889c3228"
     },
@@ -202,6 +202,6 @@
     "title": "WRC.com: WRC Rallye Monte-Carlo 2027",
     "kind": "api",
     "method": "directo",
-    "fetchedAt": "2026-12-01T14:19:09Z"
+    "fetchedAt": "2026-12-22T20:41:07Z"
   }
 }

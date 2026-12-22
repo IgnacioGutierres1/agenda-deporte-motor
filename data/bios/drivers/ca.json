@@ -2672,21 +2672,30 @@
           "series": "Porsche Carrera Cup Germany - B-Class"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-22T20:41:07Z"
     },
     {
       "id": "liddy-patrick",
       "wikidata": "Q113628848",
       "summary": {
-        "text": "Patrick Liddy (born August 8, 1997) is an American racing driver who last competed for GetSpeed Team JR286 in the 24H Series.",
+        "text": "Patrick Liddy (born August 8, 1997) is an American racing driver who competes for GetSpeed Team JR286 in the 24H Series.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Patrick_Liddy"
       },
+      "birthDate": "1997-08-08",
+      "birthPlace": "Pasadena, Estados Unidos",
       "career": [
         {
           "season": 2027,
           "series": "Kyalami 24 Hours – GT3 Am",
           "team": "GetSpeed Performance",
+          "source": "wikipedia"
+        },
+        {
+          "season": 2027,
+          "series": "24H Series – GT3 Am",
+          "seriesId": "24h-series",
+          "team": "GetSpeed Team JR286",
           "source": "wikipedia"
         },
         {
@@ -2972,7 +2981,7 @@
           "url": "https://www.instagram.com/patrickdliddy/"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-22T20:41:07Z"
     }
   ]
 }

@@ -401,6 +401,12 @@
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu",
           "team": "Aoyama Gakuin Automobile Club",
+          "pos": 8,
+          "points": 36.5,
+          "races": 7,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -446,6 +452,12 @@
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu",
           "team": "Team ZeroOne",
+          "pos": 4,
+          "points": 78.5,
+          "races": 7,
+          "wins": 1,
+          "podiums": 2,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -453,6 +465,12 @@
           "series": "Super Taikyu - ST-Z",
           "seriesId": "super-taikyu",
           "team": "Team ZeroOne",
+          "pos": 8,
+          "points": 63.5,
+          "races": 7,
+          "wins": 1,
+          "podiums": 2,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -914,7 +932,7 @@
           "url": "https://x.com/AlmaKimiya"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-22T20:41:07Z"
     },
     {
       "id": "sandy-stuvik",
@@ -940,6 +958,12 @@
           "season": 2026,
           "series": "TSS The Super Series - GT3",
           "team": "B-Quik Absolute Racing",
+          "pos": 3,
+          "points": 5,
+          "races": 10,
+          "wins": 2,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -959,12 +983,24 @@
           "season": 2026,
           "series": "China GT Championship - GT3",
           "team": "Absolute Racing",
+          "pos": 16,
+          "points": 25,
+          "races": 2,
+          "wins": 1,
+          "podiums": 1,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
           "season": 2025,
           "series": "TSS The Super Series - GT3",
           "team": "B-Quik Absolute Racing",
+          "pos": 4,
+          "points": 123,
+          "races": 10,
+          "wins": 0,
+          "podiums": 3,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1198,7 +1234,7 @@
           "url": "http://sandystuvik.com"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-22T20:41:07Z"
     }
   ]
 }

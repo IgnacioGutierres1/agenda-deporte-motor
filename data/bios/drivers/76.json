@@ -728,6 +728,12 @@
       },
       "career": [
         {
+          "season": 2027,
+          "series": "Kyalami 24 Hours – GT3",
+          "team": "Into Africa Racing",
+          "source": "wikipedia"
+        },
+        {
           "season": 2026,
           "series": "International GT Open",
           "seriesId": "gt-open",
@@ -762,6 +768,18 @@
           "races": 3,
           "wins": 0,
           "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "South African Endurance Series",
+          "team": "Into Africa Racing",
+          "pos": 4,
+          "points": 228,
+          "races": 5,
+          "wins": 1,
+          "podiums": 4,
           "poles": 0,
           "source": "wikipedia"
         },
@@ -1053,7 +1071,7 @@
           "series": "South African National Formula 1600 Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-22T20:41:07Z"
     }
   ]
 }

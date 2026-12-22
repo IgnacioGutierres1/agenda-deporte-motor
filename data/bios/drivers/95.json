@@ -1807,6 +1807,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Ryo_Ogawa"
       },
+      "birthDate": "1991-04-21",
+      "birthPlace": "Prefectura de Kanagawa, Japón",
       "nationality": "Japón",
       "career": [
         {
@@ -1814,6 +1816,12 @@
           "series": "Super Taikyu – ST-X",
           "seriesId": "super-taikyu",
           "team": "apr",
+          "pos": 2,
+          "points": 117.5,
+          "races": 8,
+          "wins": 2,
+          "podiums": 4,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
@@ -1858,6 +1866,12 @@
           "season": 2026,
           "series": "TGR GR86/BRZ Cup",
           "team": "OTG Motor Sports",
+          "pos": 10,
+          "points": 18,
+          "races": 7,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -2345,7 +2359,7 @@
           "series": "86BRZ Challenge Cup – JP-2R"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-22T20:41:07Z"
     }
   ]
 }
