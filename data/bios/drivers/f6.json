@@ -1103,6 +1103,8 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Antoine_Leclerc"
       },
+      "birthDate": "1981-12-10",
+      "birthPlace": "Épinal, Francia",
       "nationality": "Francia",
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Antoine_LECLERC_-Alpine.jpg/500px-Antoine_LECLERC_-Alpine.jpg",
@@ -1135,6 +1137,19 @@
           "races": 12,
           "wins": 1,
           "podiums": 1,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "24H Series – 992",
+          "seriesId": "24h-series",
+          "team": "Orchid Racing Team",
+          "pos": 10,
+          "points": 76,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0,
           "poles": 0,
           "source": "wikipedia"
         },
@@ -1494,7 +1509,7 @@
           "series": "French GT Championship – GT3"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-22T13:29:37Z"
     },
     {
       "id": "emil-lindholm",

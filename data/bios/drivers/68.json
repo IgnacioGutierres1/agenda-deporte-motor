@@ -420,11 +420,18 @@
       "career": [
         {
           "season": 2026,
-          "series": "Fanatec GT World Challenge Australia (Pro-Am)",
+          "series": "GT World Challenge Australia",
           "seriesId": "gtwc-australia",
-          "pos": 8,
-          "points": 106,
-          "source": "app"
+          "team": "OnlyFans Racing",
+          "pos": 9,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Ryco Supercars Enduro Cup",
+          "team": "Grove Racing",
+          "pos": 2,
+          "source": "wikipedia"
         },
         {
           "season": 2026,
@@ -439,6 +446,14 @@
           "seriesId": "supercars",
           "team": "Penrite Racing",
           "source": "app"
+        },
+        {
+          "season": 2025,
+          "series": "Repco Supercars Championship",
+          "seriesId": "supercars",
+          "team": "Dick Johnson Racing",
+          "pos": 20,
+          "source": "wikipedia"
         },
         {
           "season": 2024,
@@ -698,7 +713,7 @@
           "series": "Victorian Formula Ford Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-22T13:29:37Z"
     },
     {
       "id": "de-joao-oliveira-paulo",

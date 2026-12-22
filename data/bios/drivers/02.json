@@ -41,17 +41,23 @@
           "season": 2026,
           "series": "China GT Championship - GTS",
           "team": "Climax Racing",
+          "pos": 15,
+          "points": 30.5,
+          "races": 2,
+          "wins": 1,
+          "podiums": 2,
+          "poles": 1,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "China GT Championship - GT3",
           "team": "Climax Racing",
-          "pos": 17,
-          "points": 12,
-          "races": 2,
+          "pos": 14,
+          "points": 27,
+          "races": 4,
           "wins": 0,
-          "podiums": 0,
+          "podiums": 1,
           "poles": 0,
           "source": "wikipedia"
         },
@@ -59,8 +65,8 @@
           "season": 2026,
           "series": "China GT Championship - GT3",
           "team": "Elegant Racing Team",
-          "pos": 17,
-          "points": 12,
+          "pos": 14,
+          "points": 27,
           "races": 1,
           "wins": 0,
           "podiums": 0,
@@ -71,6 +77,12 @@
           "season": 2026,
           "series": "TSS The Super Series - GT4",
           "team": "R Engineering",
+          "pos": 16,
+          "points": 9,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -251,7 +263,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-22T13:29:37Z"
     },
     {
       "id": "ericsson-hampus",
@@ -301,10 +313,13 @@
           "season": 2025,
           "series": "Lamborghini Super Trofeo North America - Pro",
           "team": "Wayne Taylor Racing",
-          "races": 2,
-          "wins": 2,
-          "podiums": 2,
-          "poles": 1,
+          "pos": 1,
+          "points": 148,
+          "races": 12,
+          "wins": 7,
+          "podiums": 9,
+          "poles": 8,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -323,6 +338,11 @@
           "season": 2025,
           "series": "24H Series Middle East - GT3",
           "team": "Leipert Motorsport",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -480,7 +500,13 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "titles": [
+        {
+          "season": 2025,
+          "series": "Lamborghini Super Trofeo North America - Pro"
+        }
+      ],
+      "updatedAt": "2026-12-22T13:29:37Z"
     },
     {
       "id": "hart-jason",
