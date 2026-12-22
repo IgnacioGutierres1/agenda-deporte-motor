@@ -4,4 +4,18 @@ PRODID:-//Agenda Deporte Motor//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:NASCAR O'Reilly Auto Parts Series (ex Xfinity)
+BEGIN:VEVENT
+UID:b142bfc214dc323e@agendadeportemotor.local
+DTSTAMP:20261222T053449Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:NASCAR O'Reilly Auto Parts Series (ex Xfinity) (Daytona Internation
+ al Speedway) - United Rentals 300 (horarios a confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión habitual: Fox Sports\, NASCAR TrackPass\nFuente
+ : https://cf.nascar.com/cacher/2027/race_list_basic.json
+LOCATION:Daytona International Speedway\, Estados Unidos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
