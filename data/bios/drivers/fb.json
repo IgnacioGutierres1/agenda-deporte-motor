@@ -343,13 +343,14 @@
         {
           "season": 2026,
           "series": "European Endurance Prototype Cup",
-          "team": "Cogemo Racing Team",
-          "pos": 2,
-          "points": 92.5,
-          "races": 5,
+          "team": "Cogemo Racing",
+          "pos": 1,
+          "points": 119.5,
+          "races": 6,
           "wins": 1,
-          "podiums": 4,
+          "podiums": 5,
           "poles": 1,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -1028,6 +1029,10 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "European Endurance Prototype Cup"
+        },
+        {
           "season": 2022,
           "series": "Ultimate Cup Series - Challenge Monoplace"
         },
@@ -1062,7 +1067,7 @@
           "url": "https://www.facebook.com/100044537812712"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-23T18:39:45Z"
     }
   ]
 }
