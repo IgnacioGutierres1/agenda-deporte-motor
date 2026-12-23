@@ -965,12 +965,19 @@
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Jordan_Love_(racing_driver)"
       },
+      "birthDate": "1999-04-27",
+      "birthPlace": "Perth, Australia",
       "career": [
         {
           "season": 2026,
           "series": "GT World Challenge Australia - Pro-Am",
           "seriesId": "gtwc-australia",
           "team": "ARGT",
+          "points": 0,
+          "races": 0,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -1460,7 +1467,7 @@
           "series": "Porsche GT3 Cup Challenge Australia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-23T09:34:30Z"
     }
   ]
 }

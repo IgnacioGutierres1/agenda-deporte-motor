@@ -10,6 +10,7 @@
         "url": "https://en.wikipedia.org/wiki/Naquib_Azlan"
       },
       "birthDate": "2000-09-18",
+      "birthPlace": "Kuala Terengganu, Malasia",
       "career": [
         {
           "season": 2026,
@@ -28,18 +29,37 @@
           "series": "Super Taikyū - ST-Z",
           "seriesId": "super-taikyu",
           "team": "Wing Hin Motorsports Japan",
+          "pos": 7,
+          "points": 56.25,
+          "races": 6,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "China GT Championship - GTS",
           "team": "Origin7 Racing",
+          "pos": 4,
+          "points": 84,
+          "races": 5,
+          "wins": 2,
+          "podiums": 4,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
           "season": 2026,
           "series": "TSS The Super Series - Supercar GTM",
           "team": "Fire Monkey X Silver Rocket",
+          "pos": 1,
+          "points": 168,
+          "races": 8,
+          "wins": 7,
+          "podiums": 8,
+          "poles": 5,
+          "champion": true,
           "source": "wikipedia"
         },
         {
@@ -265,6 +285,10 @@
       ],
       "titles": [
         {
+          "season": 2026,
+          "series": "TSS The Super Series - Supercar GTM"
+        },
+        {
           "season": 2025,
           "series": "TSS The Super Series - Supercar GT4"
         },
@@ -285,7 +309,7 @@
           "series": "TGR Festival Vios Challenge - Rookie"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-23T09:34:30Z"
     },
     {
       "id": "baird-morgen",

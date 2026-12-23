@@ -432,6 +432,7 @@
         "url": "https://en.wikipedia.org/wiki/Max_Reis_(racing_driver)"
       },
       "birthDate": "2007-01-28",
+      "birthPlace": "Ramstein-Miesenbach, Alemania",
       "career": [
         {
           "season": 2026,
@@ -450,6 +451,11 @@
           "series": "Nürburgring Langstrecken-Serie – VT2-RWD",
           "seriesId": "nls",
           "team": "Manheller Racing",
+          "points": 2,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -538,7 +544,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-23T09:34:30Z"
     },
     {
       "id": "neubauer-thomas",
@@ -1217,6 +1223,7 @@
         "url": "https://en.wikipedia.org/wiki/Sai_Sanjay"
       },
       "birthDate": "2002-12-03",
+      "birthPlace": "Salem, India",
       "career": [
         {
           "season": 2026,
@@ -1316,7 +1323,7 @@
           "series": "MRF Formula 2000"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-23T09:34:30Z"
     }
   ]
 }
