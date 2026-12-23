@@ -1542,16 +1542,62 @@
       "career": [
         {
           "season": 2026,
+          "series": "Australian Endurance Championship",
+          "team": "Mercedes GT4",
+          "pos": 1,
+          "champion": true,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Ryco Supercars Enduro Cup",
+          "team": "Toyota GR Supra",
+          "pos": 9,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
           "series": "Repco Supercars Championship",
           "seriesId": "supercars",
           "team": "Mobil 1 Truck Assist & Mobil 1 Optus Racing",
           "source": "app"
         },
         {
+          "season": 2025,
+          "series": "Supercars Championship",
+          "seriesId": "supercars",
+          "team": "Ford Mustang S650",
+          "pos": 39,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "Supercars Championship",
+          "seriesId": "supercars",
+          "team": "Ford Mustang S650",
+          "pos": 41,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2024,
+          "series": "Porsche Carrera Cup Australia",
+          "team": "Porsche Centre Melbourne",
+          "pos": 7,
+          "source": "wikipedia"
+        },
+        {
           "season": 2023,
           "series": "Porsche Carrera Cup Australia",
           "team": "Porsche Centre Melbourne",
           "pos": 7,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2023,
+          "series": "Supercars Championship",
+          "seriesId": "supercars",
+          "team": "Ford Mustang S650",
+          "pos": 45,
           "source": "wikipedia"
         },
         {
@@ -1697,11 +1743,29 @@
           "source": "wikipedia"
         },
         {
+          "season": 2007,
+          "series": "Porsche GT3 Cup Challenge New Zealand",
+          "pos": 5,
+          "source": "wikipedia"
+        },
+        {
           "season": 2006,
           "series": "V8 Supercar Championship Series",
           "seriesId": "supercars",
           "team": "Team Sirromet Wines / Team Kiwi Racing",
           "pos": 32,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2006,
+          "series": "Porsche GT3 Trans-Tasman Challenge",
+          "pos": 2,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2006,
+          "series": "Porsche GT3 Cup Challenge New Zealand",
+          "pos": 2,
           "source": "wikipedia"
         },
         {
@@ -1743,6 +1807,13 @@
           "source": "wikipedia"
         },
         {
+          "season": 2003,
+          "series": "Formula Renault 2.0 Germany",
+          "team": "Manor Motorsport",
+          "pos": 34,
+          "source": "wikipedia"
+        },
+        {
           "season": 2002,
           "series": "British Formula Renault Championship",
           "team": "Manor Motorsport",
@@ -1752,6 +1823,7 @@
         {
           "season": 2001,
           "series": "New Zealand Formula Ford Championship",
+          "team": "Erotica",
           "pos": 1,
           "champion": true,
           "source": "wikipedia"
@@ -1764,6 +1836,10 @@
         }
       ],
       "titles": [
+        {
+          "season": 2026,
+          "series": "Australian Endurance Championship"
+        },
         {
           "season": 2005,
           "series": "Australian Carrera Cup Championship"
@@ -1779,7 +1855,7 @@
           "url": "http://www.fabiancoulthard.com"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-23T01:02:01Z"
     },
     {
       "id": "daniel-holgado",

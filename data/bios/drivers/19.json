@@ -36,7 +36,19 @@
         },
         {
           "season": 2026,
-          "series": "GT World Challenge Europe Endurance Cup - Silver class",
+          "series": "GT World Challenge Europe Endurance Cup",
+          "seriesId": "gtwc-europe",
+          "team": "Team Motopark",
+          "points": 0,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
+          "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "GT World Challenge Europe Endurance Cup - Silver",
           "seriesId": "gtwc-europe",
           "team": "Team Motopark",
           "pos": 28,
@@ -60,16 +72,16 @@
         },
         {
           "season": 2026,
-          "series": "24H Series (Creventic)",
-          "seriesId": "24h-series",
-          "team": "Team Motopark",
-          "source": "app"
+          "series": "Asian Le Mans Series - GT3",
+          "seriesId": "alms",
+          "team": "2 Seas Motorsport",
+          "source": "wikipedia"
         },
         {
           "season": 2026,
-          "series": "Asian Le Mans Series",
-          "seriesId": "alms",
-          "team": "2 Seas Motorsport",
+          "series": "24H Series (Creventic)",
+          "seriesId": "24h-series",
+          "team": "Team Motopark",
           "source": "app"
         },
         {
@@ -260,7 +272,7 @@
           "series": "Tasman Series"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-23T01:02:01Z"
     },
     {
       "id": "finch-jake",

@@ -233,17 +233,24 @@
         "url": "https://en.wikipedia.org/wiki/Campbell_Logan_(racing_driver)"
       },
       "birthDate": "2004-03-10",
+      "birthPlace": "Hobart, Australia",
       "career": [
+        {
+          "season": 2027,
+          "series": "Super2 Series",
+          "team": "Tickford Autosport",
+          "source": "wikipedia"
+        },
         {
           "season": 2026,
           "series": "Super2 Series",
           "team": "Tickford Autosport",
           "pos": 3,
-          "points": 672,
-          "races": 6,
-          "wins": 1,
-          "podiums": 2,
-          "poles": 0,
+          "points": 1323,
+          "races": 12,
+          "wins": 3,
+          "podiums": 4,
+          "poles": 2,
           "source": "wikipedia"
         },
         {
@@ -251,6 +258,11 @@
           "series": "Supercars Championship",
           "seriesId": "supercars",
           "team": "Tickford Racing",
+          "points": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "poles": 0,
           "source": "wikipedia"
         },
         {
@@ -343,7 +355,7 @@
           "source": "wikipedia"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-23T01:02:01Z"
     },
     {
       "id": "courtney-james",
@@ -624,7 +636,7 @@
           "series": "British Formula Ford Championship"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-23T01:02:01Z"
     },
     {
       "id": "david-munoz",

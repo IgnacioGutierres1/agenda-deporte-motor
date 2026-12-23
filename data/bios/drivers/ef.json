@@ -473,31 +473,31 @@
       "id": "harri-jones",
       "wikidata": "Q117707226",
       "summary": {
-        "text": "Harrison Edward Jones (born 2 June 1999) is an Australian racing driver. He is the 2022 and 2024 Porsche Carrera Cup Australia Champion, a co-driver for Matt Stone Racing in the 2026 Supercars Championship, and previous driver for BWT Lechner Racing in the Porsche Mobil 1 Supercup.\n\nHe is the Team Principle of Jones Motorsport, in which he competed in Porsche Carrera Cup Australia in 2025 as a privateer, and runs multiple cars in the Porsche Sprint Challenge Australia, and other categories.",
+        "text": "Harrison Edward Jones (born 2 June 1999) is an Australian racing driver. He is the 2022, 2024 and 2026 Porsche Carrera Cup Australia Champion, a co-driver for Matt Stone Racing in the 2026 Supercars Championship, and previous driver for BWT Lechner Racing in the Porsche Mobil 1 Supercup. He is the Team Principal of Jones Motorsport, in which he competed in Porsche Carrera Cup Australia in 2025 as a privateer, and runs multiple cars in the Porsche Sprint Challenge Australia, and other categories.",
         "lang": "en",
         "url": "https://en.wikipedia.org/wiki/Harri_Jones"
       },
       "birthDate": "1999-06-02",
+      "birthPlace": "Buderim, Australia",
       "career": [
         {
           "season": 2026,
           "series": "Porsche Carrera Cup Australia",
           "team": "McElrea Racing",
           "pos": 1,
-          "points": 729,
-          "races": 11,
-          "wins": 7,
-          "podiums": 11,
-          "poles": 2,
+          "points": 869,
+          "races": 14,
+          "wins": 9,
+          "podiums": 14,
+          "poles": 4,
           "champion": true,
           "source": "wikipedia"
         },
         {
           "season": 2026,
-          "series": "Supercars Championship",
-          "seriesId": "supercars",
+          "series": "Ryco Supercars Enduro Cup",
           "team": "Matt Stone Racing",
-          "pos": 27,
+          "pos": 4,
           "points": 376,
           "races": 2,
           "wins": 0,
@@ -506,13 +506,20 @@
           "source": "wikipedia"
         },
         {
+          "season": 2026,
+          "series": "Repco Supercars Championship",
+          "seriesId": "supercars",
+          "team": "Sherrin Rentals & Bendix Racing",
+          "source": "app"
+        },
+        {
           "season": 2025,
           "series": "Porsche Carrera Cup Australia",
           "team": "Jones Motorsport",
           "pos": 2,
           "points": 981,
           "races": 23,
-          "wins": 9,
+          "wins": 10,
           "podiums": 13,
           "poles": 4,
           "source": "wikipedia"
@@ -917,7 +924,7 @@
           "series": "Australian Formula 3 Premier Series"
         }
       ],
-      "updatedAt": "2026-11-14T08:48:15Z"
+      "updatedAt": "2026-12-23T01:02:01Z"
     },
     {
       "id": "marchesi-matias-munoz",
