@@ -2,173 +2,6 @@
   "version": 1,
   "bios": [
     {
-      "id": "bart-harrison",
-      "wikidata": "Q136955041",
-      "summary": {
-        "text": "Bart Harrison (born 9 August 2007) is a British racing driver who is set to compete in the Indy NXT with Meyer Shank Racing | ENVE.",
-        "lang": "en",
-        "url": "https://en.wikipedia.org/wiki/Bart_Harrison"
-      },
-      "birthDate": "2007-08-09",
-      "birthPlace": "Nunnington, Reino Unido",
-      "photo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Italian_F4_2025_-_Misano_2_-_Bart_Harrison.jpg/500px-Italian_F4_2025_-_Misano_2_-_Bart_Harrison.jpg",
-        "width": 480,
-        "height": 360,
-        "credit": "Road Atlanta Turn 5",
-        "license": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Italian_F4_2025_-_Misano_2_-_Bart_Harrison.jpg"
-      },
-      "career": [
-        {
-          "season": 2027,
-          "series": "Indy NXT",
-          "seriesId": "indy-nxt",
-          "team": "Meyer Shank Racing ENVE",
-          "points": 0,
-          "races": 0,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Eurocup-3 Spanish Winter Championship",
-          "team": "Double R Racing",
-          "pos": 27,
-          "points": 0,
-          "races": 9,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Eurocup-3",
-          "team": "Double R Racing",
-          "pos": 18,
-          "points": 16,
-          "races": 17,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2026,
-          "series": "Indy NXT",
-          "seriesId": "indy-nxt",
-          "team": "HMD Motorsports",
-          "pos": 27,
-          "points": 51,
-          "races": 3,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2025,
-          "series": "Formula Winter Series",
-          "team": "Jenzer Motorsport",
-          "pos": 7,
-          "points": 68,
-          "races": 12,
-          "wins": 0,
-          "podiums": 2,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2025,
-          "series": "Formula 4 CEZ Championship",
-          "team": "Jenzer Motorsport",
-          "pos": 10,
-          "points": 65,
-          "races": 3,
-          "wins": 2,
-          "podiums": 3,
-          "poles": 1,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2025,
-          "series": "Italian F4 Championship",
-          "team": "Jenzer Motorsport",
-          "pos": 14,
-          "points": 36,
-          "races": 20,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2025,
-          "series": "E4 Championship",
-          "team": "Jenzer Motorsport",
-          "pos": 22,
-          "points": 1,
-          "races": 3,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2025,
-          "series": "GB3 Championship",
-          "team": "JHR Developments",
-          "pos": 28,
-          "points": 34,
-          "races": 6,
-          "wins": 0,
-          "podiums": 1,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2024,
-          "series": "Formula Winter Series",
-          "team": "Rodin Motorsport",
-          "pos": 42,
-          "points": 0,
-          "races": 3,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2024,
-          "series": "F4 British Championship",
-          "team": "Chris Dittmann Racing",
-          "pos": 20,
-          "points": 24,
-          "races": 27,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "wikipedia"
-        },
-        {
-          "season": 2024,
-          "series": "Italian F4 Championship",
-          "team": "Jenzer Motorsport",
-          "pos": 37,
-          "points": 0,
-          "races": 3,
-          "wins": 0,
-          "podiums": 0,
-          "poles": 0,
-          "source": "wikipedia"
-        }
-      ],
-      "updatedAt": "2026-12-20T03:40:49Z"
-    },
-    {
       "id": "burton-jeb",
       "wikidata": "Q5343692",
       "summary": {
@@ -1726,6 +1559,15 @@
           "podiums": 0,
           "poles": 0,
           "source": "wikipedia"
+        },
+        {
+          "season": 2026,
+          "series": "Indy NXT",
+          "seriesId": "indy-nxt",
+          "pos": 23,
+          "points": 213,
+          "wins": 0,
+          "source": "app"
         },
         {
           "season": 2025,
