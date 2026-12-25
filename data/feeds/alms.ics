@@ -5,23 +5,114 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Asian Le Mans Series
 BEGIN:VEVENT
-UID:926ea1888f5e1e2e@agendadeportemotor.local
-DTSTAMP:20261221T035814Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270118
-SUMMARY:Asian Le Mans Series (Jerez-Ángel Nieto) - 4 Hours of Jerez (horar
- ios a confirmar)
-DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
-  cronograma.\nTransmisión habitual: YouTube Asian Le Mans Series\nFuente:
-  https://www.asianlemansseries.com/en/season/2026\nDónde verlo:\nYouTube 
- Asian Le Mans Series: https://www.youtube.com/@AsianLeMansSeries
+UID:253b0bccc7dcc341@agendadeportemotor.local
+DTSTAMP:20261225T010458Z
+DTSTART:20270115T093000Z
+DTEND:20270115T110000Z
+SUMMARY:Asian Le Mans Series (Jerez-Ángel Nieto) - Práctica libre 1
+DESCRIPTION:Transmisión habitual: YouTube Asian Le Mans Series\nFuente: ht
+ tps://www.asianlemansseries.com/en/race/4-hours-of-jerez-by-alms-2027\nDó
+ nde verlo:\nYouTube Asian Le Mans Series: https://www.youtube.com/@AsianLe
+ MansSeries
 LOCATION:Jerez-Ángel Nieto\, España
 STATUS:CONFIRMED
-TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:253e09ccc7def5b2@agendadeportemotor.local
+DTSTAMP:20261225T010458Z
+DTSTART:20270115T130000Z
+DTEND:20270115T143000Z
+SUMMARY:Asian Le Mans Series (Jerez-Ángel Nieto) - Práctica libre 2
+DESCRIPTION:Transmisión habitual: YouTube Asian Le Mans Series\nFuente: ht
+ tps://www.asianlemansseries.com/en/race/4-hours-of-jerez-by-alms-2027\nDó
+ nde verlo:\nYouTube Asian Le Mans Series: https://www.youtube.com/@AsianLe
+ MansSeries
+LOCATION:Jerez-Ángel Nieto\, España
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1e93cb69a34b707e@agendadeportemotor.local
+DTSTAMP:20261225T010458Z
+DTSTART:20270115T155000Z
+DTEND:20270115T160500Z
+SUMMARY:Asian Le Mans Series (Jerez-Ángel Nieto) - Clasificación 1 - GT3
+DESCRIPTION:Transmisión habitual: YouTube Asian Le Mans Series\nFuente: ht
+ tps://www.asianlemansseries.com/en/race/4-hours-of-jerez-by-alms-2027\nDó
+ nde verlo:\nYouTube Asian Le Mans Series: https://www.youtube.com/@AsianLe
+ MansSeries
+LOCATION:Jerez-Ángel Nieto\, España
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5f362b5efed2b35d@agendadeportemotor.local
+DTSTAMP:20261225T010458Z
+DTSTART:20270115T161500Z
+DTEND:20270115T163000Z
+SUMMARY:Asian Le Mans Series (Jerez-Ángel Nieto) - Clasificación 2 - GT3
+DESCRIPTION:Transmisión habitual: YouTube Asian Le Mans Series\nFuente: ht
+ tps://www.asianlemansseries.com/en/race/4-hours-of-jerez-by-alms-2027\nDó
+ nde verlo:\nYouTube Asian Le Mans Series: https://www.youtube.com/@AsianLe
+ MansSeries
+LOCATION:Jerez-Ángel Nieto\, España
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9fb18fe0044e6c47@agendadeportemotor.local
+DTSTAMP:20261225T010458Z
+DTSTART:20270115T164000Z
+DTEND:20270115T165500Z
+SUMMARY:Asian Le Mans Series (Jerez-Ángel Nieto) - Clasificación 1 - Hype
+ rcar & LMP2
+DESCRIPTION:Transmisión habitual: YouTube Asian Le Mans Series\nFuente: ht
+ tps://www.asianlemansseries.com/en/race/4-hours-of-jerez-by-alms-2027\nDó
+ nde verlo:\nYouTube Asian Le Mans Series: https://www.youtube.com/@AsianLe
+ MansSeries
+LOCATION:Jerez-Ángel Nieto\, España
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f14d45fb1bd172b8@agendadeportemotor.local
+DTSTAMP:20261225T010458Z
+DTSTART:20270115T170500Z
+DTEND:20270115T172000Z
+SUMMARY:Asian Le Mans Series (Jerez-Ángel Nieto) - Clasificación 2 - Hype
+ rcar & LMP2
+DESCRIPTION:Transmisión habitual: YouTube Asian Le Mans Series\nFuente: ht
+ tps://www.asianlemansseries.com/en/race/4-hours-of-jerez-by-alms-2027\nDó
+ nde verlo:\nYouTube Asian Le Mans Series: https://www.youtube.com/@AsianLe
+ MansSeries
+LOCATION:Jerez-Ángel Nieto\, España
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e1fb30f7fd80aa7a@agendadeportemotor.local
+DTSTAMP:20261225T010458Z
+DTSTART:20270116T130000Z
+DTEND:20270116T170000Z
+SUMMARY:Asian Le Mans Series (Jerez-Ángel Nieto) - Carrera 1
+DESCRIPTION:Transmisión habitual: YouTube Asian Le Mans Series\nFuente: ht
+ tps://www.asianlemansseries.com/en/race/4-hours-of-jerez-by-alms-2027\nDó
+ nde verlo:\nYouTube Asian Le Mans Series: https://www.youtube.com/@AsianLe
+ MansSeries
+LOCATION:Jerez-Ángel Nieto\, España
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e1f832f7fd7e7809@agendadeportemotor.local
+DTSTAMP:20261225T010458Z
+DTSTART:20270117T130000Z
+DTEND:20270117T170000Z
+SUMMARY:Asian Le Mans Series (Jerez-Ángel Nieto) - Carrera 2
+DESCRIPTION:Transmisión habitual: YouTube Asian Le Mans Series\nFuente: ht
+ tps://www.asianlemansseries.com/en/race/4-hours-of-jerez-by-alms-2027\nDó
+ nde verlo:\nYouTube Asian Le Mans Series: https://www.youtube.com/@AsianLe
+ MansSeries
+LOCATION:Jerez-Ángel Nieto\, España
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:926ea2888f5e1fe1@agendadeportemotor.local
-DTSTAMP:20261221T035814Z
+DTSTAMP:20261225T010458Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:Asian Le Mans Series (Autódromo Internacional do Algarve) - 4 Hour
