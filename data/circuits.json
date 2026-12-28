@@ -1,11 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T21:24:02Z",
+  "generatedAt": "2026-12-28T19:16:49Z",
   "circuits": [
     {
       "id": "21st-coppa-florio-sicily",
       "name": "Michelin 21st Coppa Florio 12H Sicily 2027",
       "checkedAt": "2026-12-23T18:39:45Z"
+    },
+    {
+      "id": "51-rally-islas-canarias-rally-espana",
+      "name": "51 Rally Islas Canarias - Rally de España",
+      "checkedAt": "2026-12-28T19:16:49Z"
+    },
+    {
+      "id": "95e-rallye-monte-carlo",
+      "name": "95e Rallye Monte-Carlo",
+      "checkedAt": "2026-12-28T19:16:49Z"
     },
     {
       "id": "aberdeen",
@@ -1427,6 +1437,11 @@
       },
       "hasTrack": true,
       "checkedAt": "2026-12-13T20:55:14Z"
+    },
+    {
+      "id": "eko-acropolis-rally",
+      "name": "EKO Acropolis Rally 2027",
+      "checkedAt": "2026-12-28T19:16:49Z"
     },
     {
       "id": "el-zonda-eduardo-copello",
@@ -2993,6 +3008,38 @@
       "checkedAt": "2026-12-14T09:21:48Z"
     },
     {
+      "id": "miami-e",
+      "name": "Circuito callejero de Biscayne Bay",
+      "wikidata": "Q18397207",
+      "lat": 25.7819,
+      "lon": -80.1906,
+      "city": "Miami",
+      "lengthM": 2170,
+      "turns": 8,
+      "opened": 2023,
+      "summary": "El Circuito callejero de Biscayne Bay fue un circuito urbano que solo se usó el 14 de marzo de 2015 para el e-Prix de Miami de Fórmula E de 2015. La pista está ubicada en el corazón del centro de Miami, recorriendo la costa de Biscayne Bay, además de hacer su camino. debajo de MacArthur Causeway y alrededor del AmericanAirlines Arena, el hogar del equipo de baloncesto de la NBA Miami Heat.",
+      "summaryLang": "es",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Circuito_callejero_de_Biscayne_Bay",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Biscayne_Bay_next_to_AmericanAirlines_Arena.jpg/960px-Biscayne_Bay_next_to_AmericanAirlines_Arena.jpg",
+        "width": 960,
+        "height": 233,
+        "credit": "Ines Hegedus-Garcia",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Biscayne_Bay_next_to_AmericanAirlines_Arena.jpg"
+      },
+      "map": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Miami_EPrix.svg/960px-Miami_EPrix.svg.png",
+        "width": 960,
+        "height": 960,
+        "credit": "Gustavo Girardelli",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Miami_EPrix.svg"
+      },
+      "checkedAt": "2026-12-28T19:16:49Z",
+      "hasTrack": false
+    },
+    {
       "id": "miami-gt-opening-drive",
       "name": "Autódromo Internacional de Miami",
       "wikidata": "Q106544792",
@@ -4397,6 +4444,46 @@
       "checkedAt": "2026-12-16T23:45:36Z"
     },
     {
+      "id": "rally-chile-biobio",
+      "name": "Rally Chile BioBio",
+      "checkedAt": "2026-12-28T19:16:49Z"
+    },
+    {
+      "id": "rally-d-italia",
+      "name": "Rally d'Italia",
+      "checkedAt": "2026-12-28T19:16:49Z"
+    },
+    {
+      "id": "rally-estonia",
+      "name": "Rally Estonia",
+      "checkedAt": "2026-12-28T19:16:49Z"
+    },
+    {
+      "id": "rally-paraguay",
+      "name": "Rally del Paraguay",
+      "checkedAt": "2026-12-28T19:16:49Z"
+    },
+    {
+      "id": "rally-saudi-arabia",
+      "name": "Rally Saudi Arabia",
+      "checkedAt": "2026-12-28T19:16:49Z"
+    },
+    {
+      "id": "rally-scotland",
+      "name": "Rally Scotland",
+      "checkedAt": "2026-12-28T19:16:49Z"
+    },
+    {
+      "id": "rally-sweden",
+      "name": "Rally Sweden",
+      "checkedAt": "2026-12-28T19:16:49Z"
+    },
+    {
+      "id": "rally-us",
+      "name": "Rally US",
+      "checkedAt": "2026-12-28T19:16:49Z"
+    },
+    {
       "id": "red-bull-ring",
       "name": "Red Bull Ring",
       "wikidata": "Q171566",
@@ -4930,6 +5017,11 @@
       "checkedAt": "2026-12-15T09:30:10Z"
     },
     {
+      "id": "safari-rally-kenya",
+      "name": "Safari Rally Kenya",
+      "checkedAt": "2026-12-28T19:16:49Z"
+    },
+    {
       "id": "sakhir",
       "name": "Circuito Internacional de Baréin",
       "wikidata": "Q171332",
@@ -5268,6 +5360,11 @@
       },
       "hasTrack": true,
       "checkedAt": "2026-12-16T05:34:12Z"
+    },
+    {
+      "id": "secto-rally-finland",
+      "name": "Secto Rally Finland",
+      "checkedAt": "2026-12-28T19:16:49Z"
     },
     {
       "id": "sepang",
@@ -6297,6 +6394,11 @@
       },
       "hasTrack": true,
       "checkedAt": "2026-12-16T16:42:06Z"
+    },
+    {
+      "id": "wrc-croatia-rally",
+      "name": "WRC Croatia Rally 2027",
+      "checkedAt": "2026-12-28T19:16:49Z"
     },
     {
       "id": "yas-marina",

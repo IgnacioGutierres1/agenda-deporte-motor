@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Deporte Motor//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Miami E-Prix
+BEGIN:VEVENT
+UID:0e4251efbfc180ff@agendadeportemotor.local
+DTSTAMP:20261228T191649Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Miami E-Prix (Miami E-Prix) - Miami E-Prix (horarios a confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión: A confirmar\nFuente: https://www.fia.com/calen
+ dar
+LOCATION:Miami E-Prix\, Estados Unidos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

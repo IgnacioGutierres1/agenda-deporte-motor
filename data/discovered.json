@@ -1,49 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T18:00:23Z",
+  "generatedAt": "2026-12-28T19:16:42Z",
   "items": [
-    {
-      "seriesId": "fia-world-rally-raid-championship",
-      "name": "FIA World Rally-Raid Championship",
-      "officialUrl": "https://www.fia.com/calendar",
-      "firstSeen": "2026-11-16",
-      "nextEventDate": "2026-11-22",
-      "source": {
-        "url": "https://www.fia.com/calendar",
-        "title": "Calendar | Federation Internationale de l'Automobile",
-        "kind": "html",
-        "method": "directo",
-        "fetchedAt": "2026-11-23T20:24:17Z"
-      }
-    },
-    {
-      "seriesId": "fia-rally-regional-codasur",
-      "name": "FIA Rally Regional CODASUR",
-      "officialUrl": "https://www.fia.com/calendar",
-      "firstSeen": "2026-11-16",
-      "nextEventDate": "2026-11-26",
-      "source": {
-        "url": "https://www.fia.com/calendar",
-        "title": "Calendar | Federation Internationale de l'Automobile",
-        "kind": "html",
-        "method": "directo",
-        "fetchedAt": "2026-11-23T20:24:17Z"
-      }
-    },
-    {
-      "seriesId": "fia-rally-regional-nacam",
-      "name": "FIA Rally Regional NACAM",
-      "officialUrl": "https://www.fia.com/calendar",
-      "firstSeen": "2026-11-16",
-      "nextEventDate": "2026-11-26",
-      "source": {
-        "url": "https://www.fia.com/calendar",
-        "title": "Calendar | Federation Internationale de l'Automobile",
-        "kind": "html",
-        "method": "directo",
-        "fetchedAt": "2026-11-23T20:24:17Z"
-      }
-    },
     {
       "seriesId": "rally-del-brunello",
       "name": "Rally del Brunello",
@@ -167,7 +125,21 @@
         "title": "Calendar | Federation Internationale de l'Automobile",
         "kind": "html",
         "method": "directo",
-        "fetchedAt": "2026-12-21T18:00:23Z"
+        "fetchedAt": "2026-12-28T19:16:42Z"
+      }
+    },
+    {
+      "seriesId": "fia-world-rally-championship",
+      "name": "FIA World Rally Championship",
+      "officialUrl": "https://www.fia.com/calendar",
+      "firstSeen": "2026-12-28",
+      "nextEventDate": "2027-01-21",
+      "source": {
+        "url": "https://www.fia.com/calendar",
+        "title": "Calendar | Federation Internationale de l'Automobile",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-12-28T19:16:42Z"
       }
     },
     {
@@ -181,7 +153,7 @@
         "title": "Calendar | Federation Internationale de l'Automobile",
         "kind": "html",
         "method": "directo",
-        "fetchedAt": "2026-12-21T18:00:23Z"
+        "fetchedAt": "2026-12-28T19:16:42Z"
       }
     },
     {
@@ -195,8 +167,22 @@
         "title": "SRO Motorsports Group",
         "kind": "html",
         "method": "ia",
-        "fetchedAt": "2026-12-21T18:00:23Z",
+        "fetchedAt": "2026-12-28T19:16:42Z",
         "model": "groq/openai/gpt-oss-120b"
+      }
+    },
+    {
+      "seriesId": "miami-e-prix",
+      "name": "Miami E-Prix",
+      "officialUrl": "https://www.fia.com/calendar",
+      "firstSeen": "2026-12-28",
+      "nextEventDate": "2027-02-20",
+      "source": {
+        "url": "https://www.fia.com/calendar",
+        "title": "Calendar | Federation Internationale de l'Automobile",
+        "kind": "html",
+        "method": "directo",
+        "fetchedAt": "2026-12-28T19:16:42Z"
       }
     }
   ]
