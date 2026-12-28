@@ -1,10 +1,11 @@
 {
   "seriesId": "wrc",
   "eventId": "126ae8d4484a8072",
-  "updatedAt": "2026-12-22T20:41:07Z",
+  "updatedAt": "2026-12-28T21:58:50Z",
   "surface": "asfalto",
   "surfaceNote": "Asfalto y nieve",
   "competitiveKm": 345.53,
+  "totalKm": 1648.74,
   "stages": [
     {
       "code": "Shakedown",
@@ -108,7 +109,7 @@
     },
     {
       "code": "SS10",
-      "name": "Laborel / Montauban-sur-l’Ouvèze 1",
+      "name": "Laborel / Montauban-sur-l'Ouvèze 1",
       "kind": "especial",
       "date": "2027-01-23",
       "startUtc": "2027-01-23T07:00:00Z",
@@ -128,17 +129,17 @@
     },
     {
       "code": "SS12",
-      "name": "La Bâtie-des-Fonts / Sigottier 1",
+      "name": "La Bâtie-des-Fonds / Sigottier 1",
       "kind": "especial",
       "date": "2027-01-23",
-      "startUtc": "2027-01-23T10:05:00Z",
-      "localStartText": "11:05",
+      "startUtc": "2027-01-23T10:15:00Z",
+      "localStartText": "11:15",
       "distanceKm": 15.84,
       "sessionId": "52679aa1889c3228"
     },
     {
       "code": "SS13",
-      "name": "Laborel / Montauban-sur-l’Ouvèz 2",
+      "name": "Laborel / Montauban-sur-l'Ouvèze 2",
       "kind": "especial",
       "date": "2027-01-23",
       "startUtc": "2027-01-23T13:55:00Z",
@@ -151,14 +152,14 @@
       "name": "Saint-Nazaire-le-Désert / La Motte-Chalancon 2",
       "kind": "especial",
       "date": "2027-01-23",
-      "startUtc": "2027-01-23T16:05:00Z",
-      "localStartText": "17:05",
+      "startUtc": "2027-01-23T16:15:00Z",
+      "localStartText": "17:15",
       "distanceKm": 22,
       "sessionId": "52679aa1889c3228"
     },
     {
       "code": "SS15",
-      "name": "La Bâtie-des-Fonts / Sigottier 2",
+      "name": "La Bâtie-des-Fonds / Sigottier 2",
       "kind": "especial",
       "date": "2027-01-23",
       "startUtc": "2027-01-23T17:35:00Z",
@@ -187,7 +188,7 @@
       "sessionId": "038391b9245aa904"
     },
     {
-      "code": "SS18",
+      "code": "SS17",
       "name": "La Bollène-Vésubie / Moulinet",
       "kind": "power",
       "date": "2027-01-24",
@@ -198,10 +199,10 @@
     }
   ],
   "source": {
-    "url": "https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027/itinerary-wrc-rallye-monte-carlo-2027",
-    "title": "WRC.com: WRC Rallye Monte-Carlo 2027",
+    "url": "https://en.wikipedia.org/wiki/2027_Monte_Carlo_Rally",
+    "title": "Wikipedia: 2027 Monte Carlo Rally",
     "kind": "api",
     "method": "directo",
-    "fetchedAt": "2026-12-22T20:41:07Z"
+    "fetchedAt": "2026-12-28T21:58:50Z"
   }
 }
