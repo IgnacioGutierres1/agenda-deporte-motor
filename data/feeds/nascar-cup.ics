@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:NASCAR Cup Series
 BEGIN:VEVENT
 UID:e1e6128d6ac8aaa0@agendadeportemotor.local
-DTSTAMP:20261223T093430Z
+DTSTAMP:20261230T134032Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:NASCAR Cup Series (Daytona International Speedway) - Wheatley Vodka
@@ -20,7 +20,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e6218d6ac8c41d@agendadeportemotor.local
-DTSTAMP:20261223T093430Z
+DTSTAMP:20261230T134032Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:NASCAR Cup Series (Daytona International Speedway) - Duel 1 at DAYT
@@ -34,7 +34,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e6208d6ac8c26a@agendadeportemotor.local
-DTSTAMP:20261223T093430Z
+DTSTAMP:20261230T134032Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:NASCAR Cup Series (Daytona International Speedway) - Duel 2 at DAYT
@@ -48,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eaddbe8d6ff31ddf@agendadeportemotor.local
-DTSTAMP:20261223T093430Z
+DTSTAMP:20261230T134032Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:NASCAR Cup Series (Daytona International Speedway) - DAYTONA 500 (h
@@ -57,6 +57,20 @@ DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
   cronograma.\nTransmisión habitual: Fox Sports\, NASCAR TrackPass\nFuente
  : https://cf.nascar.com/cacher/2027/race_list_basic.json
 LOCATION:Daytona International Speedway\, Estados Unidos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eaddbd8d6ff31c2c@agendadeportemotor.local
+DTSTAMP:20261230T134032Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:NASCAR Cup Series (Atlanta Motor Speedway) - NASCAR Cup Series Race
+  at Atlanta (horarios a confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión habitual: Fox Sports\, NASCAR TrackPass\nFuente
+ : https://cf.nascar.com/cacher/2027/race_list_basic.json
+LOCATION:Atlanta Motor Speedway\, Estados Unidos
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
