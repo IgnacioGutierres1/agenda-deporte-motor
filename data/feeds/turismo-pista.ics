@@ -4,4 +4,18 @@ PRODID:-//Agenda Deporte Motor//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Turismo Pista
+BEGIN:VEVENT
+UID:353bfe7feb53f308@agendadeportemotor.local
+DTSTAMP:20270101T052334Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Turismo Pista (Clases 1\, 2 y 3) (Toay) - Fecha 1 Toay (horarios a 
+ confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión habitual: Campeones\nFuente: https://aptpweb.co
+ m.ar/calendario-2027/\nDónde verlo:\nCampeones: https://campeones.com.ar/
+LOCATION:Toay\, Argentina
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

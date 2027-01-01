@@ -4,4 +4,19 @@ PRODID:-//Agenda Deporte Motor//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Turismo Nacional (Clase 2 y 3)
+BEGIN:VEVENT
+UID:b0cd0ecce3eeace6@agendadeportemotor.local
+DTSTAMP:20270101T052334Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Turismo Nacional (Clase 2 y 3) (Autódromo Ciudad de Paraná) - Aut
+ ódromo Ciudad de Paraná (Paraná\, Entre Ríos) (horarios a confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión habitual: Canal 7 (TV Pública)\, Campeones\nFu
+ ente: https://apat.org.ar/carreras\nDónde verlo:\nCanal 7 (TV Pública): 
+ https://www.canal7.com.ar/\nCampeones: https://campeones.com.ar/
+LOCATION:Autódromo Ciudad de Paraná\, Argentina
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

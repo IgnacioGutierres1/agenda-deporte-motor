@@ -1,0 +1,501 @@
+{
+  "seriesId": "motogp",
+  "eventId": "b7f47f1ff12d787b",
+  "updatedAt": "2027-01-01T05:23:34Z",
+  "sessions": [
+    {
+      "sessionId": "7581abfe422f24ce",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "20",
+          "driver": "Fabio Quartararo",
+          "team": "Honda HRC Castrol",
+          "vehicle": "Honda",
+          "laps": 33,
+          "time": "1:29.271",
+          "bestLap": "1:29.271"
+        },
+        {
+          "pos": 2,
+          "number": "54",
+          "driver": "Fermin Aldeguer",
+          "team": "Pertamina Enduro VR46 Racing Team",
+          "vehicle": "Ducati",
+          "laps": 28,
+          "gap": "+0.125",
+          "bestLap": "1:29.396"
+        },
+        {
+          "pos": 3,
+          "number": "37",
+          "driver": "Pedro Acosta",
+          "team": "Ducati Lenovo Team",
+          "vehicle": "Ducati",
+          "laps": 37,
+          "gap": "+0.128",
+          "bestLap": "1:29.399"
+        },
+        {
+          "pos": 4,
+          "number": "25",
+          "driver": "Raul Fernandez",
+          "team": "SuperFile Trackhouse MotoGP Team",
+          "vehicle": "Aprilia",
+          "laps": 25,
+          "gap": "+0.205",
+          "bestLap": "1:29.476"
+        },
+        {
+          "pos": 5,
+          "number": "93",
+          "driver": "Marc Marquez",
+          "team": "Ducati Lenovo Team",
+          "vehicle": "Ducati",
+          "laps": 35,
+          "gap": "+0.232",
+          "bestLap": "1:29.503"
+        },
+        {
+          "pos": 6,
+          "number": "5",
+          "driver": "Johann Zarco",
+          "team": "God55 Castrol Honda LCR",
+          "vehicle": "Honda",
+          "laps": 31,
+          "gap": "+0.308",
+          "bestLap": "1:29.579"
+        },
+        {
+          "pos": 7,
+          "number": "16",
+          "driver": "Nicolo Bulega",
+          "team": "Pertamina Enduro VR46 Racing Team",
+          "vehicle": "Ducati",
+          "laps": 34,
+          "gap": "+0.336",
+          "bestLap": "1:29.607"
+        },
+        {
+          "pos": 8,
+          "number": "96",
+          "driver": "Daniel Holgado",
+          "team": "BK8 Gresini Racing MotoGP",
+          "vehicle": "Ducati",
+          "laps": 38,
+          "gap": "+0.368",
+          "bestLap": "1:29.639"
+        },
+        {
+          "pos": 9,
+          "number": "72",
+          "driver": "Marco Bezzecchi",
+          "team": "Aprilia Racing",
+          "vehicle": "Aprilia",
+          "laps": 33,
+          "gap": "+0.435",
+          "bestLap": "1:29.706"
+        },
+        {
+          "pos": 10,
+          "number": "11",
+          "driver": "Diogo Moreira",
+          "team": "Honda HRC Castrol",
+          "vehicle": "Honda",
+          "laps": 28,
+          "gap": "+0.443",
+          "bestLap": "1:29.714"
+        },
+        {
+          "pos": 11,
+          "number": "33",
+          "driver": "Enea Bastianini",
+          "team": "SuperFile Trackhouse MotoGP Team",
+          "vehicle": "Aprilia",
+          "laps": 29,
+          "gap": "+0.638",
+          "bestLap": "1:29.909"
+        },
+        {
+          "pos": 12,
+          "number": "63",
+          "driver": "Francesco Bagnaia",
+          "team": "Aprilia Racing",
+          "vehicle": "Aprilia",
+          "laps": 27,
+          "gap": "+0.862",
+          "bestLap": "1:30.133"
+        },
+        {
+          "pos": 13,
+          "number": "49",
+          "driver": "Fabio Di Giannantonio",
+          "team": "Red Bull KTM Factory Racing",
+          "vehicle": "KTM",
+          "laps": 47,
+          "gap": "+0.880",
+          "bestLap": "1:30.151"
+        },
+        {
+          "pos": 14,
+          "number": "79",
+          "driver": "Ai Ogura",
+          "team": "Yamaha Factory Racing Team",
+          "vehicle": "Yamaha",
+          "laps": 36,
+          "gap": "+0.922",
+          "bestLap": "1:30.193"
+        },
+        {
+          "pos": 15,
+          "number": "80",
+          "driver": "David Alonso",
+          "team": "Pro Honda LCR",
+          "vehicle": "Honda",
+          "laps": 43,
+          "gap": "+1.052",
+          "bestLap": "1:30.323"
+        },
+        {
+          "pos": 16,
+          "number": "89",
+          "driver": "Jorge Martin",
+          "team": "Yamaha Factory Racing Team",
+          "vehicle": "Yamaha",
+          "laps": 32,
+          "gap": "+1.079",
+          "bestLap": "1:30.350"
+        },
+        {
+          "pos": 17,
+          "number": "36",
+          "driver": "Joan Mir",
+          "team": "BK8 Gresini Racing MotoGP",
+          "vehicle": "Ducati",
+          "laps": 34,
+          "gap": "+1.199",
+          "bestLap": "1:30.470"
+        },
+        {
+          "pos": 18,
+          "number": "81",
+          "driver": "Senna Agius",
+          "team": "Tech3 Racing",
+          "vehicle": "KTM",
+          "laps": 37,
+          "gap": "+1.502",
+          "bestLap": "1:30.773"
+        },
+        {
+          "pos": 19,
+          "number": "47",
+          "driver": "Augusto Fernandez",
+          "team": "Prima Pramac Yamaha MotoGP",
+          "vehicle": "Yamaha",
+          "laps": 46,
+          "gap": "+1.730",
+          "bestLap": "1:31.001"
+        },
+        {
+          "pos": 20,
+          "number": "10",
+          "driver": "Luca Marini",
+          "team": "Tech3 Racing",
+          "vehicle": "KTM",
+          "laps": 33,
+          "gap": "+1.843",
+          "bestLap": "1:31.114"
+        },
+        {
+          "pos": 21,
+          "number": "28",
+          "driver": "Izan Guevara",
+          "team": "Prima Pramac Yamaha MotoGP",
+          "vehicle": "Yamaha",
+          "laps": 24,
+          "gap": "+1.911",
+          "bestLap": "1:31.182"
+        },
+        {
+          "pos": 22,
+          "number": "73",
+          "driver": "Alex Marquez",
+          "team": "Red Bull KTM Factory Racing",
+          "vehicle": "KTM",
+          "laps": 5,
+          "gap": "+1.976",
+          "bestLap": "1:31.247"
+        },
+        {
+          "pos": null,
+          "status": "Sin tiempo",
+          "number": "44",
+          "driver": "Pol Espargaro",
+          "team": "Red Bull KTM Factory Racing",
+          "vehicle": "KTM"
+        }
+      ],
+      "conditions": {
+        "airC": 15,
+        "trackC": 16,
+        "humidity": 76,
+        "track": "Seca",
+        "weather": "Parcialmente nublado"
+      },
+      "source": {
+        "url": "https://www.motogp.com/en/gp-results/2027/vc1/motogp/fp2/classification",
+        "title": "MotoGP.com – Resultados VC1 MotoGP FP2",
+        "kind": "api",
+        "method": "directo",
+        "fetchedAt": "2027-01-01T05:23:34Z"
+      }
+    },
+    {
+      "sessionId": "757dadfe422b3f5d",
+      "rows": [
+        {
+          "pos": 1,
+          "number": "54",
+          "driver": "Fermin Aldeguer",
+          "team": "Pertamina Enduro VR46 Racing Team",
+          "vehicle": "Ducati",
+          "laps": 28,
+          "time": "1:29.834",
+          "bestLap": "1:29.834"
+        },
+        {
+          "pos": 2,
+          "number": "25",
+          "driver": "Raul Fernandez",
+          "team": "SuperFile Trackhouse MotoGP Team",
+          "vehicle": "Aprilia",
+          "laps": 29,
+          "gap": "+0.073",
+          "bestLap": "1:29.907"
+        },
+        {
+          "pos": 3,
+          "number": "72",
+          "driver": "Marco Bezzecchi",
+          "team": "Aprilia Racing",
+          "vehicle": "Aprilia",
+          "laps": 37,
+          "gap": "+0.140",
+          "bestLap": "1:29.974"
+        },
+        {
+          "pos": 4,
+          "number": "93",
+          "driver": "Marc Marquez",
+          "team": "Ducati Lenovo Team",
+          "vehicle": "Ducati",
+          "laps": 23,
+          "gap": "+0.288",
+          "bestLap": "1:30.122"
+        },
+        {
+          "pos": 5,
+          "number": "5",
+          "driver": "Johann Zarco",
+          "team": "God55 Castrol Honda LCR",
+          "vehicle": "Honda",
+          "laps": 32,
+          "gap": "+0.424",
+          "bestLap": "1:30.258"
+        },
+        {
+          "pos": 6,
+          "number": "11",
+          "driver": "Diogo Moreira",
+          "team": "Honda HRC Castrol",
+          "vehicle": "Honda",
+          "laps": 34,
+          "gap": "+0.534",
+          "bestLap": "1:30.368"
+        },
+        {
+          "pos": 7,
+          "number": "37",
+          "driver": "Pedro Acosta",
+          "team": "Ducati Lenovo Team",
+          "vehicle": "Ducati",
+          "laps": 27,
+          "gap": "+0.548",
+          "bestLap": "1:30.382"
+        },
+        {
+          "pos": 8,
+          "number": "16",
+          "driver": "Nicolo Bulega",
+          "team": "Pertamina Enduro VR46 Racing Team",
+          "vehicle": "Ducati",
+          "laps": 30,
+          "gap": "+0.612",
+          "bestLap": "1:30.446"
+        },
+        {
+          "pos": 9,
+          "number": "89",
+          "driver": "Jorge Martin",
+          "team": "Yamaha Factory Racing Team",
+          "vehicle": "Yamaha",
+          "laps": 24,
+          "gap": "+0.749",
+          "bestLap": "1:30.583"
+        },
+        {
+          "pos": 10,
+          "number": "63",
+          "driver": "Francesco Bagnaia",
+          "team": "Aprilia Racing",
+          "vehicle": "Aprilia",
+          "laps": 31,
+          "gap": "+0.804",
+          "bestLap": "1:30.638"
+        },
+        {
+          "pos": 11,
+          "number": "81",
+          "driver": "Senna Agius",
+          "team": "Tech3 Racing",
+          "vehicle": "KTM",
+          "laps": 26,
+          "gap": "+0.954",
+          "bestLap": "1:30.788"
+        },
+        {
+          "pos": 12,
+          "number": "36",
+          "driver": "Joan Mir",
+          "team": "BK8 Gresini Racing MotoGP",
+          "vehicle": "Ducati",
+          "laps": 25,
+          "gap": "+0.999",
+          "bestLap": "1:30.833"
+        },
+        {
+          "pos": 13,
+          "number": "79",
+          "driver": "Ai Ogura",
+          "team": "Yamaha Factory Racing Team",
+          "vehicle": "Yamaha",
+          "laps": 32,
+          "gap": "+1.065",
+          "bestLap": "1:30.899"
+        },
+        {
+          "pos": 14,
+          "number": "96",
+          "driver": "Daniel Holgado",
+          "team": "BK8 Gresini Racing MotoGP",
+          "vehicle": "Ducati",
+          "laps": 27,
+          "gap": "+1.087",
+          "bestLap": "1:30.921"
+        },
+        {
+          "pos": 15,
+          "number": "33",
+          "driver": "Enea Bastianini",
+          "team": "SuperFile Trackhouse MotoGP Team",
+          "vehicle": "Aprilia",
+          "laps": 28,
+          "gap": "+1.168",
+          "bestLap": "1:31.002"
+        },
+        {
+          "pos": 16,
+          "number": "20",
+          "driver": "Fabio Quartararo",
+          "team": "Honda HRC Castrol",
+          "vehicle": "Honda",
+          "laps": 22,
+          "gap": "+1.275",
+          "bestLap": "1:31.109"
+        },
+        {
+          "pos": 17,
+          "number": "10",
+          "driver": "Luca Marini",
+          "team": "Tech3 Racing",
+          "vehicle": "KTM",
+          "laps": 34,
+          "gap": "+1.480",
+          "bestLap": "1:31.314"
+        },
+        {
+          "pos": 18,
+          "number": "47",
+          "driver": "Augusto Fernandez",
+          "team": "Prima Pramac Yamaha MotoGP",
+          "vehicle": "Yamaha",
+          "laps": 23,
+          "gap": "+1.515",
+          "bestLap": "1:31.349"
+        },
+        {
+          "pos": 19,
+          "number": "28",
+          "driver": "Izan Guevara",
+          "team": "Prima Pramac Yamaha MotoGP",
+          "vehicle": "Yamaha",
+          "laps": 29,
+          "gap": "+1.649",
+          "bestLap": "1:31.483"
+        },
+        {
+          "pos": 20,
+          "number": "73",
+          "driver": "Alex Marquez",
+          "team": "Red Bull KTM Factory Racing",
+          "vehicle": "KTM",
+          "laps": 14,
+          "gap": "+1.844",
+          "bestLap": "1:31.678"
+        },
+        {
+          "pos": 21,
+          "number": "49",
+          "driver": "Fabio Di Giannantonio",
+          "team": "Red Bull KTM Factory Racing",
+          "vehicle": "KTM",
+          "laps": 27,
+          "gap": "+2.160",
+          "bestLap": "1:31.994"
+        },
+        {
+          "pos": 22,
+          "number": "80",
+          "driver": "David Alonso",
+          "team": "Pro Honda LCR",
+          "vehicle": "Honda",
+          "laps": 25,
+          "gap": "+2.258",
+          "bestLap": "1:32.092"
+        },
+        {
+          "pos": null,
+          "status": "Sin tiempo",
+          "number": "44",
+          "driver": "Pol Espargaro",
+          "team": "Red Bull KTM Factory Racing",
+          "vehicle": "KTM"
+        }
+      ],
+      "conditions": {
+        "airC": 16,
+        "trackC": 20,
+        "humidity": 64,
+        "track": "Seca",
+        "weather": "Despejado"
+      },
+      "source": {
+        "url": "https://www.motogp.com/en/gp-results/2027/vc1/motogp/fp1/classification",
+        "title": "MotoGP.com – Resultados VC1 MotoGP FP1",
+        "kind": "api",
+        "method": "directo",
+        "fetchedAt": "2027-01-01T05:23:34Z"
+      }
+    }
+  ]
+}

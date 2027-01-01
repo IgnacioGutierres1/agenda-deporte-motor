@@ -4,4 +4,18 @@ PRODID:-//Agenda Deporte Motor//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Monochrome GT4 Australia
+BEGIN:VEVENT
+UID:86407b5979c38648@agendadeportemotor.local
+DTSTAMP:20270101T052334Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:Monochrome GT4 Australia (Bathurst 12 Hour) - Bathurst 12 Hour (hor
+ arios a confirmar)
+DESCRIPTION:Horarios a confirmar: la fuente oficial todavía no publicó el
+  cronograma.\nTransmisión: A confirmar\nFuente: https://www.sro-motorspor
+ ts.com/
+LOCATION:Bathurst 12 Hour\, Australia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
